@@ -1,0 +1,9542 @@
+Skip to main content
+SIGN UP | LOG IN
+UPLOAD ICON AN ILLUSTRATION OF A HORIZONTAL LINE OVER AN UP POINTING ARROW. UPLOAD
+ABOUT BLOG PROJECTS HELP DONATE DONATE ICON AN ILLUSTRATION OF A HEART SHAPE CONTACT JOBS VOLUNTEER PEOPLE
+Full text of "Computer Gaming World Issue 5.4"
+See other formats
+
+Also In This Issue: THE NEW AMIGA COMPUTER! 
+100 GAMES RATED»ULTIMA //• MARKET-GARDEN 
+
+
+
+
+
+
+
+
+si; 
+
+
+
+
+
+
+
+
+On ^8K diskette for the A^pte li with Applesoft ROM. Apple il+. lie, and lie. 
+On 48K diskette for Atari Home Corriputers, 
+
+On 64 K Diskette for the Commodore 64 
+
+
+APPLE is a registered trademark of Apple Computer, Inc. 
+
+ATARI ,s a registered trademark of Ata'' Inc. 
+
+C 64 {Comirudore 64; is a trademark of Commodofe L'ectronics, 
+
+
+(5 1985 by STRATEGIC SIMULATIONS* INC* ah rtg^'ts reserveij. 
+
+If there are no convenient stores near you. VISA & M/C holders can order directly To order by mail, send your check lo: STRATEGIC SIMULATIONS. INC. 883 Stier- 
+
+ty calling 800-227-1617. nl 335 (tot! free). In California, call 800-772-3545, ext. 335. lin Road, Bldg. A-200, Mountain View, CA 94043. (California residents, add 7% saies 
+
+Please specify computer formal, and add $2.00 for shipping and handlinc. lax.) Al' our games carry a “14-cfay satisfaction or your money back" guarantee. 
+
+WRITE FOR A FREE COLOR CATALOG OF ALL OUR GAMES. 
+
+
+Circle Reader Service #1 
+
+
+
+
+
+Vol. 5 No. 4 
+
+
+Sept-Oct 1985 
+
+
+Editor: 
+
+Russell Sipe 
+
+Asst. Editor: 
+
+Kirk Robinson 
+
+Operations: 
+
+Suzanne Sipe 
+
+Subscriptions: 
+
+Suzanne Sipe 
+
+Business Manager: 
+
+Bill Oxner 
+
+Store Sales: 
+
+Bill Oxner 
+
+Adventure Game Editor: Roe Adams III 
+
+Contributing Editors: Dan Bunten 
+
+Chris Crawford 
+Patricia Fitzgibbons 
+Jon Freemen 
+Bob Proctor 
+Scorpia 
+Jay Selover 
+Dave Stone 
+Rick Teverbaugh 
+Roy Wagner 
+Bruce Webster 
+
+Ad Director: 
+
+Jay Eisenberg 
+
+Ad Manager: 
+
+Carole Andrews 
+
+Art Director: 
+
+Tim Finkas 
+
+Layout: 
+
+Russell Sipe 
+
+Printing: 
+
+John McCoy Printers 
+Griffin Printers 
+
+Cover Art Work: 
+
+Tim Finkas 
+
+Cover Design: 
+
+Vince Denardo 
+
+
+COMPUTER GAMING WORLD (ISSN 0744-6667) is pub- 
+lished six times per year by Golden Empire Publications. 
+Inc.. 1337 North Merona St.. Anaheim. CA 92805. Second 
+Class Postage Paid at Anaheim. CA 92803. 
+
+Contents are copyrighted bv COMPUTER GA.MIN’C 
+WORLD. 1985. 
+
+
+POSTMASTER: Send address changes to Computer Gaming 
+World. P.O. Box 4566. Anaheim. CA 92803-4566. 
+
+
+COMPUI'ER GAMING WORLD is available at computer, 
+book, and game stores: and through subscriptions. The sub- 
+scription rale for one year (six issues) is $13.50. Canadian 
+subscriptions add $5.00. Outside of United States and Cana- 
+da add $16.50 (Foreign air). All payments must be in U.S. 
+dollars, made by check drawn on a U.S. Bank. Visa Card, 
+Master Card, or money order. 
+
+Psalm 9; 1-2 
+
+CompuServe: 76703,622 
+
+Source: TCL920 
+
+Editorial office: 714-535-4435 
+
+
+NATIONAL ADVERTISING REPRESEN- 
+TATIVE: 
+
+
+JE PUBLISHERS’ REPRESENTATIVE 
+COMPANY 
+
+
+6855 Santa Monica Blvd., Suite 200 
+Los Angeles, CA 90038 
+
+
+Los Angeles 
+
+San Francisco 
+
+New York 
+
+Denver 
+
+Dallas 
+
+Boston 
+
+Chicago 
+
+
+(213) 467-2266 
+(415) 864-3252 
+(212) 724-7767 
+(303) 595-4331 
+
+(214) 660-2253 
+(617) 437-7628 
+(312) 445-2489 
+
+
+Advertisers List is on page 9. 
+
+
+FEATURES 
+
+
+Operation Market Garden 14 
+
+A Review Bob Proctor 
+
+Fog Of War 16 
+
+A Critique of "Limited Intelligence" Jay Selover 
+
+Computer Games 1985 20 
+
+A Report From Summer CES Rick Teverbaugh 
+
+Ultima II 22 
+
+A Review of the Mac Version Patricia Fitzgibbons 
+
+Amiga: The Dream Machine 24 
+
+Review of the New Amiga Computer Jon Freeman 
+
+Game of The Year Awards 41 
+
+Help Us Select the Best Games 
+
+DEPARTMENTS 
+
+Taking a Peek 10 
+
+Screen Photos & Brief Comments 
+
+Come Cast A Spell With Me 21 
+
+Computer Gaming in Japan Roe R. Adams III 
+
+Atari Playfield 23 
+
+Jack Tramiel and Gemstone Warrior David Stone 
+
+Sports Scoreboard 26 
+
+Sports Games Reviewed Rick Teverbaugh 
+
+Dispatches 27 
+
+Friendly Games Dan Bunten 
+
+Scorpion’s Tale 28 
+
+Phantasie Tips Scorpia 
+
+A Crock of Crawford 30 
+
+Process Intensity in Games Chris Crawford 
+
+Strategically Speaking 31 
+
+Playing Tips on Strategy Games 
+
+Micro-Reviews 36 
+
+The Railroad Works; Six-Gun Shootout 
+
+Commodore Key 40 
+
+Sound and Fury Roy Wagner 
+
+Reader Input Device 41 
+
+Game Ratings 48 
+
+100 Games Rated 
+
+
+3 
+
+
+
+When sorcery ruled, and trolls and mlnotaurs still walked this Earth, 
+a party of six Intrepid adventurers set out to find the Nine Rings 
+and use them to destroy the Dark Lord. This is your quest. 
+
+
+
+
+Look for thb new, exciting game 
+at your local computer/software 
+or game store today! 
+
+
+If there are no convenient stores 
+nearyou, VISA& Mastercard holders 
+can order direct by caiSng 800-227-1617. 
+ext. 335 {toll free), in California, call 
+800-772-3545, ext 335. 
+
+To order by mail, send your check to: 
+STRATEGIC SlMUUVTiONS, INC., 883 Stierlln 
+Road, Bldg. A-200. Mountain View. CA 
+94043. Please add $2.00 for shipping 
+and handling (California residents, 
+add 7% sales tax). All our 
+games carry a "14-day 
+satisfaction or your 
+money back" 
+guarantee. 
+
+
+WRITE FOR A 
+FREE COLOR 
+CATALOG OF 
+
+Ai I niiR 
+
+
+PHANTASIE is $39.95. 
+
+
+N. 
+
+
+On 48K diskette for Apple‘'ll with Applesoft ROM. II +. lie and lie. 
+Also on diskette for Commodore 64'" 
+
+
+Apple and CorniTiLKioro G4 aie tradeinarks of Afiple Computer. Int 
+and Commodore F:lf>ctroijK.5. Ltd.. r«fH.'Ctivdy. 
+
+O 1985 by StratepK. Simulations. Iik'. All nyhts reserved. 
+
+
+
+
+An attack by killer bees in the colorful 
+countryside. 
+
+
+
+■S 2! DAfiAU 
+
+
+
+STRATEGIC SIMULATIONS, INC 
+
+
+1 HEELE 
+
+2 SWAT 
+
+3 MAGNIFICO 
+
+4 OELD 
+
+5 HAMILTON 
+
+6 FAED 
+
+
+GNOME PRIEST OKAY 
+MINOTAU THIEF OKAY 
+HUMAN MONK OKAY 
+DWARF WIZARD OKAY 
+DWARF PRIEST OKAY 
+ELF WIZARD OKAY 
+
+
+GUILD MEMBERS L|IST P)URGE N)EW MEMI 
+R)ENAME A)OD TO PARTY 
+
+E)XIT GUILD 
+
+COMMAND ■ 
+
+
+The wave of deadly monsters continues 
+as dwarfish Kobolds threaten your party. 
+
+
+One of your comrades is injured by Ghouls 
+during a search of the dungeons, 
+
+
+A sample composition of your party show 
+ing race, class and status 
+
+
+Circle Reader Service #2 
+
+
+
+
+
+
+STRATEGIC STUDIES GROUP INVITE YOU TO ENJOY 
+
+MOTHER FINE HISTORICAL SIMUUTION 
+
+
+
+^ // 
+
+/ / 
+// 
+
+/ / 
+
+
+
+
+
+
+
+THE AIR WAR OVER 
+ENGLAND AND GERMANY 
+1939 - 1945 ... 
+
+
+PnRTSnOUTH 
+
+
+STRIKE 
+
+OPS 
+
+RECON 
+
+HARASS 
+
+RAID 
+
+niSSION 
+
+ABORT 
+
+
+
+
+
+
+i:2. KG2 .1 
+CANBRAI 
+Do 17Z 
+■ed. boBber 
+
+
+CREtl 
+fresh 
+veteran 
+AIRCRAET- 
+OPERHnO 
+TOTAL "18 
+
+
+DI&^^ 9 
+
+ETA tSSOhrs 
+I. dusk 
+
+FULL LOAD 
+2400 lbs 
+
+on op^" 4i''46 
+
+
+s+ 
+
+s+ + 
+
+
+
+eUROPB ABLAZE is a complete game system designed to bring to life the vital struggle in the air which raged over Europe for almost five years. 
+
+Three major scenarios, selected from the various phases of the war, are presented to simulate the changing fortunes of battle as Britain, at first 
+beleaguered by an ovenvhelming Luftwaffe, finally becomes the bastion from which American and British bombing forces wreak havoc upon 
+the German war machine. 
+
+Each scenario offers up to six command positions per side, any or all of which may be computer controlled. The player takes the roll of C in 
+C (Air Forces) and/or up to five subordinate commands. The result Is an entertaining and rewarding experience for either solitaire or group play. 
+
+Major bombing missions are planned twice per day (daylight ops at midnight, night ops at noon) and require target selection, course plotting, 
+speed and H hour determination and finally squadron allocation. Other operations available to strike aircraft include harassment, raid, and 
+recon missions. 
+
+Fighter aircraft perform intercept and patrol (both standing patrols and intruder patrols) ops in response to ground and radar sightings. These 
+ops can be launched at any time. 
+
+Targets range from city centres (population, industry, communications and port facilities) to radar stations, airfields and shipping lanes. 
+
+The weather routines have been carefully integrated into the game system and such occurrences as storm fronts, ground fog and moonlight 
+are certain to frustrate the would-be mission controller. 
+
+Each air commander is blessed (or cursed) with a comprehensive doctrine which may restrict his target selection, limit his escort allocation 
+and/or determine the combat actions of his air formations. Sometimes it’s not just the enemy which must be overcome, but also your own higher 
+command. 
+
+The depth and detail of this carefully researched simulation is made possibie soiely through the machine code programming skills of Roger 
+Keating and his unique talent for squeezing out the last ounce of R.A.M. The game features superb hi-res graphics and a very user friendly order 
+structure. 
+
+And furthermore... we have provided the creative gamer and historian with a complete game design kit. 
+
+This exceptional tool will allow you to create your own scenario variants as well as designing originai campaigns. To explain their use, the design 
+routines are illustrated with an entirely new scenario recreating the operations of the US 15th Air Force from Italy in May 1944. 
+
+
+AVAILABLE JULY 1985 FOR THE APPLE II FAMILY (64K) 
+
+AND AUGUST 1985 FOR THE COMMODORE 64. 
+
+Only $50.00 at all good software and game retailers or direct from Strategic Studies Group, 336 Pitt St, Sydney. 2000. 
+Australia. (02) 264-7560. Customers in the United States can send their cheque or money order to: 
+
+SSG (US), 1747 Orleans Ct, Walnut Creek. CA. 94598. 
+
+Circle Reader Service #3 
+
+
+
+
+CESSNA and MICRO PROSE 
+
+present the 
+
+Great American ^ ~ 
+
+LEARN TO FLY A REAL AIRPLANE 
+
+Contest Qpp COUPON AND 
+
+FREE FLYING LESSONS!!! 
+
+You get a coupon worth up to $30 towards a Cessna 
+“Discovery Flight” in every flying simulation product box — 
+Plus you can win a complete flight training course from 
+Cessna. Details in every box, or see your local dealer. 
+
+
+EAGLE 
+
+
+MAJOR BILL 
+
+
+Hold Onto your Helmet 
+This F-15 IS For Real! 
+
+
+“You’ll get all the sophistication and thrills o( 
+an actual fighter missiori. Take it from jA ^ 
+a jet fighter pilot - this ^ 
+
+
+simulation will keep yoCr 
+excited for a long time.” 
+
+
+F-15 COMPARISON 
+
+
+Feature 
+
+■Real” 
+
+F-15 
+
+F-15 
+
+STRIKE 
+
+Imitation 
+
+Game 
+
+1. Multiple Weapon Systems 
+• Cannon 
+
+Yes 
+
+EAGLE 
+
+Yes 
+
+Yes 
+
+• MK-82 Bombs 
+
+Yes 
+
+Yes 
+
+No 
+
+• Air-Air Missies 
+
+Yes 
+
+Yes 
+
+No 
+
+2. Sophisticated Electronics 
+
+• Heads Up Display 
+
+Yes 
+
+Yes 
+
+No 
+
+• Radar 
+
+Yes 
+
+Yes 
+
+No 
+
+• Electronic Counter Measures 
+
+Yes 
+
+Yes 
+
+No 
+
+• Inertial Navigation 
+
+Yes 
+
+Yes 
+
+No 
+
+3. Real Combat Missions 
+
+Yes 
+
+Yes 
+
+No 
+
+4. Developed and Tested by 
+
+Yes 
+
+Yes 
+
+No 
+
+Real Fighter Pilots 
+
+5. Aerobatic Flying (Loops, 
+
+Yes 
+
+Yes 
+
+No 
+
+Splits, and YoYos) 
+
+
+F-15 Strike Eagle is available for Commodore 
+64/128, Apple 11 and Atari XL/XE computers for 
+a suggested retail of only *34.95. Also for 
+Macintosh and IBM PC/PC Jr., fior a su^ested 
+retail of *39.95. Call or write for more 
+information or MC/VISA orders. 
+
+
+GREAT REVIEWS! 
+
+ANTIC -F-15 STRIKE EAGLE 
+
+Launch into the most exdting aerial combat since Star Raiders with the F-15 
+Strike Ei^... F-15 is an engrossing game which challenges pilots of all skill 
+levels..." Charles Jackson 
+
+USA TODAY - F-15 STRIKE EAGLE 
+
+"... this is more than the right stuff. Once you’ve gotten used to flying these 
+banks it will be hard to go back to just cniising flom LaGuaidia to Logan. F-15 is 
+definitely the only way to fly." Marc Randolph 
+
+ANALOG - F-15 STRIKE EAGLE 
+
+“...Don’t wait. RUN down to you local software merchant and buy a copy of F-15 
+Strike Ei^ today. Tomorrow may be too late!” Patrick J. Kelley 
+
+
+RUN- F-15 STRIKE EAGLE 
+“...'Ilie F-15 Strike Eagle is not an arcade game, 
+but, rather, one of the most realistic combat flight 
+simulators I’ve ever seen. If you’re looking for a 
+chance to experience some high adventure and 
+danger in a realistic and challenging foimat, F-15 
+Strike Eagle is for you.” Peter Paplaskas 
+
+
+Experience the Reality 
+of These Other Great 
+Simulations from 
+MICROPROSE! 
+
+
+
+
+SIMULATION • SOFTWARE 
+
+
+1 20 Lakefront Drive Hunt Valley, Maryland 21 030 301 -667*1 1 51 
+
+
+COMMODORE 64. ATARI. APPLE, MACINTOSH, and IBM are registered trademarks of 
+Commodore Business Inc.. Atari Inc.. Apple Computer Inc., and International Business 
+Machines Inc., respectively. Software Speech by Electronic Speech Systems of Berkeley, Ca. 
+
+Circle Reader Service #4 
+
+
+
+
+
+Daring Attack 
+Heiicopter Action 
+in the AH-64 Apache 
+
+
+Exciting Speech and 
+Graphic Air Traffic 
+Control Action! 
+
+
+You are in Command - 
+D-Day to the 
+Battle of the Bulge! 
+
+
+
+
+
+
+Do You Know Us? 
+
+If you’re into board wargaming, you probably do. For 10 
+years we’ve been number one in historical accuracy and in- 
+novative design. Our games have won every award from the 
+Charles Roberts to the Games 100. We know history and game 
+design better than anyone else in the business. 
+
+But Do We Know Computers? 
+
+You bet we do. Take a look at Chickamauga: it uses the 
+Atari’s capabilities to their fullest, from player-missile graphics 
+to joystick. Of course, it’s written entirely in machine language. 
+
+Cliickainausn’ The Battle 
+
+In September of 1863, the Confederate Anny of Tennessee, secret- 
+ly reinforced from Virginia by Longstreet’s Corps, reversed its 
+retreat to attack the pursuing Union army near Chickamauga Creek. 
+
+The battle that followed was one of the hardest fought and most even- 
+ly matched of the Civil War. 
+
+i hickamauga: The Game 
+
+You command a Union or Confederate army of 50,000 men: 
+brigades of infantry or cavalry with attached artillery'. The computer 
+keeps track of each man and gun, along with changing unit morale, 
+fatigue, and communication status. You can give your army orders 
+(8 different types) with surprising ease, with keyboard or 
+joy.stick. Orders include march and cautious moves, fire. V ¥ Dpsipnors' Wnrkshnn 
+
+melee, rest, fortify, etc. Both sides' movement and com- ^ w I A / p.o. Box 1646 
+
+bat arc shown simultaneously on a strategic display. VV Bloomington, Illinois 61702 1646 
+
+Circle Reader Service #5 
+
+
+
+.\ section of the battle map. The player is ready to move Law's 
+Brigade of Hoixl's Division. Long.slreet's Corps (the white X). 
+
+
+'A'l'nprecedcnted re.search and historical detail. 
+.Amazing ease of play. 
+
+♦ Tactical and strategic maps. 
+
+♦ Computer plays either side at three skill levels. 
+
+♦ Save game and play by mail options. 
+
+♦ Simultaneous hidden movement— limited intelligence. 
+
+♦ Alternate scenario starts on the battle’s 2nd day. 
+
+$i5 disk for Aliiri comimlers with at least 4SK and one disk 
+drive. If there is no store in your area, you can order direct 
+from GOW. .-Ud SI per itame for handling. 
+
+
+
+
+/This isntjust hype. We really do have the money./ 
+
+
+WANTED: 
+
+Worlds Greatest Adventures. 
+
+Reward: $1000 and Fame Call (soo) 227-6703. 
+
+
+ADVENTURE 
+CONSTRUCTiaN 
+SET -■ 
+
+
+
+
+ACS is your tool kit. More than 7000 parts to 
+build h'om. Power to spare! 
+
+
+
+Or make your own parts from scratch. Draw em. ACS is menu driven. It works with a positive Ready'inade segments of sci'fi, mystery & dragon* 
+
+Give 'em properties. Go for it! “sdck shift” ctxitroller. Easy as pie! type adventures included. A real bargain! 
+
+
+
+Mountains, oceans, forests & etc. are pre-built. Or 
+make your own landscapes. You re the boss! 
+
+
+Antazing fact #1: ACS makes adventures (& 
+imishes parts of yours) by itself. This is No Lie! 
+
+
+Music modules sound effects included Sceve 
+your adventures like movies. Be a maestro! 
+
+
+No arms control here! Endless weapons of your 
+design. (Endless armor & cures, fortunately.) 
+
+
+
+Complete, top-notch epic adventure included: 
+Rivers of Light by Stuart Smidi, audior of Ali Baha! 
+
+
+
+\ i 
+
+
+
+You get mamd 31 variatiens on 15 ^ Spells! 
+You get technology. You get religion. All ri^t! 
+
+
+
+tT< s 
+
+VRCAItWL (OHLV) 
+
+... .... - 
+
+3 ^ .. 
+
+VIN 
+
+9* 
+
+
+
+
+I-”** 
+
+■ r 
+
+1 
+
+□ 
+
+□ ^ 
+
+V\ 
+
+i ‘"TUii «.T« (B 
+
+58 .... 
+
+CHMHVt I’AIHI (.OLUaq ■ ipr 
+
+ptMii Maine* 
+
+
+can toon Si *aB toon 
+
+CaiT MOTHCI VICIUIC 
+
+sttctrWt>ieTMC-e 1— 
+
+aeuTrtoon 
+
+RftCSS BUTtON rSS OlHtR OPIlOHS. 
+
+
+
+
+
+Characters? How many you want? Make Break 
+em. Cast them into the world without a dime! 
+
+7 tutorial mini-adventures included! Generously 
+survivabte for those tentative first timers! 
+
+Design up to 15 different regions widi 16 different 
+rooms in each one. Space out! 
+
+When you’ve made a zippo-zocko GREAT ADVEN- 
+TURE, send it here. You ccxild win 1,000 smackers! 
+
+
+Adventure Construction Set 
+
+from Electronic Arts” 
+
+
+
+HOW TO WINi Send your adventure' eppies to Electronic Arts by 12/30/85. 3 winners will be selected by our judges. Tbeir decision: final. 
+Your adventure becomes “public domain" which means you can still get famous even if you don’t get rich. HOW TO ORDER: Visit your retailer 
+or call 800-227-6703 for direct VISA or MasterCard orders (in CA call 800'632'7979).To buy by mail, send check or money order to Electronic 
+Arts, EO. Box 306, Half Moon Bay, CA 94019. Add $3 to cover ir«ured shipping aiul handling. Indicate desired machine version. Allow 1-4 
+weeks for delivery. All EA (rroducts purchased direct have a 14 day "satisfaction or your money back” guarantee. PRICE & MACHINE AMVILABlLrrY: 
+C-64 $39.95. Apple lle/c $49.95. Cbming soon to IBM PC/PCjr $49.95.To receive our complete product catalog and direct order form, send 504 
+and a self-addressed,stamped envelope to Electronic Arts, Catalogue Offer, 2755 Campus Drive, San Mateo, CA 94403. 
+
+Circle Reader Service #6 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Don’t Panic! 
+
+Regular readers of CGW will notice 
+that there is a slight date change on this 
+issue. Our previous issue was our 
+June/July issue (5.3). This is our Sept/Oct 
+issue (5.4). No, you did not miss a myste- 
+rious August/Sept issue. At the request of 
+our distributors we are taking this action 
+so that each issue of CGW can be on the 
+newstand before the cover date on the 
+issue. 
+
+The bottom line is that there will only 
+be five issues this year instead of six. Thus 
+our next issue will be our Nov-Dec issue 
+(5.5). The Jan/Feb ‘86 issue will be 6.1. 
+Those subscribers whose subscription ex- 
+pires on or after the not-to-be issue 5.6 
+have had their subscription’s expiration 
+number extended one issue. 
+
+This date change makes life easier for 
+our retailers and we aim to make life easier 
+for everyone. 
+
+
+CGW Welcomes New Columns 
+
+Beginning with this issue CGW will 
+feature a regular column by Chris 
+Crawford. Those of you familiar with 
+Chris’ writing know that he is always 
+informative and often flamboyant. In 
+keeping with that spirit, Chris’ new 
+column will be called A Crock of Crawford . 
+
+We are also adding a Sports column 
+written by the very capable Rick 
+Teverbaugh. 
+
+
+ADVERTISERS 
+
+
+Avalon Hill 29,31,33,35 
+
+Balboa Game Co 25 
+
+Barac 32 
+
+Comp. Adversary 37 
+
+Computer Games + 40 
+
+Diverse Talents 9,10,12 
+
+Electronic Arts 8,45 
+
+Games Computers Play 44 
+
+Game Designer's Workshop 7 
+
+Gamesmanship 9 
+
+I ndeco 9 
+
+Lance Haffner Games 39 
+
+Krentek Software 38 
+
+Little Green Software 11 
+
+Hars Merhandising 13 
+
+Hicroprose 6,43 
+
+Mid-Eastern Software 41 
+
+Motivated Software 13 
+
+Nichols Services 39 
+
+Quorum Inf 1 47 
+
+Simulations Canada 36 
+
+Soft lore 46 
+
+Spectrum Holobyte 47 
+
+Strategic Simulations. . . 2,4,42,BC 
+
+Strategic Studies Group 5 
+
+Superware 9 
+
+Tevex 18-19 
+
+
+Why play to buy time when you can play to buy Columbia? 
+
+
+
+The new Play-by-Mail game of Economic World Domination 
+where your imagination is the only limit! 
+
+Rules book $4.00 
+
+Registration $3.00 
+
+Rules & Registration $5.00 
+
+We’ve found CARTEL to be so fun and exciting that we offer a money back guarantee on 
+the rules and registration fee. If, after reading the rules, you don’t think CARTEL is 
+everything we believe it is, return your rules for a complete refund of fees. You’ve nothing 
+to lose and the world to own with CARTEL! Send your check or money order to: 
+Diverse Talents, Inc. 
+
+Dept. PBM, P.O. Box 8399, Long Beach, CA 90808 
+
+
+Circle Reader Service #7 
+
+
+G/1MG9MW1SHIP 
+
+
+Largest Selection of 
+
+
+Computer Game Software 
+
+
+NOWIN 
+
+SOUTH 
+
+COAST 
+
+PLAZA 
+
+
+... Anywhere 
+
+• Arcade •Adventure •Strategy Ma„&pnone 
+
+Orders Accepted 
+
+
+3333 BRISTOL ST, COSTA MESA CALIFORNIA 92626 (714) 557-2447 
+
+
+NONVIOLENT FAMILY FUN AT AFFOROABLE PRICESI 
+
+Dawn of Civilization 
+
+A million years ago mankind was faced with two 
+great challenges - adequate food supply and defense 
+against the threat of invasion from unknown forces 
+DAWN OF CIVILIZATION gives you a chance to help 
+a tribe of early people feed itself, fend off invaders, 
+and reproduce to insure continuation throughout 
+generations Written in lOOAV machine language 
+lor one to four human or computer players, this 
+game is easy to learn, but difficult to master! Your 
+skillful play can insure the continuation of mankind 
+- can you meet the chalenge? 
+
+ALL ATARI^ - 16K disk or tape $10.95 
+
+After Pearl 
+
+Can you duplicate the amazing effort put forth by 
+the American forces after Pearl Harbor? AFTER 
+PEARL is an exciting strategic simulation of the war 
+in the Pacific. The game comes with a 40 turn cam- 
+paign covering the entire period from Pearl Harbor 
+to the capture of Iwo Jima The country's forces 
+are at your command, and 113 aircraft carriers, 
+battleships, and cruisers are included in the action. 
+AFTER PEARL will challenge you. either in its 
+solitaire version or against a human opponent. 
+lOOAV machine language programming keeps the 
+action in AFTER PEARL as fast as real life! 
+
+ALL ATARI- ■ 48K disk or tape $19.95 
+
+SUPERware 
+
+ORDER 2028 Kingshouse Rd Dealer 
+NOW' Silver Spring. MO 20904 Inquires 
+
+(301) 236-4459 Invited 
+
+MC. VISA. AMX. Check. M.O Accepted 
+Include $2 00 shipping. MO residents add 5% tax. 
+Write SUPERware for your FREE copy of BASIC 
+MAGIC I • programming tricks for the ATARI, 
+
+
+Circle Reader Service #8 
+
+
+
+PIK’EM 85 
+
+
+I COMFUEtE PRO POOTBAU. PREOtCnoU] 
+raOGBAM POR THE 19B5 NPt BEMkOM 
+
+}■«• Accurar* va 'Spnmr tamm iPAi 
+IbEAT the 8Pi«EADr^ 
+
+!# Pradictsd-Soor## Each W«ak "'.:' 
+#.S«8aan Schddula by Watii^eattt 
+w Recorda & RsaUh. - , , . , 
+
+Seorea by Waak & Teiiflt ' 
+
+'■ ■ UivlaiOFt Stafldihgs 
+
+Stats - AeoMhulWaiJ 4 Averaga 
+1983 - 1 984 Data Basa 
+
+* Prlntad Copy AM Seraans, 
+
+♦ Easy Updata •• PlayoBa/198S-,S 
+
+PROGRAM COMES UPDATED 
+THRU CURRENT WEEK 
+OF SEASON 
+
+^dPB SMS INCWOBS DI$K«> 
+BOCUU&iTATlON 
+
+A ComBtodora 84 
+AIBMFCrXT/AT 
+W TRS-80 MIH/IV 
+» Tandy :i eetyt^/2o<« - ' 
+
+
+63 % 
+
+
+m 
+
+
+m 
+
+
+Eneloftvd IS 948.95 for nu Plk'Em 85 
+residenta piaaae add 6% salostax) 
+
+
+
+
+PChack 
+
+
+Card# 
+
+
+
+Phoft® I 
+
+
+
+City 
+
+
+
+
+stale Z.p 
+
+INDECO 
+
+
+
+
+
+1 33-A W..t Chapman Fullarton, CA 92632 
+
+(714)526-1297 0 
+
+kaaSpeciall-sd Comfsutef Products Sinco 1980 
+
+
+Circle Reader Service #9 
+
+
+9 
+
+
+
+
+
+
+Access Software Inc 
+925 East 900 South 
+Salt Lake City, UT 84105 
+801-973-0123 
+
+
+BEACH-HEAD II: is a multi-scenario, 
+multi-level game for one or two 
+players. The player can choose either 
+offensive or defensive game-play roles. 
+Good graphics, animation, scrolling 
+playfields, sound effects and some 
+voice synthesis. A practice mode allows 
+players to develop various battle skills. 
+It also has a provision for recording 
+the top ten scores. BH II is a worthy 
+successor to the original BH. Joystick 
+required. C-64. 
+
+Circle Reader Service #15 
+
+
+Artworx Software 
+150 North Main St 
+Fairport, NY 14450 
+800-828-6573 
+
+STRIP POKER: Based on the 
+standard game of five card draw. Suzi 
+and Melissa are your opponents on the 
+standard "data" disk, optional disks 
+are available (including male 
+opponents). Hi-Res graphics. Mildly 
+amusing program, might be fun at a 
+party. By the way, the program cheats 
+
+
+
+STRATEGICON 
+
+presents 
+
+ORCCON 1986 
+
+
+A complete Strategy and Adventure 
+Game Convention featuring three full 
+days of tournaments, demonstrations, 
+seminars, exhibitors, prizes and 
+much, much more. 
+
+ORCCON 1986 is to be held at the 
+Los Angeles Airport Hyatt Hotel, 
+February 14th - 17th President’s Day 
+Weekend. Pre-registration is only 
+$15.00 if fxjstmarked by January 31st, 
+1986, and there are no separate 
+charges lor individual or events (a 
+STRATEGICON tradition). 
+
+And don’t miss L.A. ORIGINS ’86, 
+July 3rd - 6th at the Los Angeles 
+Airport Hilton Hotel, and GATEWAY 
+19M, August 30th ■ September 1st at 
+the Los Angeles Airport Hyatt Hotel. 
+To pre-register or for more 
+information, contact: 
+
+
+Diverse Talents, Inc. 
+ORCCON 1986 
+
+P.O. Box 8399 
+Long Beach, CA 90808 
+or call (213) 420-3675 
+
+YOUR BEST GAMING MOVE 
+IS IN SOUTHERN CALIFORNIA! 
+Circle Reader Service #10 
+
+
+from time to time. Be aware the 
+models are anatomically correct. 
+Joystick. Many computers. $39.95. 
+Circle Reader Service #16 
+
+COMPUBRIDGE: A tutorial for 
+learning to play bridge. Ten chapters 
+of text, eight quiz sections. Computer 
+generates practice hands and evaluates 
+play. Useful mostly for pure novices to 
+the game. Many computers. $24.95. 
+Circle Reader Service #17 
+
+
+Avalon Hill 
+4517 Hartford Rd 
+Baltimore, MD 21214 
+800-638-9292 
+
+SUPER BOWL SUNDAY: A statistic 
+based hi-res football game for the C- 
+64. Although there are only five basic 
+offensive plays (off tackle, sweep, flat 
+pass, short pass, long pass) you do 
+select ball carrier/receiver. The defense 
+has a large variety of options. Despite 
+the limited offense (e.g., no screens or 
+draws) the game is exciting and does a 
+good job of creating the "feel" of 
+viewing a game on the "tube". 
+Computer can play either or both 
+sides. 
+
+Circle Reader Service #18 
+
+
+
+BEACH-HEAD II 
+
+
+
+STRIP POKER 
+
+
+
+COMPUBRIDGE 
+
+
+STATIS PRO BASEBALL: If we had 
+the review copy of this game for our 
+baseball survey it would have ranked 
+quite high. The graphics are minimal 
+and the text is sparse but the technical 
+quality is quite good. Players are rated 
+for many non-stat categories (range 
+factor, catcher’s arms, etcj in the same 
+manner as Computer APBA. Stats are 
+compiled and updated. You can create 
+your own teams. If you are in the 
+market for a stat baseball game this 
+one should be considered. We like it 
+better than AH’s other baseball entry 
+- PRO MANAGER. Many computers. 
+$35.00. 
+
+Circle Reader Service #19 
+
+COMPUTER CIRCUS MAXIMUS: An 
+adaptation of AH’s board game of the 
+same name. Design your own chariot 
+and then try it out in the Colusseum. 
+Up to 12 players. Five race campaign 
+game with wagering. IBM. $25.00. 
+Circle Reader Service #20 
+
+Ba’rac Limited 
+
+PO Box 37206 
+
+Shreveport, LA 71133 
+
+
+STAR CRYSTAL: A solitaire text 
+adventure series based on the 
+
+
+
+SUPER BOWL SUNDAY 
+
+
+
+STATIS PRO BASEBALL 
+
+
+
+CIRCUS MAXIMUS 
+
+
+10 
+
+
+
+
+
+
+
+
+
+TRAVELLER science fiction roie- 
+piaying game system. Each episode is 
+played separately or in sequence as a 
+solitaire campaign. Five non-player 
+characters, 200 locations, 380 objects, 
+etc. Playing time is quoted at 10 to 50 
+hoursi The nice documentation 
+includes quite a bit of background 
+material regarding the TRAVELLER 
+series. Apple. 
+
+Circle Reader Service #21 
+
+Broderbund Software 
+17 Paul Drive 
+San Rafael, CA 94903 
+415-479-1170 
+
+CAPTAIN GOODNIGHT AND THE 
+ISLANDS OF FEAR: An arcade game 
+with an animated hero, superb 
+paphics and varied scenarios. Captain 
+Goodnight fights aboard tanks, planes, 
+boats, submarines and ski lifts to 
+defeat the evil Dr. Maybe and his 
+Doomsday Machine. Joystick required. 
+Apple $34.95. Circle #22 
+
+Berserker Works Ltd 
+PO Box 14268 
+Albuquerque, NM 87191 
+505-298-3237 Circle #23 
+
+WIZARD WAR: An interactive 
+fantasy war game by the creators of 
+Berserker Raids . You are the character 
+Prince Shan who must defeat the evil 
+forces led by the computer. The game 
+is an interesting variation in that it is 
+
+
+a true war game with fantasy themes. 
+You have standard war game items 
+such as range factors and target 
+selection, along with various magic 
+spells. IBM. $34.95. 
+
+PRIDE AND PREJUDICE: We get 
+hundreds of games a year into our 
+offices but this one is unique. You are 
+a young woman of the Regency Period. 
+Your goal is to marry the best possible 
+match and avoid spinsterhood. One to 
+six players with each player having 
+varied attributes - beauty, wit, grace, 
+etc. You attend parties, spread gossip 
+and keep an eye out for a wealthy 
+bachelor. Many computers. $34.95. 
+
+STARBALL: A 3-D game of 
+
+racquetball. Multilevel, real-time 
+action for one or two players in a fully 
+simulated four-wall court. Apple, C- 
+64. $29.95. 
+
+STARCLASH H: A strategic conflict 
+simulation, i.e. a fairly standard space 
+game of exploration, development and 
+warfare. Contains a nice short story by 
+Stephen Walton that sets the stage for 
+the game. IBM. $29.95. 
+
+
+FORCE 400: A game combining 
+elements of chess and checkers. The 
+result is a fairly interesting game of 
+strategy. For one or two players. IBM 
+and TRS-80. $34.95. 
+
+
+
+
+
+
+OF ouest: i 
+
+Mh«t i£ »our 
+
+
+in 
+
+i<iea P 
+
+tifmm 
+
+( 
+
+w ! Vm ^ 
+
+t 
+
+
+i 
+
+hwiteetSvlbe 51 7* % it 
+
+5 « 
+
+« » » » 
+
+
+Tp»»»U » * • 
+
+i t 
+
+55 S* 16 
+
+• I * 
+
+t SSII 598 
+
+t 
+
+T*t»S 15 91 1 i 
+
+
+tkxt SI *5 4 IS 
+
+
+
+mmu 
+
+
+ixni imim 4 .aaSB $ 
+
+
+Hrm Itint,- 
+
+
+Jtml I im 4 
+
+
+
+iiifsnitien ff !*«««« 
+
+
+
+
+
+WIZARD WAR 
+
+
+STARCLASH II 
+
+
+
+PRIDE & PREJUDICE 
+
+
+FORCE 400 
+
+
+
+Eamon - lee-men] adjective; 
+of or relating to the Adventure 
+Game System created by Donald 
+Brown, in which a player builds 
+characters by sending them out 
+on adventures. e.g.: There are 
+almost 1 00 EAMON Adventures.” 
+
+
+Apple II owners: 
+
+Super Eamon 
+Replace your old text-only 
+Eaaon llaster eith full color 
+graphics, aniaation, and fun. 
+SuperEaaon's riainHall has 
+acre shops to visit, and a 
+faster DOS speeds up your 
+adventuring. Recess any of 
+the 92 public doaain Eaaon 
+Rdventures S 20 
+
+The Haunted. House 
+The first graphics adventure 
+for Eaaon fans. Full color 
+graphics, a houseful of evil 
+aonsters, and a full aoon to 
+bootl Requires either Super 
+Eaaon, or an Eaaon haster 
+disk i 13 
+
+IBM-PC and C-64 owners: 
+
+Eaaon aill be available for 
+your coaputer sooni Urite 
+for aore Info on the Eaaon 
+universe! 
+
+
+Sajwr Etenon anil The HwintedHoaee reqaire 
+•ny Apple n with 64k and Appleaoft. 
+
+A ooioT monitor ic leooenmended. 
+
+Send check or money order, or write a* 
+tor more inforinttion: 
+
+little green software 
+
+DeptC-1 PO Box 459 
+Glenwood Landing, NV 11547 
+
+Pleaae add $2 per order tor poetage. 
+
+NT State reqoiree oe to collect ealea tax 
+on all *ale« elupped to NT addieeeee. 
+
+
+Little Green Software sells 
+and supports copyrighted 
+softwore related to the 
+
+Eamon universe. 
+
+- 
+
+Circle Reader Service #11 
+
+
+11 
+
+
+
+
+
+
+
+
+Big Ben Games, Ltd. 
+
+1765 Maple Street 
+Northfield, IL 60093 
+312-446-610 
+
+ATARI SMASH HITS #1: Big Ben is 
+the importer for a large number of 
+English games. This entry is a 
+collection of arcade items. Jet Boot 
+Jack, Firefleet, Dan Strikes Back, 
+Captain Sticky’s Gold and Hyperblast. 
+Atari. $16.96. Circle #24 
+
+CBS Software 
+One Fawcett Place 
+Greenwich, CT 06836 
+203-622-2525 
+
+DR. SEUSS - FIX-UP THE MIX-UP 
+PUZZLER: A delightful puzzle game 
+for the young (ages 4 and up). Pieces 
+of Dr. Seuss characters, such as the 
+Cat in the Hat, the Grinch and the 
+Star-Bellied Sneetch, are mixed 
+together in a puzzle. The child must 
+unscramble the puzzle, at which point 
+the characters become animated. 
+Emphasis on problem solving, pattern 
+recognition and memory skills. Many 
+computers. $29.95. Optional use with 
+Muppet Learning Keys. circle #25 
+
+Cygnus 
+PO Box 67826 
+Webster, TX 77598 
+713-486-4163 
+
+
+STAR FLEET I: The first in a series of 
+
+
+complex space strategy games. It also 
+contains a role playing concept as you 
+start out as a rookie cadet in the fleet 
+and attempt to progress to admiral. 
+Extensive use of color and sound. The 
+98 page manual should be the tipoff 
+that this is not a Star Trek type game. 
+A lot of complex decision-making is 
+required for success. The 
+documentation is easily among the 
+best we have ever seen for a game 
+program, it rivals an IBM hardware 
+manual. Can only be described as 
+"state-of-the-art" for space games. 
+IBM. $49.95. Circle #26 
+
+Davidson & Associates 
+
+6069 Groveoak Place #12 
+
+Rancho Palos Verdes, CA 90274 
+
+213-373-0971 Circle #27 
+
+MATH BLASTER!: Eye-catching 
+graphics, animation, bright colors and 
+sound effects to hold a child’s interest 
+in learning math. Actually an arcade 
+game that incorporates four different 
+math learning activities. Includes an 
+editor so that parents or teachers can 
+add more problems. 1st through 6th 
+grades. Apple, IBM Sc C-64. $49.95. 
+
+
+SPELL ITI: All the Davidson products 
+utilize graphics, animation and sound 
+effects to encourage a child’s 
+interaction with the learning process. 
+Spelling is a real challenge (interest- 
+wise) but this program has succeeded 
+
+
+in bringing life to a dull subject. The 
+arcade game seems well designed for 
+the intended age group (10 years and 
+up). Also has an editor to add your 
+own words. Apple, IBM & C-64. 
+$49.95. 
+
+
+Digital Kamp Group 
+1737 Walnut Grove 
+Decatur, IL 62526 
+
+CLASH OF WILLS: The scope of this 
+game is nothing less than the war in 
+Europe 1940-45. Includes production, 
+strategic air, weather, sea movement 
+(including amphibious assaults), 
+movement and combat. The computer 
+will play the Western Allies, the 
+Soviets or both. The hardcopy map is 
+a minus in that it is difficult to 
+interpret terrain features and 
+objectives. However, battles within the 
+game are resolved on a Strategic 
+Overview Map. Documentation is 
+minimal but adequate. Atari. $39.95. 
+
+Circle #28 
+
+Electric Transit /Electronic Arts 
+2756 Campus Drive 
+San Mateo, CA 94403 
+415-671-7171 
+
+WILDERNESS: A simulation of a 
+survival trek through the Sierra 
+Nevada mountain range. Three- 
+dimensional graphics, has correct 
+environmental details and survival 
+tools, plus realistic human responses to 
+the conditions. Your plane has crashed 
+
+
+
+Vorionts, Intervieujs and Profiles for those uiho enjov 
+reading, writing ond using them. 
+
+The V.I.P. of Gaming Magazine, published quarterli,) through June of 1 986 
+and bi-monthly thereafter, is an 1 1 ", 48-64 page professionoi quality 
+publicotion of the experimental ideas from neoi ujriters, designers and 
+ploytesters as lueli as an outlet for creative professionals and "official" 
+vorionts and errata from the game companies themselves, fls a "users" tool 
+for further enjoyment of your favorite games. The V.I.P. of Gaming covers the 
+whole hobby spectrum by department and is a must for the gamer seeking 
+new challenges and ideas. 
+
+Sompie copies, ovoioble after June, 1985, ore $3.50 each. 
+
+4-issue trioi subscription $12.00 ($10.00) 
+
+6-issue subscription $18.00 ($15.50) 
+
+1 2-issue subscription $36.00 ($29.00) 
+
+(fltnounts in parenthesis are speciai introductorv subscriptian prices goad through Sept. 4. 1 985. ) 
+
+To subscribe Co or obtain infarmation about writing for The V.I.P. of Gaming 
+Mogozine, write to: 
+
+Circle Reader Service #12 
+
+Diverse Talents, Inc, Dept. VIP, P.O. Box 8399, Long Beach, Cfi 90808 
+
+
+
+STAR FLEET I 
+
+
+12 
+
+
+
+
+
+
+
+
+
+
+
+mm 
+
+m- 
+
+
+tmum a 
+cm\m i 
+
+
+ssaw; 5S 
+
+
+mm at mm- 
+
+im it- 
+
+
+w avim 
+m nmt, 
+
+
+>na 't ■ i»9r 
+
+itKiSjs *v «♦?«■*<» 
+
+. ^U*»PlXl^S> 
+
+
+■«»2»To !««*«» 1 
+
+*> H»o»« r.% 
+
+
+Circle Reader Service #13 
+
+
+in the wilderness. You must use the 
+few remaining supplies and equipment 
+(including a topographical map) to 
+help you survive and reach a distant 
+ranger station. You will face rough 
+terrain, harsh weather and wild 
+animals. The underlying programming 
+is sophisticated, this is a simulation - 
+not a game, although it can be enjoyed 
+on that level. The documentation 
+includes an excellent survival guide 
+that would be adequate to take on a 
+real-life wilderness hike. A new and 
+interesting simulation topic that comes 
+off quite well. Apple. Circle #29 
+
+Infocom 
+
+125 Cambridge Park Dr 
+Cambridge, MA 02140 
+
+WISHBRINGER: Another addition to 
+the Infocom line of interactive fiction 
+games. In Wishbringer you’re a postal 
+clerk in a small village called Festeron. 
+Your once-quiet town becomes the 
+focal point for a titanic struggle 
+between Good and Evil. You must find 
+the magic stone known as Wishbringer 
+and use its powers to make your town 
+safe again. Package includes excellent 
+(and beautifuO documentation, postal 
+map and ’’magic" stone. Many 
+computers. Rated introductory level 
+by Infocom. Circle #30 
+
+Prism Software 
+26600 Southfield Rd 
+Lathrup Village, MI 48076 
+313-659-5067 
+
+SITUATION CRITICAL: A three 
+
+
+phase arcade game. First is a mission 
+to find and assemble parts of a bomb, 
+requiring good reflexes and mapping 
+skills. Phase two is a cave battle. 
+Three is a bombing run over the Plains 
+of Xarlon (nice graphics on this phase). 
+Apple, Atari & IBM. $29.95. 
+
+Circle #31 
+
+Radarsoft 
+c/o ACK Inc. 
+
+655 John Muir Dr. #E411 
+San Francisco, CA 94132 
+415-239-5357 
+
+MAPS U.S.A.: Gives the player a 
+helicopter race in search of states, 
+cities and waterways spread out below 
+in smooth-scrolling graphics. An 
+educational program that teaches 
+political geography and topology. 
+Designed for ages nine and up. 
+Radarsoft is the best-selling software 
+company in the Netherlands. Also 
+available are Maps Europe and Maps 
+World.C-64. Circle #32 
+
+Ram-Tek Co. 
+
+6752 Covington Creek Trail 
+Fort Wayne, IN 46804 
+219-432-2455 
+
+WIZZARDZ & WAR LORDZ: 
+Adventure role-playing fantasy. 15 
+level dungeon where you search for 
+hidden treasure and battle the assorted 
+fiends. Eight classes, six races and over 
+1,000 pieces of equipment to arm 
+yourself with. 3-D graphics and real- 
+time action. IBM 128K. $49.95. 
+
+Circle #33 
+
+Continued on pg. 38 
+
+
+SPELL IT 
+
+
+CLASH OF WILLS 
+
+
+WILDERNESS 
+
+
+WIZZARDZ & WAR LORDZ 
+
+13 
+
+
+Circle Reader Service #14 
+
+
+iti m m mm 
+
+ii) Mi? i?i MS 
+
+m KIT 
+
+
+mmm'. 
+
+
+Gonpetition Karate 
+
+
+THE ULTIMATE IN MARTIAL 
+ARTS SIMULATIONS 
+
+
+For 
+
+Apple ® II 
+
+
+An action/strategy K ^ ’ 
+game featuring. . . V'"^\ 
+
+
+• individual fighter creation 
+
+• multi-player participation 
+
+• five martial art styles 
+
+• workouts with instructors 
+
+• belt rank promotions 
+
+• four tournament divisions 
+
+• record of top 10 fighters 
+
+
+MOTIVATED SOFTWARE, INC. 
+
+
+5i8\0.t.0, 
+
+
+80 Rancho Drive, Mill Valley, CA 94941 (415) 383-9005 
+
+
+VISA and Mastercard accepted 
+
+Include S2.00 shipping and handling. 
+
+California residents add 6.5% sales tax 
+Apple and Commodore 64 are registered trademarks of Apple 
+Computer. Inc. and Commodore Electronics, Ltd., respectively. 
+
+
+AATARI 
+
+
+"Adventure Const. Set S35,95 Miitilwheel $28.95 
+
+"Skytox $29.95 Maxi Golf $22.95 
+
+
+Adventure Writer . . 
+Adventure Creator . 
+Atari Touch Tablet . 
+
+
+$19.95 Microlge BB84 Team DK $14.95 
+
+$19.95 Mychess II $22.95 
+
+$41.95 Operation Mkt Garden $32.95 
+
+
+Aztec/Datamost .... $16.95 Paperclip $41.95 
+
+Basic XL (R) $52.95 Pinball Const. Set... $26.95 
+
+Carrier Force $38.95 Print Shop $29.95 
+
+Cartoonist/Apx-Antic . $16.95 Printer Driver C Set . $16.95 
+Clear For Action .... $22.95 Prt Shop Gr LIB DK #2$18.95 
+Colonial Conquest ..$26.95 Saratoga/Apx/Antic $13.95 
+
+Computer Ambush . . $38.95 Serpent's Star $26.95 
+
+Computer Duarterback $26.95 Six Gun Shootout . . . $26.95 
+Crossword Magic ... $34.95 Slap Shot Hockey ..$17.95 
+
+Decision in the Desert $26.95 Spy Vs. Spy $23.95 
+
+Field of Fire $26.00 Star Voyager $12.95 
+
+Final Legacy $16.95 Syncalc $34.95 
+
+Galahad/The Holy Grail $12.95 Synfile + $34.95 
+
+Gemstone Warrior . . $24.95 T.A.C $29.95 
+
+Grf American CC Race $23.95 Tapper $30.95 
+
+
+Jumpman or Jpmn Jr. $14.95 War in Russia $48.95 
+
+Kennedy Approach . . $23.95 Wishbringer $25.95 
+
+M.U.L.E $26.95 Wombats I $19.95 
+
+(f## Atari 520ST (w/ monitor, mouse & drive) $699.96 
+
+##Panasonic KX-P1090 Printer (works w/P. Shop) $199.95 
+
+ItAtari 1050 Disk Drive $164.95 
+
+#Atari 130XE (128K) $149.95 
+
+Microprint (printer interface-works w/P. Shop) .. $35.95 
+Muppet Learning Keys (ages 3 i up w/software) . $43.95 
+
+P.O. Party Duiz Game (w/4 controllers) $34.95 
+
+NDTE: Special Shipping Charges 
+
+(t - $4.00 "Available end of July 
+
+#(t - $7.00 For IBM prices contact 
+
+###-$10.00 Dept. x15 
+
+M ars Dept. aii 
+
+ERCHANDISIN6 15W615 Diversey 
+
+
+(312) 530-0988 
+
+
+Elmhurst, IL 60126 
+
+
+Add $3.00 shipping per order in Continental U.S. COD. S2.50 
+extra. IL Resioents add 6 1/4%Sale$ tax. Due to our low prices, 
+all sales are final. All defective returns must have a return 
+authorization number. Prices & availability subject to change. 
+No credit cards accepted. 
+
+WRITE FOR FREE CATALOG 
+
+
+•IrtMM* 
+
+
+MirHi aaae 
+
+
+MAPS U.S.A 
+
+
+
+
+
+
+SITUATION CRITICAL 
+
+
+
+
+
+
+
+
+
+
+
+
+
+OPeMfNMr 
+
+MMumer 
+
+
+
+Name: 
+
+Operation Market -Garden 
+
+Type: 
+
+Wargame 
+
+Apple II, Atari, C-64 
+
+Chuck Kroegel & David Landrey 
+
+System: 
+
+Author: 
+
+Price: 
+
+$49.95 
+
+Publisher: 
+
+strategic Simulations Inc. 
+
+Mountain View, CA 
+
+
+This latest SSI game of WW II on the western 
+front takes its theme from the Allies attempt to 
+capture the industrial Ruhr district of Germany in 
+late 1944. It involved seizing bridges across the 
+many waterways of Holland, with paratroops, and 
+sending an armor spearhead rolling north as fast as 
+possible to secure the corridor. Then, hope- 
+fully,they could break eastward into Germany, 
+north of the Rhine river. It was a daring gamble 
+that failed at the last crossing, thus giving the title 
+"A Bridge Too Far" to a book and a movie on the 
+subject. 
+
+Operation Market- Garden is played on a map 
+showing Holland from the Belgian border north to 
+the town of Arnhem on the Rhine. It is SSI’s 
+standard 31 by 32 hex grid scaled to about 2 miles 
+per hex. Terrain types are clear, forest, rough and 
+town. Major rivers are distinguished from smaller 
+streams and canals. And, of course, there’s the all 
+important road net along which the Allies must 
+
+
+channel their attack in order to keep on their 
+timetable. 
+
+There are also many bridges, most of which can 
+be destroyed. The German player has no control 
+over this; there is roughly a 30% chance (it varies 
+with the difficulty setting) that a bridge will be 
+blown by the German garrison when the first 
+Allied unit attempts to cross. In reality, they were 
+ALL destructible, but the three major rivers in the 
+north have but one bridge across them. It would 
+make the game too much of a crap-shoot if they 
+could be blown after the Allies had struggled north 
+for five or six days. They will usually be well- 
+defended anyway. Blown bridges can be repaired 
+by Allied Engineers. 
+
+
+
+14 
+
+
+
+
+The game is 10 turns long and the sequence of 
+play is very simple. Each turn is one day and 
+begins with the mundane activities of determining 
+weather, allocating air strikes, checking supply and 
+placing reinforcements on their entry hexes. Once 
+these chores are out of the way, the fun begins. 
+
+The day is broken into 4 phases. First, the Allies 
+move and attack, then the Germans, then the Allies 
+again and finally the Germans again. Since 
+everything costs operation points, many units may 
+use them all up in the first phase of the day and 
+have nothing left for the second phase. A typical 
+Operations Phase will have the player issuing orders 
+to every friendly unit on the map. Movement and 
+mode changes (from normal to travel or vice-versa) 
+are executed immediately but combat is deferred 
+until all movement is complete. It is often 
+important to move your units in just the right 
+sequence to keep them from obstructing each 
+other’s movement and to have them attack in the 
+right order. This is important because only the first 
+attacker uses full combat strength. Once you make 
+a move, you cannot take it back or change it but 
+you can use up part of a unit’s Operation Points, 
+leave it and move one or more other units, and 
+then return and move the first unit some more. 
+
+While the basic game is a good one, SSI has 
+provided many options to keep it from getting 
+stale. Not only are there four levels of difficulty, 
+but you can choose to play with Advanced rules 
+(the basic set is considered Intermediate). These 
+extra rules make the Allied player trace supply 
+lines to each unit supplied by air (tedious), prevent 
+either player from knowing the strength of enemy 
+units, allow both to control advances after combat, 
+and introduces Command Control into the game. 
+This last is an operation point penalty imposed on 
+any unit that gets too far from its headquarters 
+unit. 
+
+For additional challenge, you can play with 
+hidden units — the only enemy units you can see 
+are those that are adjacent to your forces. For 
+variety, you can start with units in their historical 
+locations or you can select free set-up and pick 
+new initial drop zones for Allied paratroopers. The 
+starting German positions change too but the 
+German player has no control over them. 
+
+The weather can also be either historical or 
+random. Cloudy days restrict the amount of air 
+support and the number of airborne reinforcements 
+for the Allies. Overcast days prevent both. Playing 
+with historical weather means both sides know 
+exactly when the second and third drops will occur. 
+In solitaire play, the computer always plays the 
+Germans. It can be an easy or a tough opponent 
+depending on the level of difficulty selected. Small 
+battles develop around each drop zone, the most 
+desperate being farthest north. The way units are 
+jumbled together without well-defined lines and 
+the uncertainty about where, when, and in what 
+strength the enemy will appear next keep the game 
+interesting for both sides. Even better, an entire 
+game can be concluded in a single evening. I 
+recommend this game to all WW II fans. 
+
+
+
+Granted that the good people at SSI 
+brought out the first good historical com- 
+puter wargame, that the quality of their 
+games has only been challenged recently, 
+and that the breadth of their line of games 
+is unsurpassed. The following list is offered 
+in the spirit that ANYTHING can be im- 
+proved. While the Emperor is definitely 
+dressed, he’s been wearing the same suit 
+long enough that it’s beginning to get shiny 
+at the knees and elbows. We need. . . 
+
+1. A better player interface. A mouse 
+would be a much better way to move the 
+cursor than the 1 to 6 keys. Even the newer 
+Apple IPs can support mice. Menus, help 
+screens, and good messages would make SSI 
+games much easier to play and understand. 
+
+2. Maps that look more like maps. 
+Admittedly this will be hard given the cur- 
+rent limits on color and resolution, espe- 
+cially in the Apple II. 
+
+3. A more intelligent computer opponent; 
+one that can beat us by guile instead of by 
+shaving odds and increasing strength. 
+
+4. More variety from the computer op- 
+ponent. One that might try to wipe out the 
+British 1st Airborne in one game and take 
+and hold Arnhem the next. 
+
+5. Better tutorials for learning the game 
+system. On-screen, context sensitive help 
+would be great but requires lots of room on 
+disk and in memory. A tutorial section in 
+the manual would help also. 
+
+Bob Proctor 
+
+
+15 
+
+
+
+
+FOBormUR 
+
+
+
+Campaigns 1813-1815 and Carrier Force from SSI, 
+Grey Seas, Grey Skies and Fall Gelb from 
+Simulations Canada, and Carriers At War from 
+SSG. 
+
+Finally, bracketed by the two extremes, we find 
+by far the most populous class of wargames. These 
+are games which use limited intelligence as a con- 
+scious design feature, but which use more as an 
+added feature where ever it fits more that as a 
+central design point. Actually, it seems that de- 
+signers want to do a good job, but end up with less 
+than ideal treatments because of programming con- 
+straints. It does not take a West Point graduate to 
+recognize some of the obviously unrealistic repre- 
+sentations on the market, so what else could it be 
+but an inability to find programming solutions? The 
+obvious case in point is Close Assatdt from The 
+Avalon Hill Game Company. This game is no 
+longer "current" but it is such an outstanding exam- 
+ple of an off-handed approach to fog of war that it 
+begs for a mention. Close Assault is loosely a com- 
+puterized version of the classic boardgame Squad 
+
+
+Fog of war and limited 
+intelligence have become two of 
+the most popular catch-phrases 
+of computer wargaming. No, 
+they do not refer (respectively) 
+to fighting in London and the IQ 
+of your commanding officer. 
+
+They both have a kind of loose 
+definition as those factors in 
+warfare which force command 
+decisions to be made without full 
+knowledge of all pertinent 
+factors in the combat. Limited 
+Intelligence is certainly not a 
+new concept; it was recognized 
+as a big potential for computer- 
+moderated games well before 
+there even were any on the mar- 
+ket. Considering the potential, it 
+is interesting to see how the 
+treatment of limited intelligence 
+in computer wargames has 
+evolved over the years. 
+
+When you buy a computer 
+wargame, you can expect one of 
+three possible treatments of the 
+fog of war issue. The treatment 
+will be a function of the depth 
+of simulation or design intent, 
+and no one approach is always 
+"right"; it depends on how the 
+design is handled. The first level 
+is to purposely ignore intelligence matters com- 
+pletely. This would be a game in which all units of 
+both sides are open to free inspection, and corre- 
+sponds closely to most board wargames. Since this 
+approach wastes one of the greatest assets of the 
+computer, it is not surprising that only a few games 
+fall in this category anymore. There were several 
+examples of this approach among the earliest com- 
+puter wargames when "state of the art" consisted of 
+translating a good board wargame to the computer 
+pretty much word for word. You still find games 
+published with this perspective in cases "where lim- 
+ited intelligence is not the focal point of the design. 
+
+At the other end of the spectrum from games 
+which ignore or deny limited intelligence are a few 
+which use battlefield intelligence as a focal design 
+point. In these games, accurate portrayal of the 
+frustration and uncertainty of a battlefield com- 
+mand is central in the design. Games in this cate- 
+gory may or may not be good on other levels, but 
+they should at least paint an appropriately foggy 
+picture of warfare. Examples include Napoleon's 
+
+
+A Critique of Limited inteii^ence" 
+in Wargames 
+
+
+by Jay Selover 
+
+
+16 
+
+
+Leader (at least the first three scenarios and one 
+mapboard). The computer game attempts to go one 
+step past the boardgame in "limited intelligence". It 
+does keep enemy squads hidden from view until 
+one of your units actually "sights" them. The prob- 
+lem is that once the units are sighted, they remain 
+on the map for the rest of the game. It does not 
+matter how far away they move or how many 
+buildings are between your units and them, they 
+always remain in clear view! 
+
+Obviously, there was a limitation inherent in the 
+programming approach used in Close Assault which 
+made it too difficult to rehide exposed squads. 
+
+And, it is nice to see that perhaps the greatest 
+strides in computer wargaming in the last few years 
+have been in programming capability. Still, there 
+are plenty of recent cases of what appears to be 
+"convenience programming" which gives "limited 
+intelligence" aspects of the design short shrift. Gary 
+Grigsby has put out three very good games with a 
+common system; Guadalcanal Campaign, Bomb 
+Alley, and North Atlantic ‘86 . All three of these 
+give both players complete and true knowledge as 
+to the damage inflicted on a task force by an 
+airstrike. That simply is not an accurate representa- 
+tion, especially in the World War II games. Not to 
+pick on Gary Grigsby (but let’s anyway), he re- 
+cently came out with War In Russia, which is an 
+excellent game. It really is 
+one of my favorites, but... 
+
+In War in Russia one exe- 
+cutes strategic movement 
+while one’s opponent is away 
+from the screen. It is possible 
+to shuffle the placement of 
+your forces to a large extent 
+from turn to turn without 
+giving a hint of what is hap- 
+pening. If your opponent at- 
+tacks a hex and badly damages a unit, you could 
+pull it out and replace it with a completely new 
+unit without your opponent having any idea. Can 
+you imagine a German commander reporting that 
+there were still Russians manning the line in front 
+of him, but that he could not tell how many, what 
+kind of artillery support they had, or even what 
+unit or units they were? Also, if two units are in a 
+hex, your opponent cannot even tell what type of 
+unit either is. A favorite ploy for the Russians is to 
+stack an empty air group on the front line to make 
+a hex appear to be strongly held when it really just 
+has one weak infantry unit. 
+
+Lest you get the impression that Gary Grigsby 
+or even SSI are my targets here, let’s just mention 
+some others. Carriers At War is a terrific game and 
+has a generally excellent limited intelligence "feel", 
+but even it slips up on a few points. There are 
+several way to spot an enemy task force; carrier- 
+based search planes, reconnaissance planes, and 
+even coastwatchers. The designer’s notes in the 
+game inform us that the reliability of a sighting 
+depends on who makes it (this makes perfect 
+sense). Unfortunately, when you get a sighting re- 
+port on an enemy task force, you are not told who 
+made the sighting. If the sighting is near land it 
+could have been a reliable coastwatcher or it could 
+have been one of your bleary-eyed carrier pilots 
+
+
+reporting six destroyers as six fleet carriers. Also, 
+you get some information about the success of an 
+airstrike on an enemy fleet, but when you launch a 
+strike on an enemy airbase, you learn virtually 
+nothing of the success of the raid. You never get 
+any estimate of how badly the runway is (if at all). 
+
+Finally, since I started with The Avalon Hill 
+Game Company, it is only fitting that I finish with 
+one of their recent products. The "Bismarck" sce- 
+nario in Dreadnoughts is a solitaire simulation of 
+the breakout, hunt for, and death of the Bismarck 
+in 1941. It really is excellent in the "fog of war" 
+department. (The two player "Battle" scenario is not 
+considered here — it is an "all cards on the table" 
+shoot ’em up.) It is really amazing to see the vast 
+improvement in one company’s product from Close 
+Assault to Dreadnoughts . In fact I can find abso- 
+lutely no complaint with the "limited intelligence" 
+aspect of Dreadnoughtsl Unless... There is a com- 
+mon problem with computer wargames which is a 
+close cousin of "inappropriate limited intelligence". 
+That is; "incomplete documentation", and Dread- 
+noughts really has incomplete documentation. When 
+you first play this game, I can guarantee that your 
+intelligence picture will be incomplete because you 
+are not briefed on things that the commander of 
+the Bismarck would absolutely have known. You 
+are not given even rudimentary information about 
+
+the probabilities of success of 
+recon missions or of inter- 
+cepting an enemy force using 
+a "patrol" course, or the 
+probability of recovering a 
+floatplane in a given weather 
+at a given speed, or any es- 
+timate of British radio-direc- 
+tion finding capabilities (just 
+how good are they?). Thus, 
+there is no way to use your 
+intelligence gathering facilities as effectively as 
+would the true captain. 
+
+Fogging the war by shortchanging the rules and 
+explanations can be frustrating, but at least in the 
+case of Dreadnoughts, an excellent system waits to 
+be discovered beyond that. In too many other cases, 
+faulty or incomplete rules are just a thin veil over 
+an unrealistic "limited intelligence" treatment. 
+However, it is time for me to retract my fangs and 
+begin to soften my tone. Of course, I can pick and 
+choose my shots in an article like this; and you can 
+find fault with any game if you look hard enough. 
+And, of course, the handling of "limited 
+intelligence" has become more and more realistic 
+over the last four years in particular. The main 
+thing for designers and programmers to bear in 
+mind is that "convenience programming" is noticed 
+as at least a blemish on the final product, and that 
+we do understand and appreciate historical and ap- 
+propriate "limited intelligence" in our computer 
+wargames. 
+
+
+Vote for the Game of 
+the Year — Page 41 
+
+
+It is interesting to see how the 
+treatment of limited intelligence 
+has evolved over the years 
+
+
+17 
+
+
+
+
+THE MOST CHAUENGING GAMES 
+AT THE MOST REASONABIE PRKES 
+
+
+INFOCOM 
+
+OUR 
+
+PRICE 
+
+□ 
+
+
+OUR 
+
+PRICE 
+
+GSQ1 
+
+Cutthroats $27 
+
+Deadline $34 
+
+Enchanter $27 
+
+Hitchhikers Guide/Galaxy $27 
+
+Infidel $30 
+
+Planetfall $27 
+
+Seastalker $27 
+
+Sorcerer $30 
+
+Starcross $34 
+
+Suspect $30 
+
+Suspended $34 
+
+Wishbringer $27 
+
+Witness $27 
+
+Zork 1 $27 
+
+Zork II, III $30 
+
+Four-in-one-Sampler $ 6 
+
+Invisiclues $ 6 
+
+• 
+
+• 
+
+$24 
+$30 
+$24 
+$24 
+$27 
+$24 
+$24 
+$27 
+$30 
+$27 
+$30 
+$24 
+$24 
+$24 
+$27 
+$ 6 
+$ 6 
+
+• 
+
+■1 
+
+• 
+
+• 
+
+• 
+
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+
+• 
+
+• 
+
+• 
+
+
+• 
+
+• 
+
+• 
+
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+
+• 
+
+• 
+
+• 
+
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+• 
+
+
+ELECTRONIC ARTS 
+
+OUR 
+
+PRICE 
+
+□ 
+
+
+OUR 
+
+PRICE 
+
+□B 
+
+Adventure Construction Set 
+
+^3^ 
+
+
+
+
+
+• 
+
+Archon 
+
+$24 
+
+• 
+
+• 
+
+$16 
+
+• 
+
+• 
+
+Archon II: Adept 
+
+$27 
+
+
+
+$23 
+
+• 
+
+• 
+
+Cut & Paste 
+
+$24 
+
+• 
+
+• 
+
+$16 
+
+• 
+
+• 
+
+Financial Cookbook 
+
+$34 
+
+• 
+
+• 
+
+$27 
+
+• 
+
+• 
+
+Mail Order Monsters 
+
+
+
+
+$24 
+
+
+|Q|I 
+
+M.U.L.E. 
+
+
+
+
+$16 
+
+• 
+
+• 
+
+Murder on the Zinderneuf 
+
+$24 
+
+• 
+
+• 
+
+$16 
+
+• 
+
+• 
+
+Music Construction Set 
+
+$27 
+
+• 
+
+• 
+
+$16 
+
+• 
+
+• 
+
+One on One 
+
+$27 
+
+• 
+
+• 
+
+$23 
+
+• 
+
+• 
+
+Racing Destruction Set 
+
+
+
+
+$24 
+
+
+
+Realm of Impossibility 
+
+
+
+
+$16 
+
+• 
+
+• 
+
+Seven Cities of Gold 
+
+$27 
+
+• 
+
+• 
+
+$23 
+
+• 
+
+• 
+
+Sky Fox 
+
+$27 
+
+• 
+
+
+$23 
+
+
+
+Wilderness 
+
+
+
+
+
+
+
+
+
+
+SSG 
+
+
+SIR-TECH 
+
+
+INFOCOM 
+
+
+E LECTRONIC AFV K- 
+
+
+r~ 
+
+
+1 U 
+
+
+SSI 
+
+
+SIMULATIONS CANADA 
+
+
+MICROPROSE 
+
+
+.AVALON HILL 
+
+
+TEVEX Triumphs! You start with 
+the most challenging games 
+designed for the most popuiar 
+brands of personal computers. 
+Then add a knowledgeable sales 
+staff that’s constantly on the 
+lookout for newer, more exciting 
+challenges. For the finishing touch, 
+
+
+r t V bX 
+
+
+1710 Wilwat Drive, Suite E 
+Norcross, GA 30093 
+404-441-3045 
+
+1 > 800 - 554-1 162 
+
+
+toss in strategically low prices. Its a 
+winning combination! 
+
+TEVEX delivers. The hottest new 
+games are always here first . . . and 
+always priced for less. Call today 
+and challenge us. We can’t be 
+beat! 
+
+
+||cipptaoofnputar’ A ATARI* i == =v= ^8 commodore® 
+
+Apple II, lie, He and III (with exceptions.) Atari-all models. Commodore 64 only. 
+
+Circle Reader Service #65 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CALL TOLL FREE 1-800-554-1162 
+
+
+SAME DAY SHIPPING^ 
+
+
+SSI 
+
+LIST 
+
+PRICE 
+
+OUR 
+
+PRICE 
+
+□ 
+
+A 
+
+Q 
+
+
+Baltic 1985 
+
+$35 
+
+$23 
+
+• 
+
+
+• 
+
+
+Battle for Normandy 
+
+$40 
+
+$27 
+
+• 
+
+• 
+
+• 
+
+• 
+
+Bomb Alley 
+
+$60 
+
+$40 
+
+• 
+
+
+
+
+Breakthrough/Ardennes 
+
+$60 
+
+$40 
+
+• 
+
+• 
+
+• 
+
+
+Broadsides 
+
+$40 
+
+$27 
+
+• 
+
+• 
+
+• 
+
+
+Carrier Force 
+
+$60 
+
+$40 
+
+• 
+
+• 
+
+• 
+
+
+Cartels & Cutthroats 
+
+$40 
+
+$27 
+
+• 
+
+
+• 
+
+
+Colonial Conquest 
+
+$40 
+
+$27 
+
+
+
+
+
+Combat Leader 
+
+$40 
+
+$27 
+
+
+• 
+
+• 
+
+
+Computer Ambush (2nd Ed.) 
+
+$60 
+
+$40 
+
+• 
+
+• 
+
+
+
+Computer Baseball 
+
+$40 
+
+$27 
+
+• 
+
+• 
+
+• 
+
+
+Computer Quarterback 
+
+$40 
+
+$27 
+
+• 
+
+
+• 
+
+
+The Cosmic Balance 
+
+$40 
+
+$27 
+
+• 
+
+• 
+
+• 
+
+
+Cosmic Balance II 
+
+$40 
+
+$27 
+
+• 
+
+• 
+
+
+
+Eagles 
+
+$40 
+
+$27 
+
+• 
+
+• 
+
+• 
+
+
+Field of Fire 
+
+$40 
+
+$27 
+
+
+• 
+
+
+
+50 Mission Crush 
+
+$40 
+
+$27 
+
+• 
+
+• 
+
+• 
+
+
+Fighter Command 
+
+$60 
+
+$40 
+
+• 
+
+
+
+
+Fortress 
+
+$35 
+
+$23 
+
+• 
+
+• 
+
+• 
+
+
+Galactic Adventures 
+
+$60 
+
+$40 
+
+• 
+
+• 
+
+
+
+Gemstone Warrior 
+
+$35 
+
+$23 
+
+• 
+
+
+• 
+
+
+Geopolitique 1990 
+
+$40 
+
+$27 
+
+• 
+
+
+• 
+
+
+Germany 1985 
+
+$60 
+
+$40 
+
+• 
+
+
+• 
+
+
+Guadalcanal Campaign 
+
+$60 
+
+$40 
+
+• 
+
+
+
+
+Imperium Galactum 
+
+$40 
+
+$27 
+
+• 
+
+• 
+
+• 
+
+
+Kampfgruppe 
+
+$60 
+
+$40 
+
+• 
+
+• 
+
+• 
+
+
+Knights of the Desert 
+
+$40 
+
+$27 
+
+• 
+
+• 
+
+• 
+
+• 
+
+Mechbrigade 
+
+$60 
+
+$40 
+
+
+
+
+
+Napoleon’s Campaigns 
+
+$60 
+
+$40 
+
+• 
+
+
+
+
+North Atlantic 1986 
+
+$60 
+
+$40 
+
+• 
+
+
+
+
+Norway 1985 
+
+$35 
+
+$23 
+
+
+
+
+
+Objective Kursk 
+
+$40 
+
+$27 
+
+• 
+
+• 
+
+
+
+Operation Market Garden 
+
+$50 
+
+$33 
+
+• 
+
+• 
+
+• 
+
+
+Phantasie 
+
+$40 
+
+$27 
+
+• 
+
+
+• 
+
+
+President Elect 
+
+$40 
+
+$27 
+
+• 
+
+
+• 
+
+
+Professional Tour Golf 
+
+$40 
+
+$27 
+
+• 
+
+
+• 
+
+
+Questron 
+
+$50 
+
+$33 
+
+• 
+
+• 
+
+fra 
+
+
+Rails West 
+
+$40 
+
+$27 
+
+• 
+
+• 
+
+• 
+
+
+RDF 1985 
+
+$35 
+
+$23 
+
+• 
+
+
+• 
+
+
+Reforger 88 
+
+$60 
+
+$40 
+
+
+• 
+
+
+
+Ringside Seat 
+
+$40 
+
+$27 
+
+"Tl 
+
+
+• 
+
+
+Six Gun Shootout 
+
+$40 
+
+$27 
+
+
+
+
+
+Tigers in the Snow 
+
+$40 
+
+$27 
+
+• 
+
+• 
+
+• 
+
+• 
+
+War in Russia 
+
+$80 
+
+$53 
+
+• 
+
+• 
+
+
+
+Wings of War 
+
+$40 
+
+$27 
+
+
+
+[Q2I 
+
+
+
+SIMULATIONS CANADA 
+
+LIST 
+
+PRICE 
+
+OUR 
+
+PRICE 
+
+□ 
+
+
+
+Battle of the Atlantic 
+
+$60 
+
+$40 
+
+• 
+
+
+
+NEW 
+
+Fall Gelb 
+
+$60 
+
+$40 
+
+• 
+
+
+NEW 
+
+
+Fifth Eskadra 
+
+$60 
+
+$40 
+
+• 
+
+
+NEW 
+
+
+Golan Front 
+
+$60 
+
+$40 
+
+NEW 
+
+
+NEW 
+
+
+Grey Seas, Grey Skies 
+
+$60 
+
+$40 
+
+• 
+
+
+NEW 
+
+
+Sieg in Afrika 
+
+$60 
+
+$40 
+
+• 
+
+
+• 
+
+
+
+CID TCPU list our 
+
+din~l cun PRICE price 
+
+
+AO 
+
+IBM 
+
+1 
+
+Wizardry-Knight of Diamonds $35 $23 
+
+Wizardry-Lgcy of LIylgamyn $40 $27 
+
+Wizardry-Proving Grounds $50 $33 
+
+•• 
+
+
+
+
+
+• 
+
+
+
+
+• 
+
+
+
+$40 
+
+
+CALL FOR FREE CATALOG 
+W X Open 9-6 Mon.-Fri. 10-4 Sat. 
+
+
+AVALON HILL 
+
+LIST 
+
+PRICE 
+
+OUR 
+
+PRICE 
+
+□ 
+
+D 
+
+B 
+
+
+By Fire & Sword 
+
+$25 
+
+$17 
+
+
+
+
+
+Circus Maximus 
+
+$25 
+
+$17 
+
+
+
+
+
+Clear for Action 
+
+$30 
+
+$20 
+
+
+• 
+
+
+
+Combat Chess 
+
+$25 
+
+$17 
+
+
+
+
+
+Computer Diplomacy 
+
+$50 
+
+$33 
+
+
+
+
+• 
+
+Dnieper River Line 
+
+$30 
+
+$20 
+
+• 
+
+• 
+
+• 
+
+• 
+
+Dreadnoughts 
+
+$30 
+
+$20 
+
+• 
+
+
+
+
+Fortress of the Witch King 
+
+$25 
+
+$17 
+
+• 
+
+
+• 
+
+
+Gulf Strike 
+
+$30 
+
+$20 
+
+
+• 
+
+
+
+Incunabula 
+
+$30 
+
+$20 
+
+
+
+
+• 
+
+Jupiter Mission 1999 
+
+$50 
+
+$33 
+
+
+• 
+
+mi 
+
+
+Legionnaire 
+
+$30 
+
+$20 
+
+• 
+
+• 
+
+• 
+
+
+Maxwell Manor 
+
+$25 
+
+$17 
+
+
+• 
+
+• 
+
+
+Panzers EastI 
+
+$30 
+
+$20 
+
+
+
+• 
+
+
+Panzer Jadg 
+
+$30 
+
+$20 
+
+
+• 
+
+• 
+
+
+Parthian Kings 
+
+$25 
+
+$17 
+
+• 
+
+
+
+
+Pro Manager 
+
+$35 
+
+$23 
+
+
+
+
+• 
+
+Quest of the Space Beagle 
+
+$35 
+
+$23 
+
+
+• 
+
+
+
+Ram 
+
+$30 
+
+$20 
+
+
+
+
+• 
+
+Static Pro Baseball 
+
+$35 
+
+$23 
+
+• 
+
+
+
+
+Super Bowl Sunday 
+
+$30 
+
+$20 
+
+
+
+
+
+T.A.C. 
+
+$40 
+
+$27 
+
+• 
+
+• 
+
+• 
+
+
+Telengard 
+
+$28 
+
+$19 
+
+• 
+
+• 
+
+• 
+
+
+Tournament Golf 
+
+$30 
+
+$20 
+
+• 
+
+
+• 
+
+
+Tsushima 
+
+$30 
+
+$20 
+
+
+
+
+
+Under Fire 
+
+$60 
+
+$40 
+
+
+
+
+
+
+MICROPROSE 
+
+LIST 
+
+PRICE 
+
+OUR 
+
+PRICE 
+
+□ 
+
+
+B 
+
+
+Crusade In Europe 
+
+$40 
+
+$27 
+
+
+
+
+■1 
+
+Decision in the Desert 
+
+$40 
+
+$27 
+
+
+
+
+
+F-15 
+
+$35 
+
+$24 
+
+
+• 
+
+• 
+
+
+Hellcat Ace, Spitfire Ace 
+
+$30 
+
+$20 
+
+
+• 
+
+• 
+
+• 
+
+Kennedy Approach 
+
+$35 
+
+$24 
+
+
+
+
+
+Mig Alley Ace 
+
+$35 
+
+$24 
+
+
+• 
+
+• 
+
+
+Nato Commander 
+
+$35 
+
+$24 
+
+• 
+
+• 
+
+• 
+
+
+Solo Flight 
+
+$35 
+
+$24 
+
+• 
+
+• 
+
+• 
+
+
+
+SSG 
+
+
+
+Carriers at War 
+
+$50 
+
+$33 
+
+
+
+• 
+
+
+Europe Ablaze 
+
+$50 
+
+$33 
+
+
+
+
+
+Reach for the Stars 2nd Ed. 
+
+$45 
+
+$30 
+
+
+
+• 
+
+
+
+ETC. 
+
+LIST 
+
+PRICE 
+
+OUR 
+
+PRICE 
+
+
+A 
+
+B 
+
+
+Ancient Art of War 
+
+
+"$3^ 
+
+
+
+
+NEW 
+
+Chickamauga 
+
+$35 
+
+$25 
+
+
+• 
+
+
+
+Competition Karate 
+
+$35 
+
+$25 
+
+• 
+
+
+
+
+Flight Simulator II 
+
+$50 
+
+$38 
+
+• 
+
+• 
+
+• 
+
+
+Gates of Moscow— 1941 
+
+$50 
+
+$36 
+
+NEW 
+
+
+
+
+GATD 
+
+$40 
+
+$30 
+
+NEW 
+
+
+
+NEW 
+
+Lordlings of Yore 
+
+$40 
+
+$30 
+
+• 
+
+
+
+
+Micro League Baseball 
+
+$40 
+
+$27 
+
+• 
+
+• 
+
+• 
+
+• 
+
+Mindwheel 
+
+$45 
+
+$30 
+
+• 
+
+$27 
+
+
+• 
+
+Napoleon at Waterloo 
+
+$35 
+
+$25 
+
+
+• 
+
+
+
+Operation Whirlwind 
+
+$40 
+
+$27 
+
+
+• 
+
+• 
+
+
+Road to Moscow 
+
+$30 
+
+$22 
+
+
+
+• 
+
+
+Rome & the Barbarians 
+
+$35 
+
+$25 
+
+
+• 
+
+
+
+Sun Dog 
+
+$40 
+
+$30 
+
+• 
+
+
+
+
+Ultima III 
+
+$60 
+
+$40 
+
+• 
+
+• 
+
+• 
+
+• 
+
+Universe 
+
+$98.50 
+
+$75 
+
+• 
+
+$70 
+
+
+• 
+
+NEW! Blank Disks- 
+
+-Bonus Disks SSDD $12/ 
+
+box of 11 
+
+
+
+Georgia residents cali 404-441-3045. ORDERiNG AND TERMS: C.O.D. orders welcome. When ordering by phone use ViSA or MASTERCARD. When ordering by mail send personai check or money 
+order. Inciude phone number. SHiPPING: Add $2.00 for shipping and handling charge. Georgia residents add 3% saies tax. Shipping for Canadian, APD, FPO orders is $3.00 or 5% of order. Shipping 
+for ali other foreign orders is $10.00 or 15% of order. *0n all orders before 4:00 pm. ©Tevex, Inc., 1985. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+fron' 
+
+
+
+
+by Rick Teverbaugh 
+
+
+As a regular visitor at the June Consumer Elec- 
+tronics Show in Chicago, I have seen widespread 
+changes among the software manufacturers over the 
+past three years. Just two years ago, there were a 
+lot of flashing neon signs, scantily clad females and 
+unrealistic goals about what you - the computer 
+gamer - wanted. 
+
+This year I’m glad to pass along that most of the 
+companies were much more serious about their 
+games. Here are some of the more impressive prod- 
+ucts I saw. 
+
+Lode Runner’s Rescue. Broderbund (from rec- 
+ently acquired subsidy Synapse). Yet a third pro- 
+gram of this popular theme, it keeps the create- 
+your-own-screen format while adding a three dim- 
+ensional aspect. 
+
+Captain Goodnight And The Islands of Fear. 
+Broderbund. Get set to save the world (again), but 
+this time you’ll need expertise in the driver’s seat 
+of helicopters, airplanes, tanks, trucks and a sub- 
+marine. 
+
+The Fourth Protocol. Bantam. Help British intel- 
+ligence officer John Preston as he races the clock to 
+uncover and foil a plot to smuggle and detonate a 
+nuclear device in England in this graphic 
+adventure. 
+
+Sherlock Holmes in Another Bow. Bantam. The 
+computer acts as Dr. Watson and in your persona as 
+the great detective you’ll try to unravel six myste- 
+riously intertwined cases. 
+
+Jet Combat Simulator. Epyx. Four separate op- 
+tions enable you to go from landing practice to 
+combat in the air. There is fully computerized 
+instrumentation, but don’t expect this to be a snap. 
+
+Winter Games: Epyx. Done in the same spirit as 
+Summer Games I & II, there are six cold weather 
+sports offered; ski jumping, ski biathlon, hot dog- 
+ging, speed and freestyle events and a bobsled race. 
+
+The World’s Greatest Football Game: Epyx. 
+
+Easily the most exciting sports release at CES. The 
+play book can hold up to 120 plays and allows you 
+to design your own. You can also view the game 
+from a bird’s eye view (long range or close-up) 
+
+
+over the stadium or you can view from the coach’s 
+perspective on the sideline. 
+
+The Edilon and Koronis Rift: Epyx. Two new 
+offerings from Lucasfilm Games. The former ex- 
+plores a magic world and the latter a space envi- 
+ronment. The games have a two-thirds arcade, one- 
+third strategy mix. 
+
+Fast Tracks: Activision. Three modes to create 
+some of the most interesting slot car races you ever 
+dreamed of. First you create the tracks with an 
+unbelievably easy system, then you can view it and 
+make any necessary changes and finally you can 
+race. You can save the track and your best time on 
+disk and then send it to a friend for him to test, 
+even if he doesn’t own the original program. 
+
+Hacker. Activision. If you’re fascinated by all 
+the places your computer can go, but not willing to 
+actually take it to the brim of illegality, this game 
+gives you a chance to experience some of that ex- 
+citement without any of the danger. 
+
+Aerojet: Microprose. Not just another flight sim- 
+ulation program, this time there’s a Decathlon of 
+Sport Aviation included. The events are a fun way 
+to make yourself a better pilot while keeping the 
+enjoyment level high. 
+
+Gunship: Microprose. For those who were fasci- 
+nated by the maneuverability of the helicopter in 
+Blue Thunder, this is your chance to be equipped 
+with just such a machine and take it on one of 
+seven different missions. 
+
+Silent Service: Microprose. World War II subma- 
+rine combat in the Pacific at its graphic best. There 
+is a wide range of historical scenarios with gradu- 
+ated skill levels. 
+
+Fix It: Random House. Easily the most difficult 
+game shown at CES to describe. You are given a 
+configuration of stuff that resembles, more than 
+anything, the stuff you keep meaning to get rid of 
+from that old spare bedroom closet. You must put 
+all the items in the proper location to make a 
+smooth-running machine. There are 200 screens 
+from which to work. 
+
+Continued on pg. 33 
+
+
+20 
+
+
+
+ROE R. ADAMS III 
+
+
+Computer adventure games are the hottest thing 
+in Japan since sushi. On a recent trip to Japan, I 
+attended the NEC show in Tokyo. It is the equiva- 
+lent of one of our, alas, defunct Applefests. In 
+Japan, NEC accounts for the bulk of the Japanese 
+micro sales, and software for the NEC machines 
+dominates the market. 
+
+At the show every booth featured adventure 
+games. There were a few text adventures, but most 
+of them were spectacular super hi-res graphic 
+adventure games. The NEC machines have much 
+better hi-res resolution than any of our regular 
+machines. The colors seemed to jump right out of 
+the screen. The Japanese are even more hooked on 
+great visuals than we are. 
+
+American devotees of Japanese animation films 
+will not be surprised to learn that many of the 
+computer adventure games are based on these hot 
+movies. Several games have evolved from the 
+blockbuster Starblazer series, which has been run- 
+ning in serial form on some US television stations 
+for the past five years. Dagger of Kamui was pre- 
+viewed. This program is to be released this summer, 
+simultaneously with the top-notch animated movie 
+of the same name. Rumors of a Lensman adventure 
+game abound. The animation movie, based on the 
+famous E.E. Doc Smith book, has become the 
+equivalent Japanese hit of our Star Wars. 
+
+One aspect of Japanese graphic adventure games 
+that will come as quite a shock for most Americans 
+is that many of the stories contain nudity. This is 
+not porno software, like Custard’s Last Stand, but 
+casual nudity and sex. There really never is any 
+emphasis on either, both are just there within the 
+storyline. 
+
+As much as the Japanese enjoy hi-res graphic 
+adventures (Roberta Williams’s Time Zone is still 
+
+
+high on the charts after three years!), the pinnacle 
+of their admiration is reserved for the fantasy role- 
+playing games. Both Wizardry and Ultima have 
+huge followings in Japan. The computer magazines 
+cover Lord British (Ultima) like our National 
+Inquirer would cover a television star. When Robert 
+Woodhead, of Wizardry fame, was recently in Japan 
+he was practically mobbed by autograph seekers. 
+Just introducing himself in a computer store would 
+start a near stampede as people would run outside 
+
+shout that he was inside! 
+
+The top-selling Japanese designed fantasy role- 
+playing game is Black Onyx, designed by Henk 
+Rogers. Two of Japan’s premier magazines, ASCII 
+and LOGIN, recently acknowledged Mr. Rogers as 
+having the best selling adventure game of 1984. 
+
+The latest release from Mr. Roger’s company. 
+
+Bullet Proof Software (B.P.S.), is Demon’s Ring. It 
+promises to be a hit sequel to Black Onyx. In our 
+country. Sierra is currently planning for a fall 
+release of an American version of Black Onyx for 
+the Apple and C-64. It is an excellent game with 
+animated combat sequences and visual spells. 
+Another Rogers’ game, Asteka, offers breathtaking 
+hi-res graphics of Mexican ruins and beautiful 
+models. 
+
+Arcade games are not as dead in Japan as they 
+are in the United States. The biggest success story 
+over there, however, is an American product, 
+Broderbund’s Lode Runner. Doug Carlston, 
+
+President of Broderbund, has stated that sales of 
+Lode Runner in Japan equaled the 1983 sales in the 
+US, when the game was the number one selling US 
+game of the year. Lode Runner also has the dis- 
+tinction of being the first American game ever 
+turned into a Japanese coin-op arcade game. It 
+went right to the top of the coin-op charts! 
+
+Another Japanese phenomenon surfaced at the 
+NEC show: Lode Runner contests. There were hun- 
+dreds of students competing for the top scores on 
+the computerized version of Lode Runner. Twenty 
+computers were arranged in a numbered horseshoe. 
+Each round consisted of ten minutes. Three uni- 
+formed directors, looking just like American 
+gameshow hosts, stood in the center hyping the 
+game and shouting encouragement to the players. 
+Lights above each computer station would signal 
+the winners of each round. At the end, there was to 
+be a playoff between all the winners to determine 
+the top player. The show was being filmed for 
+Japanese television. There is even a large Lode 
+Runner fan club, complete with a monthly maga- 
+zine, t-shirts and buttons. 
+
+The real status of MSX in Japan proved to be 
+one of the big surprises of the trip. All we have 
+heard in the United States for the past year is how 
+Microsoft’s MSX had become the Japanese standard 
+operating system and how a unified Japanese mar- 
+ket is going to sweep into this country. The truth 
+of the matter is that NEC refused to join the col- 
+laboration. According to several sources, NEC 
+hardware and software accounts for 80% of the 
+Japanese marketplace. So, the actual effect of the 
+projected MSX impact can be seen as most likely 
+inconsequential. 
+
+Continued on pg. 33 
+
+
+21 
+
+
+
+
+
+Ultima II: 
+
+The Macintosh Version 
+
+
+by Patricia Fitzgibbons 
+
+
+NAME: 
+
+TYPE: 
+
+SYSTEM: 
+
+FORMAT: 
+
+#PLAYERS: 
+
+AUTHOR: 
+
+PRICE: 
+
+PUBLISHER: 
+
+
+Ultima II 
+
+Role-Playing Adventure 
+Many 
+Disk 
+1 
+
+Lord British (Richard Garriott) 
+$ 59.95 
+
+Sierra On-Line, Inc. 
+
+Coarsegold, CA 
+
+
+Macintosh owners need not be envious any 
+longer of Apple, Atari, C-64, and IBM PC/PC jr. 
+users: Sierra On-line has ported ULTIMA 11 to the 
+Mac. Second of the best-selling games in Lord 
+British’s acclaimed series, ULTIMA II ("The 
+Revenge of the Enchantress") is the baroque sequel 
+to the classic fantasy role-playing adventure. An 
+epic game of character development, continent 
+hopping, and time travel, ULTIMA II will stimu- 
+late and satisfy RPG and adventure fans alike. 
+
+The player’s primary task in ULTIMA II is to 
+develop a powerful character through a seemingly 
+endless succession of hack and slash encounters. 
+However, to win the game, the player must also 
+unlock the mysteries of the Time Doors and solve 
+the secrets of Minax, a wicked female sorceress. 
+
+ULTIMA IPs exceptional documentation in- 
+cludes a colorful cloth map and a well written 
+twenty-page handbook. The small manual contains 
+plenty of helpful clues as well as an entertaining 
+tale about the quest: "...It has been hypothesized 
+that a single traveler, strong and well equipped 
+with the right charms, could travel the time corri- 
+dors to ultimately defeat Minax, thereby reversing 
+the destruction she has wrought." 
+
+After "cloning" a player disk from the ULTIMA 
+II master disk, an individualized character is cre- 
+ated by allocating ninety points among six at- 
+tributes: strength, agility, stamina, charisma, wis- 
+dom, and intelligence. Choices of race, profession, 
+and sex affect these attributes (e.g., a male charac- 
+ter receives five extra strength points; an elf, five 
+
+
+more agility points; a cleric is given ten additional 
+points of wisdom). The distribution of attribute 
+points is vital to a particular character’s success or 
+failure. High agility, for example, helps a character 
+to steal and wield certain weapons, whereas high 
+charisma results in lower prices for supplies and 
+equipment. A male elf thief is a good — though 
+not necessarily the best — beginning character. A 
+wide variety of characters is possible, and part of 
+ULTIMA IPs appeal is that it may be replayed 
+many times with different types of characters (such 
+as a female dwarf wizard, a male human cleric, and 
+so on.) 
+
+The world of Ultima is graphically depicted as a 
+populated landscape in the map window portion of 
+the screen. A lone character must quickly locate the 
+nearest town where a weapon and a suit of armor 
+may be purchased or stolen (tip: head west, then 
+south). By roaming land, sea, and air, and slaying 
+all manner of strange creatures, a character’s at- 
+tributes and possessions increase dramatically. 
+Dungeons and towers are unimportant, and may be 
+safely ignored (no great loss since movement inside 
+these places is tedious). However, interplanetary 
+exploration and time travel are indispensable as- 
+pects of the quest, and involve danger as well as 
+opportunity. Luckily, a nice "resurrection" feature 
+is available. 
+
+ULTIMA II is a tough, time-consuming game, 
+and some players may not have enough patience to 
+kill all the monsters and collect all the gold that is 
+needed in order to buy upscale weapons and addi- 
+tional hit points. Those who do stick it out will be 
+rewarded with a virtually invincible character who 
+can easily (perhaps too easily!) destroy Minax. 
+
+The Mac version of ULTIMA II is a joy to play. 
+The mouse is used almost exclusively, and is a real 
+bonus in combat (the character can move and fight 
+along the diagonal). The menus are easy to use, and 
+
+Continued on pg. 35 
+
+
+22 
+
+
+
+REPORT FROM THE HARD SIDE 
+
+I would like to congratulate Jack Tramiel, Atari Corp’s owner 
+and chief executive, on making the late spring delivery of the new 
+32-bit, ST512 Atari computers to retailers throughout the United 
+States, just as he announced back in January. I would like to — 
+but I can’t. Once again, Mr. Tramiel has announced, and missed, 
+a product shipment date. 
+
+If you were hoping to play the ST version of "M.U.L.E." any 
+time soon, you can put down that joystick. The new date for the 
+shipment of the ST machines is now late summer. You guess 
+which year. 
+
+A couple of facts underscore the probability that Atari will not 
+be releasing the new machines within the next few months. One is 
+that Tramiel is still up in the air about which ad agency to use to 
+introduce the new products. One source reports that Atari has 
+recently dropped its long-time, California based ad agency and is 
+now courting the New York agency that formerly had the Com- 
+modore account. Without an agency, let alone an advertising 
+campaign, it is highly unlikely that any new product is going to be 
+released soon. [Ed. Note: Less than 24 hours before this issue went 
+to press. Atari announced that they had hired a new ad agency 
+and that they would be spending an incredible ten million dollars 
+on advertising before Christmas.] 
+
+Another tell-tale sign that no product shipment is imminent is 
+that there have been no announcements of any new distribution 
+agreements between Atari Corp and any major department stores. 
+One theory for this is that Tramiel is having second thoughts 
+about the viability of relying on the computer-illiterate 
+salespeople found in most department stores to sell sophisticated 
+computers and peripherals. 
+
+"Atari watching" can be more fun than the soaps, but in the 
+long run the false starts and product delays have got to be bad for 
+Atari’s credibility. However, Tramiel, as former head of 
+Commodore, has an incredible track record. So, nobody, even the 
+most skeptical, can count Tramiel out until he counts himself out. 
+
+Meanwhile, amidst spurts and lurches of a faltering Atari 
+Corp, new games for the Atari only trickle in. And, the trickle is 
+likely to stay a trickle until Atari shapes up and ships out (new 
+product, that is). 
+
+REPORT FROM THE SOFT SIDE 
+
+Two of the more interesting games for the Atari that have 
+recently trickled into CGW headquarters are Six Gun Shoot Out 
+and Gemstone Warrior, both from SSI. Six Gun is complex 
+
+
+enough to entertain a war gamer, and simple enough that it can be 
+played and enjoyed without paying strict attention to all the 
+numbers and formulas that affect the action. But I want to spend 
+what "time" I have left in commenting on Gemstone. 
+
+Gemstone Warrior (GW) is a "conversion" game formerly 
+available only on the Commodore and Apple. Its humble 
+beginnings, however, do not detract from its playability. Overall, 
+
+I found GW challenging and just different enough not to duplicate 
+the action of other games in my rather large collection of action 
+and adventure games. 
+
+The title "Gemstone Warrior" may be a somewhat misleading. 
+"Warrior" implies that your objective is to fight. Not so — 
+although a lot of fighting goes on. Gemstone Quest would have 
+been closer to the mark since your objective is to retrieve the five 
+segments of the Gemstone from the foe infested depths of the 
+caverns and mazes of the underworld. 
+
+The underworld is made up of dozens of colorful scrolling caves 
+and mazes that range in size from about two screens by two 
+screens, to three by five. The scrolling effect is continuous but not 
+particularly smooth. Because of the large number of screens and 
+connecting passage ways, map making is imperative each time you 
+play. 
+
+Your choice of weapons is simple: crossbow and arrows or 
+fireballs (like grenades). Since you can only carry a limited 
+number of these weapons, you will find it essential to continually 
+search for rearmaments. The best strategy early in the game is to 
+keep the crossbow ready and save the fireballs for the more wicked 
+foes (i.e., those that usually take three or more arrows to kill). 
+
+The inventory items that you find by searching coffins and 
+chests add interest, and some small amount of humor to the game. 
+Some of the items include poisons, elixers, magic freeze wands, 
+invisibility spells, and mysterious ancient objects (that look 
+uncannily like diskettes) that have unknown powers. Since you 
+can have only one of these items ready to use with a single 
+keystroke, it’s important to anticipate your needs and have the 
+appropriate object ready. 
+
+The foes of GW are well animated and include the standard 
+variety of ghosts, skeletons, squiggly blobs, and birds of prey, plus 
+a variety of other lesser-known, but just-as-feared demons. These 
+foes get harder to kill the deeper you go into the underworld. So, 
+you may find a strategy of "shoot everything that moves" used 
+early in the game soon gets changed to "run first, shoot only if you 
+have to". 
+
+A clever design feature’ allows either keyboard or joystick 
+control for moving, shooting, searching, and adding items to your 
+inventory. However, the keyboard is required for "using" an item 
+(such as drinking a regenerative potion). I found the keyboard 
+controls, especially for diagonal shooting, "too creative" to easily 
+master. And, because the action is "real time", keeping both 
+hands on the joystick at all times, ready to fight or run, is much 
+easier and faster than keyboarding. The only caution here is that 
+if you use the joystick do not forget about your inventory of spells 
+that can be used only via the keyboard. 
+
+GW has a save game feature which in the instruction booklet 
+sounds like normal save game. However, a word of warning about 
+this particular "save game"is in order. It is more like a "pause to 
+disk" feature than a save game that might be found in most 
+adventure games. What this means is that even though you can 
+save a current game to disk, if you are killed you cannot retrieve 
+it. After you are killed, you are immediately taken to the "high 
+score" screen to record your name. Subsequent attempts to 
+retrieve your last "save" will not work. 
+
+The few drawbacks of GW, such as the necessity of using both 
+joystick and keyboard (or of learning to move and shoot from the 
+keyboard) in a real-time situation and the somewhat unusual 
+save-game feature, are far outweighed by the game’s superior 
+combination of action and adventure. Since the top scores are 
+saved to disk, GW is not likely to start collecting dust immediately 
+after the first time you retrieve the five Gemstones. 
+
+[Ed. Note: Actually, the "dead is dead" feature of Gemstone 
+Warrior is a refreshing change from the more common practice of 
+either resurrecting the character within the framework of the game 
+or allowing the user to hedge against the grim reaper with the save 
+game routine. We have never liked the flippant way death is 
+handled in most adventure games: "Oh dear, you have died! Well, 
+never fear; death isn’t real. You can simply rise from the dead! 
+Resurrection is as common as dirt around here!]" 
+
+
+23 
+
+
+
+Amiga: The Dream Machine 
+
+
+by Jon Freeman 
+
+
+Faster than a speeding AT. More colorful than a 
+GTIA Atari. Able to process multiple tasks on a 
+single screen. Yes, it’s the Superman of personal 
+computers, Commodore’s just announced, much 
+heralded, and long awaited Amiga computer. Sure 
+to be called (without too much hyperbole) the ulti- 
+mate game machine, the Amiga should establish it- 
+self at once as the first choice for game enthusiasts 
+(and just about everyone else). 
+
+Personal computers to date have been, to put it 
+mildly, less than ideal. Despite their partisans, each 
+of the leading micros has obvious flaws as a game 
+environment. The Apple and the IBM PC suffer 
+from mediocre graphics, lousy sound, expensive 
+joysticks, and no satisfactory provision for two 
+players. The Macintosh has no color — and no 
+answer to the two-player problem, either. The 
+Atari 800 and the C-64 look and 
+sound better and, with a pair of 
+cheap joysticks, manage two people 
+easily, but their disk drives are slow 
+and miserly. 
+
+What we wanted — what every- 
+body wanted -- was a combination 
+of their individual strengths with 
+none of their obvious weaknesses: 
+something with reasonable memory, 
+fast drives with lots of storage, good 
+sound, high resolution, sprites and 
+other fancy graphics tools, and two 
+joystick ports. This apparent chimera 
+was not the machine of our dreams, 
+but the computer of our expecta- 
+tions. Unfortunately, since it didn’t 
+exist, there was nothing to do but 
+settle for less, compromise in our 
+various ways, and defend our 
+disparate choices. 
+
+Well, you can wave the white 
+flag and break out the cham- 
+pagne. The Amiga is here and 
+the war. of compromises is over. 
+
+Anything your favorite 
+computer can do, 
+the Amiga can do 
+better. And faster. 
+
+And in stereo. 
+
+
+NOT JUST SKIN DEEP 
+
+To start with, the Amiga just looks nice: very 
+professional and vaguely like a cross between an 
+Apple //c and an IBM PC. The CPU is can- 
+tilevered, allowing the (separate) keyboard to slide 
+in and under it when not in use. The keyboard is 
+respectable, with all the expected keys in all the 
+right places; there are even four cursor keys logi- 
+cally arranged in a compact cross. The main unit 
+has all the connections you could want or imagine: 
+serial and parallel ports; an expansion bus; two 
+joystick ports; TV (RF), composite and analog RGB 
+outputs; left- and right-channel audio jacks for 
+your stereo system. A two-button mouse comes as 
+standard equipment, but you can plug in ordinary 
+(cheap!) Atari/Commodore joysticks, paddles, or 
+just about anything else. 
+
+
+
+24 
+
+
+What’s inside the box, of course, is far more 
+important than the exterior, however attractive. 
+Volumes could be written simply about Intuition, 
+Amiga’s new operating system superstructure and 
+user interface. Let me simply note in passing that it 
+learned a lot from the Mac; that it is everything 
+Vision, Windows, Topview, and GEM ever wanted 
+to be (and more); and that it gives the user push- 
+button control over everything from the colors of 
+the standard display to the size and priority of each 
+window. 
+
+THE HEART OF A NEW MACHINE 
+
+The heart of the Amiga is a faster (7.1 MHz) 
+version of the same chip that powers the Mac (and, 
+for that matter, the Sun, AT&T’s new Unix PC, 
+and the often promised but little seen Atari ST 
+machines): the Motorola 68000, a 16/32-bit hybrid. 
+For comparison, think of the 8-bit 6502 as a 4- 
+cylinder engine, the IBM PC’s 8088 as a six, and 
+the AT’s 80286 as an eight. In those terms, on that 
+scale, the 68000 is nothing less than a V-12. 
+
+
+"ANYTHING YOUR FAVORITE 
+COMPUTER CAN DO, THE 
+AMIGA CAN DO BETTER. 
+AND FASTER. AND 
+IN STEREO" 
+
+
+But that’s not all. As Mac owners and developers 
+have discovered, it’s possible to overload even a V- 
+12. You can get reasonable sound out of the 
+Macintosh, but if you do, all other operations slow 
+to a grinding halt. To avoid this problem, the 
+Amiga, like the Atari 800 and the C-64 before it, 
+uses a pair of specialized support chips: one for 
+graphics and one for sound and (most) I/O. Since 
+multi-channel music or sound effects, fast anima- 
+tion, and even disk I/O can be done without much 
+(or any) of the 68000’s time or energy, the main 
+processor is free to devote its attention to number- 
+crunching and data-processing: counting casualties, 
+calculating strategies, weighing alternatives. (In 
+fact, between the coprocessors and the Operating 
+System’s multitasking capabilities, it would literally 
+be possible to play a game and do a spreadsheet on 
+the same computer at the same time.) 
+
+Nor is the Amiga cramped for space. One-hun- 
+dred-ninety-two kilobytes of ROM and 256K of 
+RAM are standard. A single plug-in cartridge dou- 
+bles the RAM to 512K, and if you want still more, 
+external expansion of many megabytes (all directly 
+addressable) is possible. A single 3.5" drive (using 
+the same hard-shelled disks as the Mac) is built in, 
+but you can add other 3.5", 5.25", or hard disk 
+drives. One standard Amiga disk will hold a 
+whopping 880K. 
+
+...AND SOUL 
+
+The machine’s sound and graphics capabilities 
+exceed the wildest rumors you may have heard. 
+Because the display is organized in bit-planes, you 
+get as much — or as little — color and resolution 
+as you want, without paying the memory overhead 
+
+
+for more than you need. All display modes draw 
+from a palette of 4096 true colors; unlike the IBM 
+PC, for instance, the colors displayed are the same 
+whether you’re viewing a TV, composite video, or 
+RGB output. Standard "low-res" is 320 x 200 in up 
+to 32 colors. (This is twice the standard resolution 
+of the Atari 800 or C-64, more than twice the 
+Apple’s — and with far more colors.) "Hi-res" goes 
+all the way up to 640 x 400 (interlaced) — still 
+with up to 16 colors. Standard text display is nomi- 
+nally 60- or 80-columns, user-selectable. 
+
+Those are just the basics. Of special interest to 
+gamers is the Amiga’s dual-playfield mode. One 
+playfield, for instance, might represent a cockpit of 
+any size and shape, with appropriate dials, 
+switches, and displays. Underneath, showing 
+through any transparent areas in the first playfield, 
+could be a view of the landscape outside the craft. 
+Objects, action, and colors (up to 8 in the bottom 
+playfield, 7 in the top) in the two playfields are 
+completely independent: the landscape could scroll 
+past without disturbing the cockpit display in the 
+least. 
+
+Naturally, there are sprites (what were called 
+"players" in Atari 800 lingo), those magical gizmos 
+that make possible high-speed, flicker-free anima- 
+tion. (All the icons and missiles in the Atari and C- 
+64 versions of ARCHON are players/sprites.) 
+Compared to those in the old Ataris, there are 
+twice as many (8), with twice the resolution (16 
+Amiga low-res pixels), and twice the color (i.e., 
+three colors plus transparent). The difference in 
+detail this makes cannot be imagined: in the new 
+Amiga version of ARCHON, for instance, not only 
+
+Continued on pg. 34 
+
+
+
+circle Reader Service #35 
+
+
+25 
+
+
+
+
+Rick Teverbaugh 
+
+
+There is plenty of variety to offer this time 
+around in the computer sports world. In fact, vari- 
+ety is what best describes the lead item at which 
+we’re going to look. 
+
+When Epyx first released Summer Games, there 
+was much oohing and aahing over the graphics and 
+the challenge of the sports involved. Even if there 
+were some groans that the two swimming events 
+were too much alike, there was a little something 
+for everyone - a little hand-eye coordination, a lit- 
+tle strategy and a little stamina. 
+
+Now there is Summer Games II, released first 
+for the Commodore 64, but with the promise of an 
+Apple version soon. There are eight new events to 
+master and several more reasons to get excited 
+about the program. 
+
+First, the graphics are even better. The first 
+place the improvement is noticeable is in the triple 
+jump. When the athlete completes a good jump, the 
+crowd cheers, he waves back to them and on the 
+big board at the top of the stadium a replay of his 
+jump is shown. But when the athlete faults, he puts 
+his head down and slowly walks from the pit. 
+
+The second reason to cheer Summer Games II is 
+the variety of the challenges. 
+
+But before we go into that, let’s make a quick 
+rundown of the eight events included. There’s the 
+aforementioned triple jump, followed by rowing, 
+javelin, equestrian, high jump, fencing, cycling and 
+kayaking. 
+
+Physically, the gamer must perform a variety of 
+chores merely to survive. In the triple jump, two 
+well-timed thrusts to the right of the joystick must 
+be followed by one to the left and another forward. 
+In the equestrian event you must pump the joystick 
+forward to gain speed, push it to the right to make 
+the horse jump and again to the left to secure a 
+safe landing. 
+
+Fencing is the most entertaining, especially if 
+more than one is competing. In probably what is 
+the most realistic event yet portrayed in this series, 
+you have the choice of attacking all out, thrusting 
+
+
+with a return to a defensive posture or playing the 
+parry game to wait your best opportunity. 
+
+Cycling and kayaking, the final two events, are 
+the most unique. To win at cycling you must rotate 
+the joystick clockwise and in the proper rhythm to 
+gain the top speed. Both the rowing and cycling 
+feature a split screen so you can compete against an 
+opponent as well as against the best time. 
+
+Kayaking is my personal favorite. As the current 
+pushes you down through the course, different col- 
+ored markers tell not only which path must be 
+taken, but also the manner in which the trip must 
+be completed. Some markers need only to be passed 
+through in a normal face-first manner. Others need 
+to be backed through, while a third type needs to 
+be passed through against the current. When that 
+event is finished, you get a rundown on how you 
+did at each gate, your overall time, plus any fime 
+penalties for not following course specifications. 
+
+Yet, I think what I like most about Summer 
+Games II is the fact that you can use it in con- 
+junction with Summer Games I to make a 16-event 
+challenge. Point totals are saved for the entire 16 
+events and world records are also saved to disk. By 
+the time I tire at all from Summer Games II, Epyx 
+has promised Winter Games. 
+
+Those of you with baseball or auto racing on the 
+brain, there are two new programs aimed directly 
+at you. One hits the mark at least partially and the 
+other will leave you wondering exactly what went 
+wrong. 
+
+For baseball enthusiasts there is Dave Winfield’s 
+Batter Up by Avant-Garde. The program has two 
+sides. One is a tutorial to help you become a better 
+hitter. I doubt that there are too many tips that you 
+wouldn’t already get from a Little League or Babe 
+Ruth coach here, but there is a well-written com- 
+panion text that addresses hitting in more detail. 
+
+The highlight of the package is a program called 
+Slugfest, where up to nine hitters can compete 
+against a pitcher in a sort of batting practice-type 
+scenario. 
+
+There are eight different pitchers you can select 
+to hit against and at four different levels (sandlot, 
+semi-pro, minors and majors). There are even four 
+ballparks included, so what’s a homer at Wrigley 
+Field could be a noisy out in the Death Valley of 
+left-center field at Yankee Stadium. 
+
+The program will keep track of what each hitter 
+has done. If you get too good against one of the 
+eight pitchers you have selected, the computer will 
+bring in a reliever. The pitchers included are pat- 
+terned after Nolan Ryan, Steve Carlton, Bob 
+Gibson, Fernando Valenzuela, Randy Jones, Catfish 
+Hunter, Jack Morris and Phil Niekro. 
+
+You must decide when and if to swing and 
+whether to take a high cut, a medium swipe or a 
+low rip. An overhead view of the stadium will then 
+show you where the ball went and tell you the 
+result. 
+
+The only problem with the program is the van- 
+tage point of the gamer. Instead of seeing the ball 
+as the hitter would, you sit off at a 45-degree angle 
+to see both the hitter and the pitcher. It makes it 
+fairly easy to see whether a pitch is high or low, 
+but not whether it is inside or outside. 
+
+Batter Up is available for the Apple II series. 
+
+Continued on pg. 40 
+
+
+26 
+
+
+
+
+FRIENDLY GAMES 
+
+
+Dan Bunten 
+
+
+Computer games should be friendly to their 
+players! After all, it’s the players who shelled out 
+their hard earned cash to be entertained. They’re 
+entitled to a little special attention from the game’s 
+designer. Most of us would not tolerate a word 
+processor that wasn’t "user friendly", so why do we 
+put up with games that are virtually "user hostile"? 
+It shouldn’t be necessary to read a massive manual 
+and constantly refer to a "quick reference card". 
+Games should be easy to play. 
+
+On the other hand, games need to be challeng- 
+ing. No one enjoys a game that they win no matter 
+what they do. Players thrive on competition. A 
+game needs obstacles. Obstacles make winning an 
+accomplishment. Thus, game designers give a lot of 
+attention to blocking the "easy win". The player is 
+supposed to have to work for his achievement. 
+
+So how do we resolve this paradox? Should 
+games be easy on the player or hard on the player? 
+They should be both. Playing should _be simple. 
+
+
+Winning should be difficult. Unfortunately, more 
+than a few game designers have confused these two 
+concepts. 
+
+In some cases it seems that the designer just 
+made it easy on himself by allowing the difficulty 
+of play to become part of the obstacle to winning. 
+This is a simpler job by far. As a designer I know 
+that if I can make it hard for you to discover how 
+to play I am also making it hard for you to win my 
+game. I feel strongly that this is "cheating" on the 
+design. It seems to me that some designers who 
+claim to be creating challenging games are really 
+making games that are hard to play. To a certain 
+extent, I feel most text adventure games fall into 
+this category. The contention by purists that dis- 
+covering the words that make the game respond is 
+part of the "challenge" is so much hot air. The 
+challenge such games create becomes HOW to talk 
+rather than WHAT to say! Not all games that are 
+hard to play are the result of bad design. In some 
+cases the designer just seems to have gotten carried 
+away with obstructing winning to the point where 
+playing is also difficult. This may not be bad de- 
+pending on the audience. (Some players seem to 
+enjoy solving the most obscure puzzles. There’s no 
+accounting for taste!). Nevertheless, any game could 
+be improved by moving the difficulty from the how 
+to play category to the how to win one. 
+
+Games need to be "player friendly". Any game 
+would be better off if more time were devoted to 
+making it easier to play. Business, professional and 
+home management software designers have invested 
+considerable effort in making their products more 
+"user friendly". You can look at the progress made 
+in word processors to get an idea of the impact of 
+more "friendly" designs. 
+
+Back in the dark ages, the early ’80s and before, 
+it was not unusual for word processors to offer 
+whole keyboards full of features. Every control 
+character would evoke a different function. In 1979 
+I wrote a word processor that boasted thirty com- 
+mands. We thought it was a great idea to offer as 
+many options to users as we could. However, to use 
+those programs, you needed a memory like an ele- 
+phant, or a third hand to hold the reference man- 
+ual. Since that time, word processors have gotten 
+progressively better as they became easier to use. 
+Although the current word processors have far 
+fewer features, they seem much more powerful. 
+
+This shows the potential of "user friendliness" in 
+software design. Game designers can use the same 
+"tricks". 
+
+Paul Heckel, a software consultant, wrote a book 
+entitled The Elements of Friendly Software Design 
+(1984, Warner Books). In this book Heckel covers 
+everything from "the seven traps that snag experi- 
+enced designers" to "the thirty principles of friendly 
+software design". One of Heckel’s basic premises is 
+that software design is a communication craft 
+rather than a technical skill. 
+
+Therefore, he draws quite a few of his examples 
+from other communication crafts such as advertis- 
+ing, film making and writing. This book is a must 
+
+Continued on pg. 35 
+
+
+27 
+
+
+
+
+
+Phantasie 
+
+
+As told by Scorpia 
+
+
+WARNING! Scorpion’s Tale contains hints on 
+solving computer adventure games. If you do not 
+want help, do not read on. 
+
+
+Hmmmm, you’re looking a little pale today. It 
+must have been all that messing around in other 
+people’s minds. No matter, just pull your chair up 
+to the fire, and I’ll have Fred pour out something 
+refreshing for you. Actually, what you really need 
+is a vacation from all that heavy cerebral stuff. In 
+fact, a little physical exercise, some good, old- 
+fashioned, hack-and-slash, is definitely in order. 
+Not in real life, of course! Only in Phantasie. 
+
+So, you’re off to vanquish the evil sorcerer, 
+Nikademus, and bring peace to the troubled land of 
+Gelnor. Your first move should be to read the docs, 
+very carefully. Read them several times, so you 
+know what you can do, and what you have 
+available to you in the game. 
+
+The party you create is crucial to success. Take 
+your time, and make sure that each character is as 
+strong and dexterous as possible. Remember, there 
+are no penalties for class, so any character of any 
+profession can wear any armor or use any weapon, 
+provided the character has the necessary attributes. 
+
+This will take awhile, but it’s worth the effort. I 
+had very good results (winning the game) with a 
+party composed of one fighter, one ranger, one 
+cleric, one thief, and two wizards. However, other 
+combinations are certainly possible, so experiment a 
+little until you find what’s right for you. 
+
+
+Now, there is one thing I’m going to tell you 
+straight out about the game, and if you’d rather not 
+know it, don’t read any further; just skip on down 
+to the next paragraph. Ok, there is one dungeon on 
+Gelnor that you won’t be able to enter, unless you 
+have a Minotaur as a member of the party. This is 
+the dungeon presided over by the Minotaur God. 
+Therefore, at least one of your fighters should be a 
+Minotaur, right from the start, because that is a 
+very tough dungeon to get through! 
+
+Equipping the party is pretty easy. The towns 
+only sell basic items; the really good stuff is mostly 
+in the dungeons. Buy the best you can (which won’t 
+be much), a few healing potions, if you can afford 
+them, and you’re ready (I hope!) for your excursion 
+into the outside world. 
+
+The world map is made up of 16 squares, 
+arranged 4x4. The first square is "filled in" and you 
+can see all the features around you. However, the 
+remaining 15 squares will be dark when you first 
+enter them, and only by moving around can you 
+see what’s there. Fortunately, once you’ve moved 
+over a spot, it becomes a permanent part of the 
+map. 
+
+Make sure you go over each and every spot 
+wherever possible, or you will miss some very 
+important things in the game, such as towns and 
+dungeons, among others. This includes doing a little 
+swimming from time to time. That ability isn’t just 
+there for show; you’re going to be needing it. 
+
+Naturally, as you ramble around, you’ll be 
+coming across all sorts of nasty monsters. 
+
+Sometimes, they will just be too powerful to fight, 
+especially for a beginning party. Once in awhile, 
+you can simply greet them, and nothing will 
+happen. However, that doesn’t always work, in 
+which case, combat is initiated. 
+
+Running works occasionally, but you’ll probably 
+take a few hits before you can get away. Bribery is 
+better; 90% of the time, monsters will take a bribe 
+and leave you in peace. This is especially true of 
+night encounters, when most of the group will be 
+asleep. At such times, it’s better to fork over the 
+gold rather than take a chance on getting wiped 
+out. Of course, the monsters might not accept the 
+bribe, in which case, you’re going to have some 
+problems. 
+
+Fighting is fairly simple; you merely choose an 
+action for each character in the party, and hope for 
+the best. You do a lot of hoping, as the monsters 
+often come in multiple ranks, while your group is 
+all in one rank, spread neatly across the bottom of 
+the screen. Wizards and thieves are thus most 
+important in these encounters, as a thief can hit at 
+any rank, and wizards have spells that can effect 
+more than one monster. Read up on those spells 
+carefully; the offensive ones are usually preferable 
+to the defensive ones. And remember: if you run 
+out of spells, your wizards still have weapons, 
+which they can use in combat when necessary. 
+
+You’ll be spending a lot of time in the dungeons. 
+Actually, "dungeons" is just a term of convenience; 
+most of them aren’t dungeons as one usually thinks 
+of them: castles, a city, temples, caves, etc. Each 
+one is unique, and all of them are extremely 
+important. Take your time in each one, map it 
+thoroughly (ie, go over every possible space), and 
+
+
+28 
+
+
+
+remember that they all have secret doors, traps, and 
+other tricks to them. Move carefully, and get out if 
+you’re taking a beating. The program will save 
+what you’ve done so far, if you want it to, and you 
+can come back later to do more. 
+
+There is something to be found in every 
+dungeon; a word or phrase you find in one may be 
+critical in another. Make note of everything you see 
+and hear in them. Always pick up weapons and 
+armor that you find, whether lying around or after 
+encounters. If you can’t use it, you can always sell 
+it. Keep in mind that some doors are locked, but 
+the key can be found somewhere else in the same 
+dungeon (of course, it might not be EASY to find 
+or get hold of!). 
+
+Along the way, you will come across numerous 
+scrolls. Some of these you can buy in towns, others 
+will be found in dungeons. Each of them contains 
+clues and information you’ll need to finish the 
+game. Make note of which scrolls you’ve found, 
+and what they say (since they’re numbered, this is 
+not hard). 
+
+Then you can sell them (every gold piece helps!). 
+
+By now, you’re probably wondering, what about 
+the rings? Well, eight of them will be found in the 
+dungeons, and they won’t be easy to obtain. The 
+ninth ring can be purchased for gold in a certain 
+town, which is not easy to get to. If you haven’t 
+found that one yet, remember that the towns are 
+also numbered from 1-11. That should help you to 
+determine where to go; all you have to do now is 
+figure out how to get there (maybe you should 
+check your list of spells). 
+
+Then there are the four runes of Air, Fire, 
+
+Earth, and Water. You’ll need those to complete the 
+game, too. They can all be found in the dungeons, 
+but a couple of them will not be easy to come by. 
+
+In fact, I listed them in a certain order; I’ll leave it 
+to you to figure out why. 
+
+So, you’ve got the rings, you’ve got the runes, 
+and now the Oracle tells you it’s "time to visit the 
+Gods". Where are they? In Olympus, of course. 
+
+Getting there is easy, if you know where to go. 
+Check out Lord Wood’s castle VERY carefully 
+(watch out for the sliding floors!), and you should 
+have no problem in reaching the astral plane. 
+
+When you arrive, you’ll find things are a bit 
+different there. For instance, it’s rather empty. 
+
+Most of the dark spots will remain dark as you 
+walk over them. Also, Olympus is a bit larger than 
+you might think, so you’ll have to do a lot of 
+walking. Patience! You’ll find the Gods eventually. 
+
+When you do, you’ll have to pass certain tests, 
+but you’re equipped for that now, so you should 
+just breeze through the dungeon, and meet up with 
+Zeus himself. He’ll give you a little gift, and then 
+it’s time for the final act of this little drama. 
+
+Once back in Gelnor, it’s off to see the wizard. 
+You may have found his castle before this; if so, 
+you also found you weren’t able to get in before. 
+
+Don’t worry (or, maybe you should!), this time, 
+you’ll get in. If you haven’t found it yet, you 
+haven’t done enough swimming. 
+
+In any case, Nikademus’ place is going to be 
+rather tough to get through, so come prepared with 
+your best weapons, armor, and plenty of healing 
+and magic potions. Black Knights are all over the 
+
+
+place here, and you’ll have to fight them at every 
+turn. You’ll also have to find your way to the 
+throne room, which is not easy. As with every 
+other dungeon, it’s important to go over every 
+possible space. 
+
+Eventually, you’ll find what you’re looking for. 
+When that happens, your party should be at their 
+max hit points and magic points. Nikademus is the 
+single toughest monster in the game, and it will 
+take magic to defeat him; ordinary weapons will 
+hardly even get in a shot on him. So, just pour it 
+on, and keep at it; he’s hard to defeat, but it CAN 
+be done! One final word: after you’ve polished 
+him off, you’ll find that the game doesn’t exactly 
+"end"; you can go around the countryside killing off 
+more monsters. I had a chat with SSI about that, 
+and they told me they MAY bring out a sequel to 
+Phantasie... so don’t let your characters get too old! 
+
+Well, I guess that’s it for this issue’s Tale. As 
+always, if you need help with a game (or three), 
+you can send your questions to me (along with a 
+self-addressed, stamped envelope, if you live in the 
+United States) at the following address: 
+
+Scorpia 
+
+P.O. Box 338 
+
+Gracie Station 
+
+New York, NY 10028 
+
+See you next time, and happy adventuring! 
+
+Copyright 1985 by Scorpia, all rights reserved. 
+
+
+
+. and in the 4th quarter, Miami has the ball on the 
+49er’s 40 yard line with 50 seconds left on the clock. 
+The 49er’s take a pass prevention defense and Miami 
+needs a good pass to get a first down.” 
+
+micnocomputep pomes division 
+
+The Avalon Hill Game Company 
+
+4517 HARFORD ROAD. BALTIMORE. MD 21214 
+
+
+
+29 
+
+
+
+PROCESS INTENSITY VERSUS 
+DATA INTENSITY 
+
+Chris Crawford 
+
+
+One of the concepts that I frequently use in de- 
+signing games is the concept of process intensity. 
+Process intensity is definitely one of the more eso- 
+teric concepts in game design, and certainly one of 
+the least understood. I have seen many games, some 
+of them done by experienced and proven designers, 
+that fail to properly utilize process intensity. 
+
+Process intensity is the opposite of data inten- 
+sity. They sit on opposite sides of a spectrum. Data 
+intensity sits on the side of facts. In the middle lie 
+events. On the opposite side are processes. Facts 
+are, events happen and processes interact. Data in- 
+tensity concerns itself with the way things are. It 
+emphasizes long compilations of textual, graphic or 
+numeric data. Process intensity concerns not the 
+way thiiigs are but the way that they change. 
+Process intensity does not address the simple fact 
+that things change, but rather the whys and 
+wherefores of that change, the causes and relation- 
+ships that lead to change. 
+
+Process intensity is important to game designers 
+because it is essential to interactiveness. Facts are 
+dead; you can’t interact with a fact. You can’t even 
+interact with a fixed event. If you are going to 
+have an interaction, then you and your opponent 
+must both be able to effect change. A game must 
+therefore have rules for defining how change is 
+effected. These rules (processes) are the heart and 
+soul of the game. Its other features (titles, graphics, 
+etc.) are mere accoutrements. 
+
+
+This is not to say that data has no place in a 
+game. Every game requires a certain amount of 
+data. Process and data are analogous to differential 
+equation and boundary condition. A differential 
+equation specifies how one quantity changes in 
+proportion to other quantities. A differential equa- 
+tion never tells what the value actually is; it only 
+tells how it changes. Thus, a differential equation 
+in isolation has no direct predictive value; only 
+when we provide the data of the boundary condi- 
+tions can we use the differential equation to calcu- 
+late useful information. In a similar way does a 
+game with rules but no data lack any useful con- 
+text. Who cares for the rules of purchasing a hotel 
+in Monopoly if there is no place to put it, and no 
+money with which to buy it? What good is a com- 
+bat results table in a wargame if there are no places 
+to fight? 
+
+Data is thus the raw material to be manipulated 
+by the processes of the game. It is the fuel for the 
+rules, the fodder for the processes. It is a vital ele- 
+ment, but not the central element. The processes of 
+the game are the central element. 
+
+
+A process intensive game 
+offers more choices, and 
+the choices are richer 
+
+
+Process intensity manifests itself in many ways. 
+
+A process intensive game offers the player many 
+choices, and the choices are of a richer and more 
+subtle nature. The process intensive game has 
+many, many branches and many endstates. 
+Internally, the process intensive game carries out 
+many computations and sports a large number of 
+branches. It has much code and few tables of data. 
+
+The data intensive game is also easy to spot. It 
+offers the player very few choices, and those few 
+are seldom very interesting. The data intensive 
+game has few outcomes other than the simple dec- 
+laration of victory or defeat. It uses large amounts 
+of data in its program, with a puny program pick- 
+ing over the masses of data like a fly buzzing over 
+a pile of fruit. The data intensive game does very 
+little with its data other than to select which pile of 
+data it wants, and then ship it to the player without 
+further processing. The data intensive game has 
+much to show and very little to do. It may have 
+lots of pretty pictures or impressive music, but the 
+player can’t do anything with them. 
+
+Stories are data intensive and have no process 
+intensity at all. They present a great many fa cts and 
+events, but the reader or viewer has no option to 
+interact with the story. Nevertheless, stories are 
+concerned more with the processes of human expe- 
+rience 4han with the simple facts presented. The 
+audience of a story must infer the processes from 
+the events of the story. 
+
+Continued on pg. 33 
+
+
+30 
+
+
+
+
+
+strategically Speaking covers strategy game tips, including tips 
+on wargames, sports games, economic and other "real life" 
+simulations, and classic style games. 
+
+DISCLAIMER; The tips printed in SS are those of the authors. 
+We try to avoid printing tips that don’t work, but we cannot 
+playtest all, or even most of them. So, let the player beware. 
+
+Beginning with this issue we play $5.00 for each Strategically 
+Speaking tip used. Presently the bulk of tips submitted to CGW 
+are on wargames. We also need tips on other types of strategy 
+games as well. Tips can be mailed to Strategically Speaking c/o 
+Computer Gaming World, P.O. Box 4566, Anaheim, CA 92803- 
+4566. Try to keep tips under 250 words if possible. 
+
+
+REFORGER ’88 
+
+Warsaw Pact player: In the opening turn of the 
+"Surprise" scenario the WP player can inflict far- 
+reaching disruption of NATO strategy by inventive 
+deployment of his air forces. 
+
+Taking advantage of the guaranteed absence of 
+NATO interceptors, the WP player should direct his 
+airstrikes against West German bridges deep behind 
+NATO lines. By eliminating the road bridges 
+adjacent to <1,20>, <2,20>, <1,29> and <12,23>, a 
+total of six attacks, the WP player will prevent the 
+resupply of forward NATO units between Fulda- 
+Aschaffenburg-Wurburg for several turns until 
+engineer battalions have arrived to correct the 
+situation. These engineers will be hampered in two 
+ways; their movement will be impeded by refugees 
+and subsequent airstrikes will disrupt their bridge 
+reconstruction efforts. 
+
+The drop in supply (to front-line units) can be 
+exploited by strong, repetitive and coordinated 
+attacks. Frequently this results in the early capture 
+of Wurzburg, securing the southern shoulder and 
+permitting a redirection of force towards Rhein- 
+Mein AFB. _ , _ 
+
+Douglas M. Dery 
+
+Denver, CO 
+
+
+there is a chance for reinforcements. The Japanese 
+player only has to transfer most of his Bettys to 
+Truk each time Rabaul gets reinforced, then 
+transfer all back to Rabaul when you have enough. 
+I built a force of over 300 Bettys this way. Did you 
+know that the Japanese player can train Bettys for 
+carrier operations? This could give the American a 
+long-range jolt. Mike Briggs 
+
+CompuServe 76324,2130 
+
+
+OPERATION MARKET GARDEN 
+The historical set-up for the 82nd Airborne 
+makes for a difficult defense of the unit’s supply 
+hex. The Allied player, in the "Free Set-up" option 
+can rectify this problem. The drop site should be 
+positioned in hex <11,10>. Drop one regiment in 
+<12,8> and its subsidiary battalion in <10,9>. Their 
+mission is to eliminate the lOSS Recon unit in 
+<11,8> and secure the Nijmegen bridge. With the 
+Div HQ in <11,10> providing artillery support, the 
+elimination of the recon unit and seizure of the 
+bridge should occur by the end of the second turn. 
+
+Taking Nijrnegen this early will permit the 82nd 
+to reinforce British efforts in Arnhem. The new 
+HQ position makes for a smaller perimeter defense. 
+This perimeter could incorporate the defensive at- 
+tributes of the Groesbeek periphery. The 82nd 
+would retain the capacity of flexible defense 
+throughout the Groesbeek, Mook, Grave and 
+Nijmegen quadrilateral. Doug Dery 
+
+Denver, CO 
+
+
+
+"The ball Is snapped and Marino swings left. Marino throws 
+it to Clayton . . . he’s in the clear . . . INTERCEPTION! 
+Wright comes out of nowhere and snags the pass. Wait . . . 
+Wright fumbles wide . . . Bennett scoops it up for Miami . . .’’ 
+
+
+GUADALCANAL CAMPAIGN 
+
+Japanese: The rules state that if the number of 
+Bettys on Rabaul drop below a certain number then 
+
+
+
+micnocomputen games division 
+
+The Avalon Hill Game Company 
+
+4517 HARFORD ROAD, BALTIMORE, MD 21214 
+
+
+31 
+
+
+
+
+39.95 
+
+actor: The Volentine Gambit" 
+
+
+"Mertacfor: The Volentine Gambit" 
+Is the first episode of the Storcrystol 
+Campalga a solitaire comp>uter text 
+adventure based on the 
+TRAVELLER* gome system. Each 
+episode Is ptayable Individually or os a 
+port of the campalga Characters and 
+objects ore transportable from one 
+episode Into the next. Each episode 
+features over 300 Interactive objects, 
+over 200 locattons, up to six ron-player 
+characters and a variety of animals. 
+Two-dlmenstorral locations support a 
+combat system which fully represents 
+the p>erformarx:e of ranged weapons 
+operating within a text environment. 
+The first episode Is row available for the 
+Apple He and He computer systems. IBM 
+PC editions available soon. $39.95 
+postpaid. Dealer inquires invited. 
+Send your check today: 
+
+Ba’rac - StarCrystal 
+P.O. Box 21830 
+Shreveport, La. 71120-1830 
+
+Please odd $2.<^ handling & shlp^ng charge. 
+
+
+TRAVELLER 
+
+ADVENTURE ® 
+
+
+OE ^ - IN/IERTACXOFl: 
+VOLEIMXIIME BAIVIBIX”^ 
+
+
+Where adventure is real! 
+
+
+
+CROCK (cont.) 
+
+
+CES REPORT (cont.) 
+
+
+The data intensive game and the process inten- 
+sive game are like a statuette and a diamond. The 
+statuette derives its beauty from its data — from 
+the fineness of detail of execution, the colors and 
+shadings of the surface, the texture and contours of 
+the figure. The beauty of the statuette can be 
+appreciated in a single long glance. 
+
+The diamond, however, has no beauty of its 
+own. It has no color, and its shape is not a source 
+of great joy. Its beauty arises from its interaction 
+with the light around it. The diamond processes the 
+light (refracts it) and casts an array of sparkles in 
+all directions. Moreover, the beauty of the diamond 
+cannot readily be appreciated in a single glance. 
+
+The diamond must be moved around, viewed from 
+different angles and interacted with before the eye 
+can comprehend its beauty. Both the statuette and 
+the diamond are beautiful; the statuette is beautiful 
+in its data and the diamond is beautiful in its 
+processes. 
+
+So too it is with the universe. The greatest and 
+most beautiful truths are not the facts and events 
+of the world, but the processes behind them. Facts 
+and events are only the palpable manifestations of 
+the grand processes by the which the universe 
+turns. A game should strive to mirror those pro- 
+cesses, rather than merely aping their issue. 
+
+Chris Crawford is a veteran game designer of 
+titles such as Eastern Front and Excalibur. His 
+newest release is Balance of Power by Mindscape. 
+
+
+CAST SPELL (cont.) 
+
+For many years the Japanese-US software 
+pipeline has been practically a private Broderbund 
+conduit, but now there are signs that other compa- 
+nies may want to share the trade. The Black Onyx 
+deal with Sierra may be the beginning of several 
+such deals as a revitalized Sierra starts to branch 
+out again. Sir- tech is considering publishing an all 
+Japanese version of Wizardry. The work will 
+probably be done by Japanese programmers in 
+Japan. 
+
+The acknowledged top deal maker on the new 
+Orient Express is Ms. Kazue Osugi, who is presi- 
+dent of the Oakland based Qualitas Trading 
+Company. In dealing with a country like Japan 
+where who you know is everything, Ms. Osugi can 
+open magical doors to all the levels of computer 
+software. 
+
+Japanese computer stores differ from American 
+computer stores in one important area - they stock 
+software! When you walk into a Japanese computer 
+store you see it crammed from floor to ceiling with 
+software. Not only do they carry hundreds of titles, 
+but they also have a depth of 15 to 20 in each title. 
+The dealers encourage customers to preview the 
+software before purchase. That form of consumer 
+consciousness is long, lamentably, dead in our 
+country. Perhaps that is one reason why the com- 
+puter industry is still so dynamic in Japan. 
+
+Look for many more fine Japanese adventure 
+games to arrive on our shores and challenge the 
+charts. Perhaps Japanese software will be able to 
+succeed where Japanese hardware has failed so 
+often. 
+
+
+Perry Mason: The Case of the Mandarin Murder. 
+Telarium. Take on a tough case as one of the 
+world’s most beloved lawyers. Graphic adventure 
+lets you do almost anything Mason would do from 
+cross-examining the witnesses to introducing evi- 
+dence and consulting privately with the judge. 
+
+Star Trek: The Kobayashi Alternative. Simon & 
+Schuster. An interactive text adventure with you in 
+the role of Admiral James T. Kirk. Each of the 
+familiar characters on board will react with familiar 
+personality traits and will be invaluable to the suc- 
+cessful completion of your mission. 
+
+Quations: Scholastic. Use numbers and math 
+operations to fill in a Scrabble-like board for 
+points. You can use just addition to give the 
+youngsters a sportin’ chance or take in all four 
+basic math operations for a real challenge. 
+
+The Mist: Mindscape. Text adventure based on 
+the Stephen King story about terror in a quiet New 
+England town. 
+
+The Halley Project: Mindscape. The search is on 
+for kriowledgeable pilots for top secret space ex- 
+plorations. Complete a series of missions, then send 
+a codeword to Mindscape and they’ll put you onto 
+the main task at hand. 
+
+These are just a few of the probably 100 new 
+items shown at CES. Nintendo even offered an 
+entirely new game system. Computers certainly 
+aren’t dying out and neither are the games. 
+
+
+
+. Bennett’s all alone ... he runs It in for the 
+Dolphins with one second left. The Dolphins have done it! 
+They are the new Super Bowl champs. Final score: 
+Miami 29, San Francisco 28.” 
+
+microcomputer games division 
+
+The Avalon Hill Game Company 
+
+45 1 7 HARFORD ROAD , BALTIMORE , MD 2 1 2 1 4 
+
+
+
+33 
+
+
+AMIGA (cont.) 
+
+can you now clearly distinguish the Knight’s hel- 
+met, shield, and sword; you can even discern the 
+gap in his visor and the insignia on his shield. 
+
+For greater flexibility, you can reuse the sprites 
+to get more of them, or you can combine ("attach") 
+them to get sprites of up to 15 colors. If you want 
+still more, there are Bobs (short for "blitter objects" 
+but perhaps not unrelated to the fact that seemingly 
+every other person at Amiga — including R. J. 
+Mical, who wrote most of the sprite/Bob firmware 
+— is named "Bob"), which can be thought of as 
+software sprites. While not as fast as real, hardware 
+sprites, Bobs are essentially unlimited in size, 
+shape, number, and color. 
+
+Sound on the Amiga actually lives up to its 
+graphics. There are four separate audio channels, 
+each of which can do a good job of matching the 
+total sound output of an Atari 800 or C-64. More 
+to the point, real-world sounds are possible for the 
+first time: you can tape a song, a crash, a speech; 
+digitize the sounds; and store and replay the results 
+on an Amiga — and it will sound like the original. 
+It’s not true Hi-Fi, but it’s certainly the equal of 
+anything you get out of your TV set. Equally revo- 
+lutionary is the fact that the channels can be 
+grouped as two stereo pairs. In addition to music in 
+stereo, this allows you to fire a missile from one 
+side of the screen to the other — and have the 
+sound of the missile follow along. 
+
+As a final treat, speech synthesis — not in ROM 
+but on disk — is standard on the Amiga. No pro- 
+gramming is required. One program translates into 
+phonemes any text you type in; another takes those 
+phonemes and renders it as speech. You can even 
+play around with the sound of the voice if you 
+want. 
+
+CONCLUSIONS 
+
+While I have left out more goodies than I have 
+meiitioned, it must surely be obvious that the 
+Amiga includes all the tools — memory, storage, 
+sound, graphics — to do every kind of computer 
+game there is (and some that don’t exist...yet). For 
+the first time, designers can worry about straining 
+the limits of their imagination rather than the limits 
+of their chosen machine. For the first time, you 
+can buy (for less than the cost of much of the 
+competition!) a machine that is perfectly suited to 
+your favorite sort of game without giving up the 
+capabilities necessary for other kinds. If this com- 
+bination does not spark a computer 
+game/videogame Renaissance, nothing will. 
+
+You don’t even have to give up respectability. 
+For the first time, a machine designed with games 
+in mind was also designed to be the best micro- 
+computer on the market. Since you can hook it up 
+to your TV, stereo, or VCR, and since it makes 
+possible better word processors as well as better 
+games, it virtually defines the term "home com- 
+puter." Described variously as a "Mac-killer" and a 
+"Sun-killer", the Amiga has the capability (as un- 
+likely as it may be) to replace every micro on the 
+market. At very least it has the capability to 
+produce the biggest avalanche of trade-ins the 
+industry has ever seen. 
+
+
+There is a hitch: software. No new machine is 
+going to have the range of software available on a 
+successful computer two or three years old. 
+
+This is clearly only a temporary problem. 
+Although the first programmers are having as tough 
+a time as the early Mac developers (and for much 
+the same reasons), the program deluge is coming 
+sooner than you think. Software companies are 
+looking for a hardware savior to stimulate the mar- 
+ket, and the consensus nominee is Amiga. Every 
+programmer I know wants one for a personal toy, 
+and some companies are already having trouble 
+getting people to work on anything else. 
+
+There should be dozens of products available 
+this fall in plenty of time for Christmas, but (for 
+different reasons) two game companies should lead 
+the pack. Thanks to a strong, early commitment, 
+within the next two months Electronic Arts alone 
+will be publishing more than a dozen new products 
+for the Amiga: games and construction sets, music 
+programs and productivity tools, new titles and en- 
+hanced versions of previously released products. 
+
+(No doubt someone will complain about my men- 
+tioning this, but, yes, ARCHON and Archon II: 
+ADEPT will be among them.) Since text adven- 
+tures are relatively easy to convert, I would also 
+expect Infocom’s full line to be available almost 
+immediately. 
+
+What else will be available in the same time 
+frame I’m not sure, but there will be enough prod- 
+ucts -- and enough exciting products — to ensure 
+that the limiting factor in Amiga Christmas sales 
+will be Commodore’s ability to keep up with de- 
+mand. 
+
+Following the convergence of programmers and 
+the conversion to the Amiga (within 6-12 months) 
+of just about everything already on the Mac, an 
+unprecedented wave of standardization will center 
+on 68000 machines in general and the Amiga in 
+particular. By Christmas of 1986, 8-bit machines 
+won’t be sold outside antique stores, and only the 
+most ossified of East Coast corporations will still be 
+buying IBM PCs. 
+
+As an interesting corollary, assembly language, 
+the gaming standard of the first half of the 80s, is 
+doomed -- partly by chip and machine incompati- 
+bility, but mostly by time: writing 256K programs 
+in assembler is not a job; it’s a career. The lan- 
+guage of choice for the next few years is clearly C. 
+(BASIC’s been obviously too slow for five years; 
+FORTH is bass-ackwards and, on the evidence, a 
+software black hole; PASCAL is just a constipated 
+C.) The fact that C is, for practical purposes, the 
+Amiga’s native language, will just make the 
+changeover that much faster. 
+
+The personal computer revolution has been 
+stalled for a couple of years for reasons that are no 
+big secret: marketplace confusion, uninspiring soft- 
+ware, lack of standardization. Computer companies 
+have been the obvious scapegoats: software devel- 
+opers could blame hardware limitations and con- 
+version difficulties; adherents of incompatible mi- 
+cros could blame manufacturers for not coming up 
+with anything that deserved to be a standard. 
+
+With the arrival of the Amiga, everyone just ran 
+out of excuses. 
+
+Copyright 1985 by Jon Freeman 
+
+
+34 
+
+
+
+DISPATCHES (cont.) 
+
+
+ULTIMA (cont.) 
+
+
+for anyone involved in software or game design. In 
+fact, it is so well written and so informative that I 
+would recommend it to anyone interested in com- 
+munication in general. 
+
+There is no way I can do justice in a short col- 
+umn to the material Heckel covers. However, I will 
+mention a few of the fascinating things I learned 
+from his book. Heckel chose filmmaking as the 
+ideal art form for teaching software folks about 
+communication. Apparently, filmmaking went 
+through a transition from an engineering discipline 
+to an art form much like software design is doing 
+now. Thomas Edison, the inventor of filmmaking 
+technology, said at one time "Eight minutes on a 
+single story, it won’t sell. People want variety. At 
+least four or five subjects on every eight minute 
+reel." From Heckel: 
+
+
+Movies did not flourish until the engi- 
+neers lost control to... the communications 
+craftsmen. The earliest filmmakers did little 
+more than point the camera at an interesting 
+event and turn the crank. If one person can 
+be credited with inventing the film as art it 
+is D. W. Griffith. With "Birth of a Nation" 
+filmmaking became what it is today - the 
+art and craft of using film to communicate 
+to an audience. Friendly software design is 
+in much the same state that filmmaking was 
+at the time of "Birth of a Nation". To make 
+our products useful to new audiences, we 
+have to identify and develop the equivalents 
+of the filmmaker’s techniques — close-up, 
+moving shot, editing and so on. We already 
+have some of these techniques - menus and 
+cursor control, for example - but just hav- 
+ing them is not enough; many of Griffith’s 
+techniques were first used by others. Even 
+more important, we have to learn to use our 
+techniques to communicate more effectively 
+to our users. We can only do this by chang- 
+ing our perspective of software design from 
+WHAT the software does to HOW it does it- 
+-from an engineer’s perspective to an 
+artist’s. 
+
+
+Not bad stuff! The only point I would like to 
+add is that by the very fact of describing software 
+(game) design as a communication craft, we place 
+the responsibility for effectively communicating on 
+the originator. Almost every game designer has had 
+at least one product that failed in the marketplace. 
+Although we would love to claim that the audience 
+"just didn’t get it", we know better. In any case, it’s 
+more appropriate for game designers to work 
+smarter than for game players to settle for less! 
+
+Dan Bunten is the author of Computer 
+Quarterback, Cartels & Cutthroats, and Cytron 
+Masters available from Strategic Simulations. He is 
+the lead designer of the Ozark Softscape group that 
+wrote M.U.L.E., Seven Cities of Gold and Africa 
+available from Electronic Arts. 
+
+
+just a click of the mouse initiates a helpful pause 
+in the action. About half of the screen consists of 
+the map window; other windows display a com- 
+mand journal, the character’s status, and the char- 
+acter’s possessions. 
+
+While faithfully translating Richard Garriott’s 
+original program. Sierra On-Line’s Bob Heitman 
+has made good use of the Mac’s user interface. 
+Players can easily access the pull-down menus to 
+choose armor, weapons, and spells, and may rapidly 
+select game commands such as attack, transact, 
+steal, bribe, launch, view, and resurrect. The 
+graphics are sharp, and the lack of color is not a 
+significant deficiency. The sound consists of irri- 
+tating static, but it can be toggled off. 
+
+Although ULTIMA II is an exciting — even 
+indispensable — addition to any Mac owner’s ^ame 
+library, this version unfortunately contains a num- 
+ber of atrocious misspellings ("paralized," "caugh") 
+and bugs: Female characters undergo an irreversible 
+sex change when their attributes are modified; cer- 
+tain guards are immobile and cannot be attacked; 
+the display flickers when new items are obtained; 
+provisions are not consumed when traveling by 
+frigate, plane, or rocket. It is also very difficult to 
+distinguish villages, especially when they are situ- 
+ated near a forest. It is hoped that Sierra On-Line 
+will soon correct the minor problems that prevent 
+ULTIMA II from being an otherwise flawless game. 
+
+Copyright Patricia Fitzgibbons, 1985. All rights 
+reserved. 
+
+
+
+Super Bowl Sunday ... the new computer football game that lets you 
+re-create your favorite Super Bowl game from the past. Your coaching 
+genius could change history in this stat based game. Watch the plays 
+happen on an animated playing field. For 1 or two players. 
+
+For the Commodore® 64. $30.00 * Trademark ot Commwlor# Business MactHnas, 
+
+
+Available at Toys ‘R’ Us, Lionel Leisure and Games 'N' Gadgets or call 
+TOLL FREE for ordering information 1-800-638-9292. 
+
+
+Rill 
+
+m 
+
+
+micnocomputen pomes division 
+
+The Avalon Hill Game Company 
+
+4517 HARFORD ROAD. BALTIMORE, MD 21214 
+
+
+35 
+
+
+Circle Reader Service #37 
+
+
+THE RAILROAD WORKS 
+
+
+
+The major trend in model railroading 
+over the past few decades has been toward 
+smaller and smaller scales, reflecting the 
+increasingly cramped quarters most of us 
+inhabit. The Railroad Works (TRW) from 
+CBS Software takes this trend about as far 
+as it can go, compressing an entire model 
+railroad construction kit into the space of 
+a floppy disk. We might call this "binary 
+gauge". Some severe design compromises 
+were necessary to compress the three-di- 
+mensional world of model trains into the 
+two-dimensional environment of the com- 
+puter display screen. Nevertheless, this is a 
+solidly crafted and highly entertaining 
+product. 
+
+The best entertainment software usu- 
+ally combines elements of creative imagi- 
+nation with the competitive play features 
+of hand-eye coordination and reaction 
+
+
+time. TRW is extremely flexible in this 
+respect. You can create your own model 
+train layout from scratch, and operate for 
+the sheer joy of going "choo-choo", or you 
+can call up a ready-made array of track 
+and scenery from the disk, and play for 
+points as you race to deliver boxes of soft- 
+ware, tanks of water, cattle and carloads of 
+passengers. 
+
+On the 48K Apple version, the pro- 
+gram has an unusually long loading time. 
+Your wait is rewarded with a nice bit of 
+music An opening menu prompts you to 
+select joystick, mouse or keyboard cursor 
+control. You really need a joystick or 
+mouse, the keyboard is too slow. The main 
+menu selections include: Construct, 
+Operate, Play Game, Save, Load, Clear 
+Layout and Change Engine and Cars. 
+
+To construct a layout, you move the 
+cursor to lay track, position scenery and 
+locate your factories, depot water tanks 
+and similar economic assets. The C-64 
+version has a richer selection of scenery 
+and graphics. Any layout you create can 
+be named, saved to disk and later recalled. 
+
+The trains themselves can only be de- 
+scribed as cute. You have a choice of 19th 
+Century steam or modern diesel-electric 
+locomotives and corresponding freight, 
+tank, cattle and passenger cars. Throttle 
+control and switching are handled very 
+nicely. You select the engine throttle icon, 
+which gives you a throttle display indica- 
+
+
+tor at the bottom of the screen. You then 
+use the joystick to move between Reverse, 
+Stop and Forward. Your locomotive, and 
+everything attached, moves as you com- 
+mand. To throw a switch, you position the 
+cursor at the junction of two tracks and 
+click the joystick button. Loading and 
+unloading cargo is accomplished in the 
+same way, with some very clever anima- 
+tion effects. For example, to unload freight 
+cars a tiny fork lift truck comes out and 
+carries away boxes. 
+
+By selecting the map icon, you can 
+view a schematic layout of all twelve 
+screens, with the depots and the current 
+locations of your two trains indicated. 
+
+Collisions are possible, but utterly 
+harmless. The trains just stop, there are 
+no derailments in binary gauge. 
+
+TRW is not a complete simulation of 
+railroading, or even of model railroading, 
+but it is great fun. It is a creative, non-vi- 
+olent entertainment. The C-64 and IBM 
+versions are rather better than the Apple 
+version. Younger users may need a bit of 
+help and encouragement before they get 
+the hang of moving among the many op- 
+tions and functions. Boot up, and all 
+aboard! Apple, C-64, IBM. 
+
+Mike Markowitz 
+
+[Ed. Note: Mike is Games Editor for 
+Microtimes magazine and has had reviews 
+published in the US Naval Institute 
+Proceedings and other publications.] 
+
+
+
+Don’t just read history, recreate it! SIMULATIONS CANADA 
+has some of the most sophisticated and realistic computer and 
+board games available. Games that put you into the history! 
+
+
+COMPUTER GAMES FOR THE APPLE ll(t), COMMODORE(*) & IBMPC(^) 
+
+GOLAN FRONT, the Arab/Israeli War in the North, 1973 f* FIFTH ESKADRA, Operational Modern Naval Combat f* 
+
+BATTLE OF THE ATLANTIC, Naval Combat Against the Axis f* FALL GELB, The Conquest of France, Spring 1940 t* 
+
+SIEG IN AFRIKA, Rommel in the Desert, 1940-1943 t* GREY SEAS, GREY SKIES, Tactical Modern Naval Combat t* 
+
+
+MODERN PERIOD BOARD GAMES 
+
+DARK STARS, Exploration and Conflict in Space 
+SEAPOWER & THE STATE, World War III at Sea 
+BATTLE STATIONS, Operational Modern Seapower 
+INCHON, Turning the Tide in Korea, Sept. 1950 
+LEBENSRAUM! Germany vs Russia, 1941-1945 
+LA REGIA MARINA, The Mediterranean, 1940-1943 
+DIVINE WIND, Japan in the Pacific, 1941-1945 
+SCHNELLBOOTE, Tactical Small Craft Combat, 1939-1945 
+KREIGSMARINE, Tactical Naval Combat Against the Axis 
+ORTONA, The Advance Through Italy, Dec. 1943 
+ASSAULT ON TOBRUK, Rommel Triumphant, 20 June 1942 
+DIEPPE, The Return to the Continent, 19 Aug. 1942 
+D.A.K., The Axis in North Africa, 1940-1943 
+
+
+PRE-20th CENTURY BOARD GAMES 
+
+THE WILDERNESS, Lee Meets Grant, 5-6 May, 1864 
+MAN OF WAR, Naval Combat in the Age of Sail 
+ROCKETS RED GLARE, The War of 1812 in North America 
+POWER & RESOLUTION, The English Civil War 
+THE ONE WORLD, The Aztecs, 1426-1501 
+WITH FIRE & SWORD, The Thirty Years War, 1618-1648 
+SCOURGE OF GOD, The Campaigns of the Mongolians 
+NORSEMEN! Viking Kingdoms of the North Sea, 900-1050 
+JIHADI! The Rise of Islam, 632-732 AD 
+HANNIBAL, The Italian Campaign, 218-206 BC 
+WARRING STATES, The Unification of China, 231-221 BC 
+THE PELOPONNESIAN WAR, Athens Versus Sparta 
+
+
+ORDERING INFORMATION, PLEASE READ CAREFULLY: Board games are $1 5.00 each in ziplock packaging or $20.00 each boxed. 
+Computer games are $60.00 each and are only available boxed. Please specify the game title(s) desired and the type of packaging on a 
+
+separate sheet and send it, along with your payment, to our address below, 
+
+NOTE: Purchasers outside Canada should send payment in U.S. funds (meaning Americans can just write a cheque). Canadians must add 
+1 0% for Federal Manufacturers Sales T ax. Nova Scotia residents must add an extra 1 0% of the total for Provincial T ax. Orders from locations 
+outside the United States and Canada must add $3.00 per game to cover extra shipping & handling. 
+
+SIMULATIONS CANADA, P.O.Box 452, Bridgewater, Nova Scotia, Canada B4V 2X6 
+
+
+36 
+
+
+Circle Reader Service #38 
+
+
+
+
+
+SIX-GUN SHOOTOUT 
+
+
+
+Tuco’s smile was a mixture of annoy- 
+ance and amusement. He was unaccus- 
+tomed enough to hot baths to resent the 
+intrusion of any member of the male sex 
+into his private paradise, but it struck his 
+sadistic sense of humor to think of the in- 
+terloper’s expression when he looked be- 
+hind the screen and found the tub empty. 
+Tuco tensed his finger gently back on the 
+trigger as the one-armed would-be assas- 
+sin peered around the screen to find his 
+target absent from the tub and a lead "No 
+Trespassing" sign headed for his chest. A 
+look of disbelief was permanently etched 
+upon his visage as his form fell into the 
+tub and his own blood turned the bathtub 
+water into a rusty liquid cesspool of death. 
+
+Such is the opening encounter of one of 
+the scenarios of Six-Gun Shootout (SG), 
+one of the latest releases from SSI. SG is a 
+game of man-to-man combat in the days 
+of the "Wild West" with an appearance 
+reminiscent of Galactic Gladiators. The 
+
+
+game consists of ten scenarios based on the 
+"Wild West" of Hollywood and popular 
+legend with a modicum of history thrown 
+in. The object of the game is to survive, 
+not necessarily to use the historically 
+correct weapon in the exact historical 
+locale. For example, the "Gunfight at the 
+O. K. Corral" actually takes place in the 
+corral for the scenario. However the local 
+Tombstone newspaper published eye- 
+witness reports that made it clear that the 
+gunfight took place in the street outside 
+the corral (the intersection of Third and 
+Fremont) and local historian John Myers 
+notes that the bad guys ended up holed up 
+in C. F. Fly’s photography studio (DOC 
+HOLLIDAY. Lincoln, Nebraska: University 
+of Nebraska Press, 1955, p. 141). 
+
+Nevertheless, the scenarios are chal- 
+lenging and worth playing. SG also offers a 
+campaign game in which the player can 
+create and arm a "personal character" and 
+attempt to have him survive all ten sce- 
+narios (Hint: In order to accomplish this, 
+the player should definitely be a "good 
+guy", otherwise he will not likely survive 
+the "Shootout at Stinking Spring" scenario 
+where Pat Garrett parlayed a 12-5 ad- 
+vantage into the death of "Billy the Kid."). 
+
+Although the game mechanics are sim- 
+ilar to those in Galactic Gladiators, Six- 
+Gun’s mechanics are smoother. The ca- 
+pacity for hidden movement is an im- 
+provement that is quite useful and im- 
+pressive. Each character is also able to use 
+"cover" more effectively as the options of 
+allowing the characters to be prone, kneel 
+or stand affects line of sight differently 
+than the line of sight in the earlier game. 
+
+
+The game also has a "View" command 
+which allows each character to test the line 
+of sight against the other characters prior 
+to ordering a character to shoot at a tar- 
+get. Unlike the earlier game of man-to- 
+man combat, SG isn’t very flexible in cre- 
+ating one’s own scenarios. The earlier 
+game had a tremendous capacity for de- 
+signing scenery and characters to Ht fic- 
+tional situations. In SG, there is no built 
+in mechanism for creating such scenarios, 
+only modifying the existing ten scenarios. 
+
+It is to be hoped that if SG is a successful 
+game in sales that such a "construction 
+kit" might be available as an additional 
+diskette. Otherwise, SG is a superior game. 
+
+Each scenario involves the movement 
+and combat of two "teams": "The Good 
+Guys" and "The Bad Guys." The scenarios 
+include: "The GunHght at the O. K. 
+Corral,": "The Good, Bad, The Ugly"; "Rio 
+Bravo"; "Shootout at Stinking Spring"; 
+"The Battle of Ingalls"; "The Dalton’s 
+Demise"; "El Siette Magnifico"; "Northfield 
+Nightmare"; "The Treeing of Placid"; and 
+"Indian Raid." The first, fourth, Hfth, sixth 
+and eighth listed scenarios are based on 
+historical situations. The second, third and 
+seventh are based on recognizable movie 
+situations. The final two are generic 
+"might have happened" scenarios. 
+Depending on preference, the player could 
+end up controlling Wyatt Earp, Billy the 
+Kid, Jessie James, Doc Holliday, Pat 
+Garrett, or The Man with No Name 
+(Blondie). 
+
+The commands are simple. Each char- 
+
+Continued on pg. 47 
+
+
+
+
+
+
+
+A PRICE 
+
+BREAKTHROUGH 
+
+
+We would all like to enjoy those $50.00+ Stock Market Games. But the price is too much! Our 
+goal is to present a challenging concept with a realistic price of $29.95 by eliminating costly 
+frills that do not improve the game’s playability. With ADVERSARY IF^series of Computer 
+Simulations, you will enjoy the lower prices without sacrificing qualiW play. 
+
+Author Greg Berckes has designed a Stock Market Game that is User Friendly with Mulitiple 
+Levels of Challenging Speculation. It is easy to use in Solo or Multi-Investor Play. Left out were 
+the costly frills of: colorful artist’s box (have you ever framed a game box?), toll free numbers 
+that actually add $2 to $3 to game price, expensive copy protection systems (all you need is DOS 
+3.3 COPY A), full page multi-color^ artistic ads, and expensive national retail store distribution. 
+
+
+Uncle John Henry died, with his estate going to the ONE speculator in seven 
+who plays the Stock Market best. You speculate with up to 7 stocks with 
+individual video ticker tapes. He has even provided a discount broker to handle 
+all transactions. Eccentric J.H. requires you to beat his computer strategies in 
+12 weeks (1:30 actual time), or else his entire estate goes to the “Save the 
+Aardvark Fund”. Timothy is aggressive, Gregory is conservative, and Helena 
+counts her interest while she knits. Your enjoyment will start the sooner you 
+place you order at the address below: 
+
+
+VIDEO STOCK 
+MARKET GAME 
+
+
+*29 
+
+
+95 
+
+
+DELIVERED 
+
+
+System Requirements: Apple II+, He, lie, with 48K Memory, 16 Sector, 5'/4"disk drive, uses DOS 3.3. 
+
+Apple is a trademark of Apple Computer Corp. 
+
+To Order Send $29.95, along with your name and address to: (U.S. Sales Only) 
+
+Computer Adversary Publishing, Dept. B, 225 Ridge Court, Marion, Iowa 52302. 
+
+For Master Card & VISA, give full name, card number, expiration date, signature, phone number; and for 
+M.C., Interbank Number. Personal checks allow an EXTRA 2-3 weeks processing time over credit cards and 
+cashier’s checks. For Warrenty Information prior to sale send SASE. Circle Reader Service #39 
+
+
+37 
+
+
+
+
+PEEK (cont.) 
+
+
+Sierra On-Line 
+Sierra On-Line Building 
+Coarsegold, CA 93614 
+209-683-6858 
+
+
+CHAMPIONSHIP BOXING: This one 
+got the gang in the office all worked 
+up. Sharp graphics and good feel for 
+the sport of boxing. You are given a 
+choice of 54 boxers, ranging from John 
+L. Sullivan (1885) to Marvelous 
+Marvin Hagler. You can also create 
+your own boxers. You can choose to 
+fight in an arcade mode, with each 
+move and punch entered, or simulation 
+mode, in which you select a strategy 
+for your boxer at the beginning of each 
+round (go for the body; protect your 
+head; go for the knockout; etc). If you 
+And a boxer that can beat Rocky 
+Marciano, let us knowl Jack Dempsey 
+came closest for us. IBM 128K. 
+
+Circle Reader Service #40 
+
+
+Simulations Canada 
+PO Box 452 
+
+Bridgewater, Nova Scotia 
+Canada B4V 2X6 
+
+
+GOLAN FRONT: A simulation of the 
+1973 Arab/Israeli war, featuring the 
+battles in the north between Syria and 
+Israel. As with all Simulations Canada 
+games, the computer displays text 
+descriptions of game activities which 
+are followed on a map with counters. 
+The computer can play play either 
+side. Apple, C-64. 
+
+Circle Reader Service #41 
+
+Software Country 
+270 North Canon Dr #1297 
+Beverly Hills, CA 90210 
+213-278-8450 
+
+GOLDEN OLDIES: An esoteric entry. 
+A collection of original, "uncut" 
+software classics such as Pong, 
+Adventure, Life and Eliza. For trivia 
+fans, the president of Software 
+Country^ is Les Crane of ’60s television 
+and winner of a Grammy for 
+"Desiderata". Many computers. $29.95. 
+
+Circle Reader Service #42 
+
+
+Strategic Simulations 
+883 Stierlin Road 
+Bldg A-200 
+
+Mountain View, CA 94043 
+
+Circle #43 
+
+MECH BRIGADE: Advanced tactical 
+level simulation, based on modern 
+weaponry. Pits Soviet vs NATO forces 
+using approximately 45 different 
+vehicles, plus guided missiles, 
+helicopters and artillery. Game 
+structure is virtually identical to 
+KAMPFGRUPPE. Four historical 
+scenarios plus the ability to create 
+scenarios, including designing your 
+own terrain features. This one is 
+already a best-seller and deservedly so. 
+Apple & C-64. $59.95. 
+
+COMPUTER QUARTERBACK: This 
+is the second edition of CQ and packs 
+several added options. A Pro Draft 
+allows you to create a team in your 
+own image, there are additional plays 
+(36 offensive plays, 24 defenses) and 
+enhanced artificial intelligence. The 
+Robot Team will "learn" your 
+tendencies and make adjustments. 
+Solid sports product. Many computers. 
+Joystick/paddle required. $39.95. 
+
+
+
+
+NAPOLEON AT WATERLOO 
+
+
+NOW WITH 4 SENARIOS! 
+
+1) HISTORICAL— THE WAY IT WAS 
+
+2) BLUCHER FLEES— INTRODUCTORY 
+
+3) BLUCHER ATTACKS— EXPERT ONLY 
+
+4) “GROUCHY MARCHES TO THE GUNS” 
+—MONSTER GAME 
+
+Relive this classic battle, as you lead the French against 
+the combined strength of the British and Prussian armies 
+The crisp graphics and simple to use command system 
+make this real-time game a joy to play. A must for anyone 
+interested in Napoleonic warfare. From the makers of 
+Rome and the Barbarians. If you already own Napoleon 
+at Waterioo, the new version is available for $12.^. 
+
+
+
+NAPOLEON AT WATERLOO 
+
+ATARI 32K Disk $34.95 
+(Kansas Residents Add $1.75) 
+
+
+COMING SOON 
+FOR C-64! 
+
+
+ZIKRENtek software. 
+
+
+P.O.BOX 3372 
+
+
+KANSAS CITY, KS 66103 
+
+
+(913)362-9267 
+
+
+Circle Reader Service #76 
+
+
+38 
+
+
+
+
+
+
+
+COLONIAL CONQUEST: Arrived just 
+before deadline and is getting a lot of 
+play. Strategic game covering the 
+period of colonial expansion flate 
+1800’s on). Choose one of six countries 
+and attempt to conquer the entire 
+world. The computer will play any or 
+all of the countries. Tax your lands 
+and use the money for espionage, 
+subversion, economic aid or simply 
+buying armies and fleets. Excellent 
+scrolling color graphics. Joystick 
+control. Atari & C-64. $39.95. 
+
+
+
+otiitcfc •rf 
+0: 
+
+amt MMi rgtwft 
+
+
+4 
+
+1 
+
+tst: to 90 
+
+
+t 
+
+
+
+
+X 
+
+
+X 
+
+
+X X 
+
+XX XXX 
+
+
+X 
+
+
+oooo 
+
+O 9 
+
+9»«9 
+
+
+Strategic Studies Group 
+1747 Orleans Ct. 
+
+Walnut Creek, CA 94598 
+415-932-3019 
+
+REACH FOR THE STARS (SECOND 
+EDITION): Takes an already popular 
+game and makes it better. Enhanced 
+computer opponents, limited 
+Intelligence, random game generation, 
+improved (and slick) player aids, 
+variable victory conditions and an 
+improved menu structure. We liked the 
+first edition and the enhancements 
+make this one of the best space games 
+around. Appie Sc C-64. $45.00. 
+
+Circle Reader Service #44 
+
+
+COMPUTER QB 
+
+
+
+COLONIAL CONQUEST 
+
+
+
+MECH BRIGADE 
+
+
+REACH FOR THE STARS 
+
+
+
+The BEST Wizardry* players worldwide use me 
+WIZISYSTEM(lm|'. HUGE NEW manual complete Charts, great 
+Tips, step by step help. IBM or Mac $10. Apple $15 (all 3 games). 
+SUPERIOR MAPS $5 (Sc. 1 . 2. or 3) All $13 50 • IBM or Mac. 
+$25 - Apple The WIZMASTER(tm) disk prints & modifies charac- 
+ters from alt 3 games AND is but $17.50' All above plus 
+WIZINEWS(tm) only $37 50 • IBM. $47 50 • Apple Ask about 
+Scenario 4 NEW products' 
+
+
+Ultima* fans ■ need help^ The ULTISYSTEM(lm) manual has 
+powerful tips. Monster. Item, itc Charts, maps lor II & III Only 
+$15' the ULTIMAITER(lm) disks prints & alters for II & III. $17.50 
+(Apple. IBM. C-64) Both only $27 50. with WIZINEWS(tm) $35' 
+Ask about scenario 4> 
+
+ALL FANTASV/AOVENTURE GAMERS NEED THE WIZINEWSItm) 
+OUARTERLYt THE source tor news, articles, gossip. Ups. Inter- 
+views. reviews ot your tavorlte computer games' StO/4 Issues, 
+sample $3. 
+
+PRODUCTS AVAILABLE FROM DUALITY DEALERS OR NICHOLS 
+SERVICES MAIL ORDERS ADD 5% OF COST $1 50 FOR S&H 
+TO U S AND APO PAYMENT CHECK. MO. COO. VISA/MC (U S 
+FUNDS ONLY. NO CASH) 
+
+nk'liol5 services 
+
+6901 Buckeye Way. Columbus. GA3t90< 
+(40SI3Z3-92Z7 
+
+
+Circle Reader Service #45 
+
+
+FOOTBALL/BASKETBALL For the Apple II® Computer 
+
+• Play Head to Head, you vs. Computer or Computer vs. Computer. 
+
+• Statistical recap printed at end of each game to screen or printer. 
+
+• Games run on Apple II*, lie. Me, 11+ (1 Disk) Dos 3.3 
+
+• -'Football available for IBM-PC, PC Jr* w/Disk DOS 2.X, Basic, 128 KB. 
+
+3 in 1 College & Pro Football 
+
+THE GAME.. .3 versions are offered in 1 game. Coilege, NFL and USFL. You and your friends will have hours of fun coaching your 
+favorite teams against each other: 1 1 offensive and 6 defensive plays are included. You will agree that in every respect this Is the most 
+realistic game you have ever played. Individual player and team stats are tabulated by the computer, so all you have to worry about Is 
+beating your opponent. 
+
+THE TEAMS. ..This game contains the most exhaustive list of teams you will find in a football game anywhere. Each team’s ball handlers 
+are rated to perform realistically just as they did in real life. Included are 213 current College and Pro Teams 
+
+• 3 in 1 College & Pro football for thef Including 167 ’84 College Teams, 28 ’84 NFL Teams, 18 ’84 USFL Teams. 
+
+$29.99 L J 
+
+• 174 Great College Teams of the Past (’59-’82) $10.00 
+
+• NFL Past Seasons (170 Teams) ’41, ’42, ’48, ’49, ’50, ’52, ’56, ’59, ’63, ’78, ’82. $12.00 
+
+• 95 ’83 College, 28 ’83 NFL, 18 ’84 USFL, 48 NFL Great Past. $12.00 
+
+Final Four College Basketball & Basketball-the PRO GAME 
+
+THE GAME.. .Plays fast and easy. You, as coach, make all the crucial decisions. You select lineups, defense (5 to choose from), offensive 
+play style. Your players will tire and get in foul trouble. You decide whether to shoot or play for a better shot and risk turnover. This is the 
+most authentic, exciting simulation of basketball on the market today. 
+
+the TEAMS. ..286 84-85 teams are included and 69 great teams of the past. Each team has 10 players rated for FG%, FT%, RB, Passing, 
+Defense, Blocks. Each player will also contribute just as he did in real life. Run & Shoot with 76 UNLV, see action with 56 SF (B Russell), 
+69 UCIA (Alcindor), 62 OSU (Lucas, Havlicek), 66 KY (Riley, Dampier), 68 Houston (Hayes, etc). All the great ones are here. Play 
+seasons. Hold your own tournaments. See if you can take your team to the Final Four. 
+
+• Final Four College basketball for the Apple II® Including 286 ’84-’85 teams and 69 Great Teams of the Past (’56-’82). $29.99 
+
+• Basketball-the PRO GAME for Apple II including 23-’84-’85 teams: 81 teams of the past (’55-’84) $29.99 
+
+Cash / Check / Money Order 
+
+LANCE HAFFNER GAMES: P.O. Box 100594 • Nashville, Tennessee 37210 
+
+(615) 228-4268 
+
+DEALER INQUIRIES WELCOME circle Reader Service #46 
+
+
+39 
+
+
+
+
+
+
+
+
+SPORTS (cont.) 
+
+
+After much advance publicity, Gamestar has 
+finally released On-Track Computer Model Car 
+Racing. The game is a disappointment. The game 
+pales by comparison with every computer racing 
+game I’ve ever seen on the market. 
+
+There are 10 tracks included, most modeled af- 
+ter famous layouts. You view the game from the 
+overhead perspective with extremely spartan 
+graphics. There is no such thing as a spin out, only 
+a trip off the road and into the grass, which only 
+slows you down. When two cars collide they merely 
+do several rotations and go their merry way. 
+
+There are three characteristic drivers to assign to 
+the computer or take yourself. The races can be 
+against time only, against the computer or head-to- 
+head. Races can be five or 10 laps or endurance 
+races of either a simulated 12 or 24 hours. 
+
+Either way it is a test of endurance just to play 
+this game for more than 15 minutes at a stretch. It’s 
+not that the game is too easy, for racing against a 
+computer foe for 10 laps when you must shift your 
+own gears is indeed difficult, but there just isn’t 
+much substance to the game. I guess even a com- 
+pany with the fine reputation of Gamestar can 
+"miss" once in a while. 
+
+Next time we’ll peek at The Great American 
+Cross Country Road Race by Activision, the 
+General Manager’s disk for Micro League Baseball 
+(if they ever get it out) and a supplemental course 
+disk for SSI’s Professional Tour Golf. 
+
+
+LOWEST PRICES -k FASTEST SERVICE 
+
+
+SPOUTS 
+
+MICROLEACUE BASEBALL. . . .S29.95 
+
+1984 Team Disk $14.95 
+
+COMPUTER BASEBALL (SSI). . $26.95 
+
+APBA BASEBALL SCALL 
+
+DATASOFT 
+
+ALTERNATE REALITY (AT/C64) S29.95 
+ALTERNATE REALITY (Apple) $39.95 
+
+COONIES (Atari /C64) 519.95 
+
+COONIES (Apple) S29.95 
+
+BRUCE LEE S24.95 
+
+DIG DUG S19.95 
+
+POLE P05ITI0N S19.95 
+
+PAC MAN S19.95 
+
+MR. DO S19.95 
+
+MKROPROSE 
+
+CRUSADE IN EUROPE S24.95 
+
+KENNEDY APPROACH S22.95 
+
+F-15 S22.95 
+
+SOLO FLIGHT $22.95 
+
+OTHER GREAT PROGRAMS 
+ADVENTURE CON$TRUaiON 
+
+$ET $34.95 
+
+$WORD OF KADA$H $27.95 
+
+GEM$TONE WARRIOR $24.95 
+
+PHANTA$IE $26.95 
+
+OPERATION MARKET GARDEN . $34.95 
+
+FIELD OF FIRE $26.95 
+
+$IXGUN 5HOOTOUT $26.95 
+
+REFORGER 88 $39.95 
+
+80UNTYB08$TRIKE$BACK. . .529.95 
+
+OUTSTANDING ADVENTURES 
+
+UNIVERSE S69.9$ 
+
+ULTIMA IV $39.95 
+
+ULTIMA III $39 95 
+
+RETURN OF HERACLES $24.95 
+
+AU BABA & 40 THIEVES $24.95 
+
+
+M TO COM 
+
+CUTTHROATS $23.95 
+
+HITCHHIKERS GUIOE $23.95 
+
+SEASTALKER $23.95 
+
+PLANETFALL $23.95 
+
+WITNESS $23.95 
+
+ZORK I, II, or III $26.95 
+
+VlflSHBRINGER $26.95 
+
+SUSPEa $26.95 
+
+INFIDEL $26.95 
+
+DEADLINE $29.95 
+
+STARCROSS $29.95 
+
+SUSPENDED $29.95 
+
+AND MORS AOVENTURRS 
+
+BLADE OF BLACKPOOLE (Atari) . $29.95 
+
+BRIMSTONE $29.95 
+
+DARK CRYSTAL (Atari) $19.95 
+
+ESSEX $29.95 
+
+GRUDS IN SPACE (Atari) $29.95 
+
+THE INSTITUTE $29.95 
+
+MIND SHADOW $24.95 
+
+MINDWHEEL $29.95 
+
+SANDS OF EGYPT (Atari) $19.95 
+
+TIMESHIP (Apple) $29.95 
+
+TRACER SANCTION $24.95 
+
+TRANSYLVANIA $27.95 
+
+ULTIMA I $29.95 
+
+ULTIMA II $39.95 
+
+ULYSSES & GOLDEN FLEECE (AT) $19.95 
+
+WOMBATS I (Atari) $22.95 
+
+\NIZARD & PRINCESS (Atari). . . $19.95 
+BOOK OF ADVENTURE GAMES 
+(solutions to 77 top games) . . $15.95 
+
+ULTIMA III HELP BOOK $12.95 
+
+UNIVERSE PROOUa GUIDE . $12.95 
+INFOCOM HINT BOOKS $6.95 
+
+
+CALL FOR SAVINGS ON OTHER TITLES 
+- HARDWARE TOO - 
+
+
+Please add $2.50 shipping ($4.50 outside USAI 
+California residents add 6%. 
+
+
+COMPUTER GAMES + 
+
+
+
+
+BOX 6144 
+ORANGE CA 92667 
+(714) 639-8189 
+
+
+The Commodore Key 
+
+
+Roy Wagner 
+
+
+SOUND AND FURY 
+
+SAY WHAT? 
+
+Recently, we have been seeing quite a lot of new software 
+adfiing speech to the list of game features. Very handy for 
+spelling programs and adding an interesting new dimension to 
+games, the C-64 easily lends itself to this capability. The first 
+major product which came out was S.A.M. (Software Actuated 
+Mouth). It gave the computer the capability to speak and the 
+user the ability to add that capability to their written soft- 
+ware. It showed that it could be done with NO add-on hard- 
+ware. It was all done with the magic of software and the SID 
+chip in the C-64. 
+
+Then came other implementations. Ghostbusters from Ac- 
+tivision and Impossible Mission from Epyx have their moments 
+of speech. Now several games are using it. Many implementa- 
+tions are still crude and certainly sound like computer gener- 
+ated voices, but others are now sounding very good. Kennedy 
+Approach from MicroProse has some good speech. The most 
+impressive voices I have heard recently are those of Barbie and 
+Ken in the Barbie game from Epyx. These voices sound very 
+clear and realistic: as if tape-recorded. I hope these represent 
+the new level of speech which can be expected from digitised 
+sound, as opposed to the current computer simulated patterns. 
+
+I should mention that the Barbie game is not recom- 
+mended, except to hear the voice. Young kids (under ten) may 
+love it, but it will drive anyone else insane. The game is very 
+simple and terribly frustrating. The "buy” ethic and male 
+chauvinism of the game is too much for most people. 
+
+FAST. FASTER. FASTEST 
+
+In order to speed up C-64 disk access, several software 
+implementations are available; Kwik Load . Turbo 64 and even 
+one published by Compute magazine. When these work, they 
+are great: but they have to be loaded into memory somewhere. 
+That somewhere is often the same somewhere that your fa- 
+vorite game uses for code. As a result of these conflicts, many 
+new games incorporate fast load code with the program itself. 
+
+Another method of speeding up disk access with the 1541 
+Commodore drive is to use a fast load cartridge. While there 
+are now several available, I have only used Fast Load from 
+Epyx. It is an excellent product which is not only compatible 
+with most software but includes several handy features, such 
+as "wedge commands” to simplify disk commands, file and copy 
+programs and a machine language monitor. There are all ac- 
+cessible from a menu and do not require SYS commands to im- 
+plement. If there is a conflict with the software the cartridge 
+can easily be disabled with a single command. A final method 
+to speed disk access is by installing modified ROM chips in the 
+C-64 and 1541. The best implementation I knowof is a product 
+called Flash , by Skyle’s Electric Works. If your ROMs are not 
+soldered in then installation is technical but fairly easy with 
+clearly written instructions. Included is a switch for each ROM 
+that permits you to return to your original ROMs if any prob- 
+lems occur. Some programs have a problem loading at the 
+higher speeds. Flash can slow down access with a software 
+command. The product includes several utility commands and 
+"wedge" which can be brought into use by a SYS command 
+giving you simplified disk commands. I have found Flash to be 
+compatible with nearly all software. In terms of price, the 
+Fast Load cartridge, at $25-35 is a bargain and a best buy for 
+anyone. Flash costs about $90 but offers multiple machine 
+discounts. Many dealers will install it for about $25. If you 
+seriously need fast loading all the time, I highly recommend 
+Flash. 
+
+
+Circle Reader Service #47 
+
+
+40 
+
+
+
+
+GAME OF THE YEAR 
+
+
+Computer Gaming World proudly an- 
+nounces the COMPUTER GAMING 
+WORLD AWARDS which are to be 
+awarded to the best war, strategy, adven- 
+ture, and action games of the past year. 
+
+As with our popular R.I.D. rating sys- 
+tem, you, our readers, will make the actual 
+selections. 
+
+The staff of CGW has compiled a list 
+of nominees for BEST GAME in each of 
+four categories. Please use the RID card 
+opposite page 9 of this issue to enter your 
+votes on these games. Using the first five 
+spaces on the RID card, place the corre- 
+sponding letter for the game of your choice 
+in the appropriate space. In space five go 
+back through the list of nominees and se- 
+lect the letter which corresponds to your 
+choice for BEST GAME OVERALL. 
+
+Please mail your ballot before 
+Sept. 27, 1985. 
+
+1. WARGAME of the Year: (choose one 
+only) 
+
+A) Ancient Art of W ar 
+
+B) Carriers at War 
+
+C) Crusade in Europe 
+
+D) GATO 
+
+E) Gulf Strike 
+
+F) Kampfgruppe 
+
+G) War in Russia 
+
+
+2. ADVENTURE Game of the Year: 
+
+
+(choose one only) 
+
+
+H) 
+
+Hitchhiker's Guide/Galaxy 
+
+I) 
+
+Legacy of Llygamyn 
+
+J) 
+
+Mindwheel 
+
+K) 
+
+Phantasie 
+
+L) 
+
+Questron 
+
+M) 
+
+Sorcerer 
+
+N) 
+
+Ultima III 
+
+
+3. STRATEGY Game of the Year: (choose 
+one only) 
+
+O) Computer Quarterback 
+
+P) Flight Simulator II 
+
+Q) MicroLeague Baseball 
+
+R) M.U.L.E. 
+
+S) Reach for the Stars 
+
+T) Seven Cities of Gold 
+
+U) Universe 
+
+4. ACTION Game of the Year: (choose one 
+only) 
+
+V) Archon I 
+
+W) Ballblazer 
+
+X) Choplifter 
+
+Y) F-15 Strike Eagle 
+
+Z) Lode Runner 
+AA) One on One 
+BB) Skyfox 
+
+5. GAME OF THE YEAR (Choose the 
+letter of ONE game from the above lists) 
+
+
+
+RID #21 (use card at page 9) 
+
+On this page a number of games are 
+listed for evaluation. When evaluating a 
+game consider such things as PRESEN- 
+TATION (graphics, sound, packaging, 
+documentation); GAME DESIGN (design, 
+playability, interesting?); LIFE (does the 
+game wear well?) 
+
+For each game you rate place a 1 
+(terrible) through 9 (outstanding) next to 
+the appropriate number. Leave blank any 
+game which you have not played enough 
+to have formed an opinion. 
+
+Please mail R.I.D. #21 before 
+Sept. 27, 1985. 
+
+6. Kampfgruppe (SSI) 
+
+7. Crusade in Europe (MicroProse) 
+
+8. M.U.L.E. (EA) 
+
+9. Ancient Art of War (Broderbund) 
+
+10. Carriers at War (SSG) 
+
+11. War in Russia (SSI) 
+
+12. Operation Market-Garden (SSI) 
+
+13. Guadalcanal Campaign (SSI) 
+
+14. Fighter Command (SSI) 
+
+15. Field of Fire (SSI) 
+
+IS.Micro League BB (Micro League) 
+17.APBA Mjr Lg PIrs BB (Random Hs) 
+
+
+18. Carrier Force (SSI) 
+
+19. Seven Cities of Gold (EA) 
+
+20. GATO (Spectrum Holobyte) 
+
+21. Computer Quarterback (SSI) 
+
+22. North Atlantic 1986 (SSI) 
+
+23. Flight Sim 11 (SubLogic) 
+
+24. Rails West (SSI) 
+
+25. Broadsides (SSI) 
+
+26. At the Gates of Moscow (SGP) 
+
+27. Mech Brigade (SSI) 
+
+28. Nato Commander (MicroProse) 
+29.1mperium Galactum (SSI) 
+
+30. Reach for the Stars (SSG) 
+
+31. Wizardry I (Sir-tech) 
+
+32. Ultima III (Origin) 
+
+33. Zork series (Infocom) 
+
+34. F-15 Strike Eagle (MicroPrs) 
+
+35. Archon I (EA) 
+
+36. Legacy of Lylgamyn (Sir-tech) 
+
+37. Knight of Diamonds (Sir-tech) 
+
+38. Ultima II (Origin) 
+
+39. Sorcerer (Infocom) 
+
+40. One on One (EA) 
+
+41. Ballblazer (Epyx) 
+
+42. Questron (SSI) 
+
+43. Racing Destruction Set (EA) 
+
+44. Phantasie (SSI) 
+
+45. Hitchhiker’s Guide (Infocom) 
+
+46. Rescue on Fractalus (Epyx) 
+
+47. Archon II: Adept (EA) 
+
+
+ATARI OWNERS! 
+
+WE STILL HAVE 
+THE BEST PRICES! 
+BEST SELECTION! 
+BEST SERVICE! 
+
+
+SIl-SUN SHOOTOUT $26 
+COMPUTER AMBUSH $39 
+ADVENTURE MASTER $30 
+PRINT SHOP $29 
+GRAPHICS LIBRARY $15 
+PRINT SHOP PAPER PACK $15 
+COMPUTER QUARTERBACK $26 
+OPERATION MARKET GARDEN $33 
+CRUSADE IN EUROPE $24 
+NISHBRINGER $23 
+
+ADVENTURE CONSTRUCTION SET $27 
+OMNIMON (400/800) $52 
+OMNIMON/RAMROD XL (XL/XE) $74 
+UPRINT /16K BUFFER $59 
+US DOUBLER/SPARTA DOS $49 
+PAPERCLIP $38 
+MICROLEAGUE BASEBALL $25 
+MEGAFONT ][+ $17 
+GEMINI SG-10 $237 
+ELEPHANT SSDD BOX OF 10 $15 
+MOVIT ROBOT KITS 
+
+
+FREE PRICE LIST i NEWSLETTER 
+
+MIDEASTERN 
+SOFTWARE 
+P.O. Box 247 
+New Florence, PA 15944 
+Phone (412) 235-2970 
+
+Prices reflect a Zl cash discount. 
+Add 3X tor VISA k MC. Add $2 Ship- 
+ping for softNare orders under $50 
+PA residents add 6X sales tax. 
+Circle Reader Service #48 
+
+
+48. Suspect (Infocom) 
+
+49. Gemstone Warrior (SSI) 
+
+50. Murder on Zinderneuf (EA) 
+
+51. Sword of Kadash (Penguin) 
+
+52.Kennedy Approach (MicroPrs) 
+
+53. Six Gun Shootout (SSI) 
+
+54.Lordlings of Yore (Softlore) 
+
+55. Suspended (Infocom) 
+
+56. Market-Garden review 
+
+57. Amiga story 
+
+58. Cover artwork/style 
+
+59.1 want more coverage of (one only): 
+
+1 = Strategy/Wargames; 2 = 
+Adventure/RPG games; 3 = Arcade 
+games; 4 = Sports games. 
+
+60. What computer(3) do you own? 
+
+1 = Apple; 2 = Atari; 3 = Commodore 64; 
+4 = IBM PC/JR; 5 = Macintosh; 6 = 
+Other (please specify). 
+
+
+41 
+
+
+
+
+
+
+
+Both games are on 48K diskette for Appte*lf with Applesoft ROM, li+, He 
+and He; 48K diskette for Atari* f^e cc^puU^; 
+aid 64 K diskette for Oimmodwe 64’“ 
+
+
+STRATEGIC SIMULATIONS, INC. 
+
+« there are no convenient stores near you, VISA & Mastercard holders can order To order by mail, send your check to: STRATEGIC SIMULATIONS, INC., 883 Stierlin 
+
+directly by calling 800-227-1617, ext. 335 (toll free). In California, call 800-772-3545, Road, Bldg. A-200, Mountain View, CA 94043. (California residents, add 7% sales tax.) 
+
+ext. 335. Please specify computer format and add $2.00 for shipping and handling. All our games carry a “14-day satisfaction or your money back" guarantee. 
+
+WRtTE FOR A FREE COLOR CATALOG OF ALL OUR GAMES. 
+
+
+APPLE, ATARI, and COMMODORE 64 are trademail^s of We Computer. 
+Inc., At^, Inc. and Commodore Electronics, Ltd., mspectively. 
+
+® 1985 by Strategic Simulations, Inc. AH rights reserved. 
+
+
+m FAILURES 
+
+MAKE 
+GREAT 
+
+GAMES. 
+
+
+1944 saw two of tho 
+worst failures of World 
+War II; Field Marshal 
+Montgomery’s disaster 
+
+at Arnhem In September and Adolf Hitler’s debacle 
+at the Battle of the Bulge In December. In the belief that today’s wargamers might do better If 
+given the chance, SSI has created two gaming triumphs: OPERATION MARKET OARDEIT" and BREAKTHROUGH IN THE 
+ARDENNES”, both by the authors who gave you the award-winning “Knights of the Desert” ’’and “Battle for Normandy”.’’ 
+
+
+OKRATHH MMET GARDEM"* 
+
+Montgomery's brainchild required three 
+Allied airborne divisions to secure six 
+bridges in Holland, effectively opening a 
+way for the 30th Corps to aoss into Ger- 
+many, But due to hasty strategic decisions 
+and bad luck. Operation Market Garrten 
+fell one bridge too short — and failed. 
+
+The wargamer asks: "Would the 
+end result be different if I had been in 
+command?" Short of time travel, SSI's 
+OPERATION MARKET GAROEN is the 
+next best way to answer your question. 
+
+FUTOKS: 
+
+• Battalion-level game with brigade and 
+regimental build-ups and breakdowns 
+possible. 
+
+
+• Each unit rated for fire strength, com- 
+mand control, efficiency, fortification level, 
+stacking value, and unit type. Units draw 
+supplies on the detailed roal network. 
+
+• Historical and free set-up scenarios with 
+a hidden unit option, covering the battle 
+from September 17 throi^h 26 in ten turns. 
+
+• Game play covers airstrikes, command 
+control through heatkjuarters, combat, 
+and cross-river assaults with airborne/ 
+engineer units. 
+
+• Weather conditions such as overcast, 
+cloudy, and clear affect availability of alr- 
+sbikes and reinforcement/supply drops. 
+
+• Tactical flavor that allows you to decide 
+who Epes first into battle, plot offensive 
+and protective barrages, and change units 
+between normal and travel modes. 
+
+• Scrolling Hi-Res color display covers 
+31 x32 hexagonal grid map (each hex 
+equals two miles), showing complete road 
+network, terrain, bridges, towns and cities. 
+
+• Two-player and computer-as-German 
+scenarios 
+
+• Designed for wargamers of all levels: 
+ADVANCED GAME and simpler INTER- 
+MEDIATE GAME included. 
+
+
+BREAKTHRMIGN M THE ARDEIilES~ 
+
+On December 16, Hitler launched a 
+massive surprise assault against the thin 
+Allied lines In the Ardennes forest His 
+blitzkrieg achieved temporary success, 
+but shortages of fuel and supples coupled 
+with staunch American resistance led to 
+Hitler's resounding defeat at the Battle of 
+the Bulge. 
+
+In this game, we've gone to great 
+lengths to set up the actual conditions 
+of this historic conflict so you might 
+accomplish what a mad genius could not, 
+
+FUTMES: 
+
+• Advanced battalion/regimental-level 
+game with divisional buildups and break- 
+downs possible. 
+
+
+• Three scenarios covering the battle 
+from December 16-27. 
+
+• Game play includes blowing and build- 
+ing bridges, constructing fortifications, 
+allocating artillery support, and combat. 
+
+• Units can enter/leave travel mode and 
+trace supply routes along the extensive 
+Ardennes road network. Supply states are 
+“supplied,'' “unsupplied," and “isolated." 
+
+• Over 200 units represented, including 
+infantry, airborne, engineer, armor, 
+panzergrenadier, and recon. 
+
+• Weather affects air power, which is used 
+to strafe enemy units on the road or 
+interdict their strength and movement 
+capability. 
+
+• Ground freeze, which facilitates move- 
+ment by icing up mud on the roads, is 
+taken into account. 
+
+• 31 X 32 hexagonal grid map represented 
+by scrolling Hi-Res color display. 
+
+• Two-player and computer-as- American 
+scenarios. 
+
+Uik tsr tkns laalit licenses 
+It ynr tocal empitir/sifhnri ir 
+imi Stan tMlayl 
+
+
+On diskette for the 
+APPLE? ATARI? and 
+COMMODORE 647 
+
+
+$ 49.95 
+
+
+Circle Reader Service #57 
+
+
+
+
+
+
+
+
+camstwp 
+
+
+THEADVAHCanKJHTgMUl^ 
+
+
+ji&ODlX^ED 
+
+OsOON’.!’. 
+
+
+The Critics Said No One Could Top Our Simulations, 
+
+
+r4U5nno 
+
+
+KENNEDV 
+
+
+But They Were Wrong... We Did It Again 
+
+
+
+
+COMING SOON! 
+
+
+Watch for Details! 
+
+
+
+SIMULATION • SOFTWARE 
+Circle Reader Service #50 
+
+
+FOR YOUR COMMODORE-64, APPLE II, IBM PC/PC JR., 
+ATARI XL XE AND MACINTOSH. 
+
+Call for s|>ecific product/computer availability. 
+
+Commodore-64. Apple, IBM. and Atari are registered trademarks of Commodore Business Machines. Inc., 
+Apple Computer Inc., International Business Machines Inc., and Atari Inc., respectively. 
+
+120 LAKEFRONT DRIVE • HUNT VALLEY, MD 21030 • (301) 667-1151 
+
+
+
+
+
+
+
+
+
+
+The entry to 
+worlds of adventure 
+and challenge. 
+
+
+The Game Floor : 
+
+Choose your 
+favorite and match 
+wits with others. 
+
+
+Lords of Space 
+
+Explore and conquer 
+your way to 
+galactic supremacy. 
+
+
+
+
+EEAil'RES: Joystick-driven; no commands to learn! Private mail, bulletin boards, program library, file 
+transfers, automatic logons. User Group support, local phone call access from most cities, no network 
+surcharge. SYSTEM REQUIREMENTS: 48K Atari, 1 disk drive, modem. 
+
+For more information contact: 
+
+
+ECP 
+
+
+GAMES 
+COMPUTERS 
+PLAY, INC. 
+
+
+112 East Market Street, York, PA 17401 / 717-848-2660 
+
+
+Circle Reader Service #51 
+
+
+
+
+
+
+Fly the unfriendly sides 
+
+
+T \ 1 
+
+
+M/SfVH 
+
+
+STBYRET 
+
+0)) ^ #) 
+
+/ 
+
+W ART 20 i2D Off ' 8R> 
+
+‘TTffW 0441, W • C/0 0«r 
+
+A FPM A uui A uruiu A AUTO 
+
+
+» rrm w wn V NOfM w 
+
+Off OFF TEST NKMT 
+
+WWN Ml 
+
+
+HUtR 
+
+/ \ REST . 
+
+
+
+3D, scrolling flight 
+simulation w. air-air 
+& air-ground combat. 
+
+
+3 skill leueb, 15 scenarios, 
+long-playing strategic 
+depth. 
+
+
+You re m the cockpit of a dream machine — board ^puter. working game in history. It has the most awesome, 
+
+111 r 1 1 -1 > gauges&iweaponsystems. f. , ... , 
+
+a bad dream tor the poor sap whose tail you re high-speed ammahon you ve ever seen on your 
+
+waxing. You stick a silver bird up his exhaust and wince computer. It’s played to rave reviews in every magazine, 
+
+as he blossoms into fire . And then you rain down like pes- And it’s yours — at your retailer — or direct from EA at (800) 
+tilence upon the grunts in the tanks. 227-6703 with a 14-day satisfac- 
+
+Skyfox. It’s the fastest-selling EA L. f I ^ money-back guarantee. 
+
+oRY rLJR. 
+
+from Electronic Arts™ 
+
+
+
+ORDERING INFORMATION & MACHINE AVAILABILITYt Visit your retailer or call (800) 227-6703 (in CA call (800) 632-7979) for VISA or MasterCard orders. 
+To purchase by mail, send check or money order to Electronic Arts, P O. Box 306, Half Moon Bay, CA 94019. Add $3 for insured shipping &. handling. Indicate machine 
+verson desired. Allow 1-4 weeks for delivery. Apple II family available now at $39.95. C-64 available now at $34.95. Bor a copy of our complete catalogue and direct order 
+form, send 504 and a stamped, self-addressed envelope to Electronic Arts, 2755 Campus Drive, San Mateo, CA 94403. 
+
+Circle Reader Service #52 
+
+
+
+
+
+
+
+■Fan-fe-gy/'fan-t©-j§/n; 
+
+A totally new game format 
+that combines the best 
+teatures of fantasy, 
+adventure and strategy 
+gaming in a world of 
+historical make-believe. 
+
+
+necromancers 
+
+
+ni^ights, knaves 
+
+
+Hi-res juU-color grapfucs, sotutd, and anima- action and many other Jeatmes mahe tfiis 
+
+tion are utitized in this imique new computer ^ame a “must" ^ tAose who seek a real test 
+
+^ome to produce one of the most challenging of their skill attd ingenuity. Why wmt? Order 
+
+phprer-vs-ph^er or php^er-vs-computer con- todii^ and become a dedicated member of the 
+
+cepts available on^twhere. Realistic combat, IXIRDLINCJS OF YORE “round table", 
+
+hidden movement, bmited^ knowledge of enemy 
+
+^oftlore Corporation 
+
+AyoiioDle now (o( Apple series. l&M & C-64 versions coming soon. IBM. Apple & C-64 ore 40 NE Loop 410, Suite 615, San Antonio, TX 78216 
+
+registered frodenx}fks Of infemottonai Business Machines Corp. Apple Computers, me., ond /ca^\ x.r\A oortn 
+
+Commodore Business Machines. Inc., respeettvety Circle Reader Service #54 (512) 691-2800 
+
+
+SIX GUN (cont.) 
+
+acter may: ready a weapon; load a weapon; 
+fire; move according to an 8 position grid; 
+stand; become prone; kneel; use dynamite; 
+and/or view potential lines of sight. Each 
+character phases by move segments ac- 
+cording to a formula for character move- 
+ment rate combined with weapon move- 
+ment rate. The character movement rate is 
+not static, being modified by such things 
+as health condition and body position. 
+
+SG is an relatively simple, fast-moving 
+and enjoyable game. It is satisfying and 
+clear-cut in its determination of victory 
+points and victory. One only wonders if 
+the allowable adjustments to the ten sce- 
+narios will allow it to have as long a shelf 
+life as previous SSI games. Apple, Atari, 
+C-64. $39.95. 
+
+Johnny Wilson 
+
+
+
+FREE7DISKETTES 
+
+
+SAVE MONEYI Apple II, C64 & Atari users can 
+use the diskette flip side, if another 
+'write enable’ notch is correctly made. 
+
+
+
+TOP NOTCH'" by QUORUM 
+quickly solves that problem. 
+It’s like FREEDISKEHES! 
+
+
+• Stainless Steel Guide 
+• Easy Leverage Handle 
+• Clippings Catcher 
+• Square Notch Cut 
+• Black Finish 
+
+
+
+
+Get THE BEST! Ask our customers; 
+
+U.S. National Bureau of Standards 
+TRW • IBM • Digital Research • AT&T 
+Ciba-Geigy Pharmaceuticals •International Paper 
+U.S. Postal Service • Rockwell International 
+General Electric Corporate Research & Development 
+Alcoa • U S. Naval Weapons Research Center 
+
+
+100% 'Himm '%atk ! 
+
+
+TOP NOTCH'" Just $14.95 
+
+Add $2.00 s/h • CA Res. add .97$ tax 
+
+Circle Reader Service #49 
+
+ORDER DIRECT FROM QUORUM 
+
+1 - 800 - 227-3800 m 
+
+24 Houra a Day Ext 30^^ 
+
+Oealers Invited 
+
+
+QUORUM INTERNRTIONni, Unltd 
+
+INDUSTRIAL STATION PO BOX 2134 CW 
+OAKLAND. CA 94614 
+
+
+
+WWIIGATO-Cbss'Sul 
+
+
+lorine Simulation 
+
+
+IDM PC Series (Inc.PCjr) 
+126K RAM 
+
+One Double-Sided Disk Drive 
+COLOR Graphics Adopter 
+Grophics Monitor 
+(RGB recommended) 
+
+
+Apple lie and lie 
+120K RAM 
+
+One Single-Sided Disk Drive 
+Joystick Optionol 
+(64K, 80 Column Cords 
+ovoiloble for $1 79.95) 
+
+
+SPECTRUM HOLODYTE. INC.. 1 050 Wolnut. Suite 325. Boulder, CO 80302 (303) 443-0191 . Check your 
+local computer store or wherever softwore products ore sold. Deoler Inquiries coll: (800) 621-8385 
+X 262. Written by Poul Arlton ond Ed Dowson. IBMond Apple ore registered trodemorks of Internofionol 
+Business Mochines Corp. ond Apple Computer. Inc. respectively. 
+
+
+47 
+
+
+Circle Reader Service #53 
+
+
+
+
+
+This issue’s RID Ratings constitute the next step game has been rated and the number of times each 
+
+in our continuing effort to make this information game has made the Top Ten. The "Rating" is an 
+
+as useful as possible. We have divided the games average of all scores in all RIDs for that particular 
+
+into two groups - Strategy and Adventure/ Action - game. 
+
+to avoid the problem of comparing apples and Two notes of interest: Kampfgruppe received 
+
+oranges. the highest rating yet seen for a strategy game; the 
+
+Wizardry series (with three entries) has been rated 
+We have also noted the number of times each 30 times, rating in the Top Ten 29 times! 
+
+
+
+STRATEGY 
+
+
+
+
+ADVENTURE/ACTION 
+
+
+
+T i mes 
+
+Top 
+
+Rating 
+
+
+
+Tms 
+
+Top 
+
+Rating 
+
+
+Rated 
+
+Ten 
+
+
+
+Rated 
+
+Ten 
+
+
+Kampfgruppe 
+
+SSI 
+
+1 
+
+1 
+
+8.17 
+
+Wizardry I 
+
+Si r-tech 
+
+15 
+
+15 
+
+7.78 
+
+Crusade in Europe 
+
+Mi crop rs 
+
+1 
+
+1 
+
+7.61 
+
+Ultima III 
+
+Origin 
+
+9 
+
+9 
+
+7.62 
+
+H.U.L.E. 
+
+EA 
+
+11 
+
+10 
+
+7.60 
+
+Zork series 
+
+Infocom 
+
+6 
+
+6 
+
+7.25 
+
+Ancient Art of War . 
+
+Brodrbnd 
+
+2 
+
+1 
+
+7.58 
+
+F-15 Strike Egl 
+
+MicroPrs 
+
+3 
+
+2 
+
+7.23 
+
+Carriers at War 
+
+SSG 
+
+2 
+
+2 
+
+7.57 
+
+Archon I 
+
+EA 
+
+9 
+
+8 
+
+7.22 
+
+War in Russia 
+
+SSI 
+
+4 
+
+4 
+
+7.46 
+
+Legacy of Llygamyn 
+
+Si r-tech 
+
+5 
+
+4 
+
+7.20 
+
+Operation Mkt Grdn 
+
+SSI 
+
+1 
+
+1 
+
+7.40 
+
+Knight of Diamonds 
+
+Si r-tech 
+
+10 
+
+10 
+
+7.19 
+
+Guadalcanal Cmpaign 
+
+SSI 
+
+7 
+
+6 
+
+7.36 
+
+Ultima II 
+
+Origin 
+
+7 
+
+5 
+
+7.18 
+
+Fighter Command 
+
+SSI 
+
+6 
+
+4 
+
+7.34 
+
+Sorcerer 
+
+Infocom 
+
+3 
+
+2 
+
+7.18 
+
+Field of Fire 
+
+SSI 
+
+2 
+
+1 
+
+7.33 
+
+One on One 
+
+EA 
+
+6 
+
+4 
+
+7.17 
+
+Universe 
+
+Omni trend 
+
+2 
+
+1 
+
+7.29 
+
+Bal Iblazer 
+
+Epyx 
+
+1 
+
+0 
+
+7.15 
+
+Micro League BB 
+
+MicroLg 
+
+1 
+
+0 
+
+7.29 
+
+Planetfal 1 
+
+Infocom 
+
+2 
+
+0 
+
+7.14 
+
+Carrier Force 
+
+SSI 
+
+4 
+
+3 
+
+7.24 
+
+Questron 
+
+SSI 
+
+3 
+
+2 
+
+7.13 
+
+Seven Cities Gold 
+
+EA 
+
+6 
+
+5 
+
+7.24 
+
+Choplifter 
+
+Brodrbund 
+
+4 
+
+3 
+
+7.13 
+
+Computer Ambush 
+
+SSI 
+
+5 
+
+3 
+
+7.20 
+
+Pinball Con Set 
+
+EA 
+
+4 
+
+4 
+
+7.08 
+
+Flight Sim 11 
+
+SubLgc 
+
+4 
+
+2 
+
+7.12 
+
+Lode Runner 
+
+EA 
+
+6 
+
+2 
+
+7.07 
+
+Combat Leader 
+
+SSI 
+
+5 
+
+3 
+
+7.11 
+
+Racing Dest Set 
+
+EA 
+
+1 
+
+0 
+
+7.03 
+
+Computer Baseball 
+
+SSI 
+
+6 
+
+4 
+
+7.10 
+
+Suspended 
+
+Infocom 
+
+4 
+
+2 
+
+7.02 
+
+Galactic Gladiators 
+
+SSI 
+
+3 
+
+2 
+
+7.07 
+
+Phantasie 
+
+SSI 
+
+1 
+
+0 
+
+7.00 
+
+GATO 
+
+Spctrm Hb. 
+
+1 
+
+0 
+
+7.07 
+
+Hitchhiker's Guide 
+
+Infocom 
+
+2 
+
+1 
+
+6.98 
+
+N. Atlantic '86 
+
+SSI 
+
+1 
+
+0 
+
+7.00 
+
+Ultima I 
+
+Origin 
+
+2 
+
+0 
+
+6.96 
+
+Reach For the Stars 
+
+SSG 
+
+2 
+
+0 
+
+6.95 
+
+Deadline 
+
+Infocom 
+
+3 
+
+1 
+
+6.94 
+
+Excalibur 
+
+Atari 
+
+1 
+
+0 
+
+6.85 
+
+Olympic Decathalon 
+
+Microsf t 
+
+4 
+
+2 
+
+6.86 
+
+Cosmic Balance 
+
+SSI 
+
+5 
+
+3 
+
+6.83 
+
+Rescue on Fractal us 
+
+Epyx 
+
+1 
+
+0 
+
+6.84 
+
+Bomb Alley 
+
+SSI 
+
+4 
+
+3 
+
+6.82 
+
+Archon II 
+
+EA 
+
+3 
+
+1 
+
+6.80 
+
+Eastern Front 
+
+Atari 
+
+4 
+
+2 
+
+6.81 
+
+Summer Games 
+
+Epyx 
+
+2 
+
+0 
+
+6.79 
+
+Computer Qrtrbk 
+
+SSI 
+
+1 
+
+0 
+
+6.79 
+
+Karateka 
+
+Brodrbnd 
+
+1 
+
+0 
+
+6.72 
+
+North Atlantic 86 
+
+SSI 
+
+1 
+
+0 
+
+6.79 
+
+Rescue Raiders 
+
+Si r-tech 
+
+1 
+
+0 
+
+6.65 
+
+Southern Command 
+
+SSI 
+
+5 
+
+3 
+
+6.79 
+
+Witness 
+
+Infocom 
+
+1 
+
+0 
+
+6.61 
+
+Star League BB 
+
+Gamestar 
+
+1 
+
+0 
+
+6.78 
+
+T i mesh i p 
+
+Five Star 
+
+1 
+
+0 
+
+6.60 
+
+Battle For Normandy 
+
+SSI 
+
+2 
+
+0 
+
+6.77 
+
+Infidel 
+
+Infocom 
+
+2 
+
+0 
+
+6.57 
+
+Gulf Strike 
+
+AH 
+
+4 
+
+0 
+
+6.75 
+
+Spy vs Spy 
+
+First Str 
+
+1 
+
+0 
+
+6.57 
+
+Geopolitique 1990 
+
+SSI 
+
+3 
+
+0 
+
+6.73 
+
+Mig Alley Ace 
+
+MicroPrs 
+
+3 
+
+0 
+
+6.55 
+
+Rails West 
+
+SSI 
+
+2 
+
+0 
+
+6.73 
+
+Suspect 
+
+Infocom 
+
+2 
+
+0 
+
+6.54 
+
+Cartels & Cthrts 
+
+SSI 
+
+4 
+
+2 
+
+6.62 
+
+Solo Flight 
+
+MicroPrs 
+
+3 
+
+0 
+
+6.42 
+
+Knghts of Desert 
+
+SSI 
+
+5 
+
+2 
+
+6.61 
+
+Advent Con Set 
+
+EA 
+
+1 
+
+0 
+
+6.42 
+
+Broadsides 
+
+SSI 
+
+3 
+
+0 
+
+6.54 
+
+Gemstone Warrior 
+
+SSI 
+
+1 
+
+0 
+
+6.40 
+
+Fifth Eskadra 
+
+Sim Can 
+
+2 
+
+0 
+
+6.53 
+
+Mail Order Monstr 
+
+EA 
+
+1 
+
+0 
+
+6.35 
+
+Kennedy Approach 
+
+Mi crop rs 
+
+1 
+
+0 
+
+6.47 
+
+Sword of Kadash 
+
+Penguin 
+
+1 
+
+0 
+
+6.33 
+
+Robotwar 
+
+Muse 
+
+3 
+
+1 
+
+6.44 
+
+Murder on Zinder 
+
+EA 
+
+3 
+
+1 
+
+6.29 
+
+Legionnaire 
+
+AH 
+
+3 
+
+1 
+
+6.31 
+
+Mask of the Sun 
+
+Brodrbnd 
+
+1 
+
+0 
+
+6.27 
+
+Grey Seas/Skies 
+
+Sim Can 
+
+4 
+
+0 
+
+6.24 
+
+Beyond Castl Wolf 
+
+Muse 
+
+1 
+
+0 
+
+6.25 
+
+Fortress 
+
+SSI 
+
+2 
+
+0 
+
+6.16 
+
+Seastalker 
+
+Infocom 
+
+1 
+
+0 
+
+6.17 
+
+Nato Commander 
+
+MicroPrs 
+
+2 
+
+0 
+
+6.10 
+
+Realm of Imposs 
+
+EA 
+
+2 
+
+0 
+
+5.96 
+
+Panzerjagd 
+
+AH 
+
+1 
+
+0 
+
+6.08 
+
+Timezone 
+
+Sierra 
+
+1 
+
+0 
+
+5.92 
+
+T.A.C. 
+
+AH 
+
+1 
+
+0 
+
+6.00 
+
+Mr. Robot 
+
+Datamost 
+
+1 
+
+0 
+
+5.90 
+
+Close Assault 
+
+AH 
+
+1 
+
+0 
+
+5.84 
+
+Arcade Machine 
+
+Brodrbud 
+
+1 
+
+0 
+
+5.76 
+
+President Elect 
+
+SSI 
+
+2 
+
+0 
+
+5.83 
+
+Zenj i 
+
+Activisn 
+
+1 
+
+0 
+
+5.53 
+
+Andromeda Conq 
+
+AH 
+
+1 
+
+0 
+
+5.68 
+
+Wrlds Grtst BB Gm 
+
+Epyx 
+
+1 
+
+0 
+
+5.36 
+
+Fall Gelb 
+
+Sim Can 
+
+3 
+
+0 
+
+5.41 
+
+Telengard 
+
+AH 
+
+3 
+
+0 . 
+
+5.11 
+
+
+48 
+
+
+
+
+
+a M 
+
+
+
+I T R E IM D'S 
+
+
+
+For 200 years the people of Axia, the central planet in 
+a cluster of colonies known as the Local Group, have 
+relied on spacecraft from Earth for economic support. 
+The spacecraft, propelled by Earth's prized Hyperspace 
+Booster, arrive regularly at Axia, carrying Earth's latest 
+technological advances and trained personnel. These 
+shipments from Earth are strictly one-way, because the 
+Local Group does not have a H^erspace Booster; Earth 
+has been dispatching the ships based only on her faith 
+in the colonists' ability to survive. 
+
+Four months ago, the expected ship did not arrive. The 
+colony has been caught in a wave of desperate con- 
+cern and wild speculation, for without Earth's assist- 
+ance, technological deterioration is certain. 
+
+Fifteen days ago, evidence of a second Hyperspace 
+Booster, lost somewhere in the Local Group, surfaced. 
+Discovery of this second Booster would mean a fortune 
+for those who found it, and would renew contact with 
+Earth; failure to find the Booster would mean the even- 
+tual destruction of the colonies. You and your col- 
+leagues have decided to search for it. 
+
+
+Your search takes you through a multitude of star sys- 
+tems and planets, using true three dimensional flight, 
+orbits, and orbital transfers. But your voyage will not 
+be free. You must earn money to maintain spacecraft 
+and crew. You will need to use your ship for passenger 
+transport, mining, trading in exotic goods, or, for the 
+desperate, piracy. You may need to defend yourself, for 
+there are others who are eager for profit and power. 
+You will have to construct the spacecraft most suited 
+to your endeavor and decide what is needed to survive 
+in deep space while contending with unknowns. 
+
+This real time game, with hundreds of kilobytes of data, 
+features intelligent enemy ships and total control of 
+on-board facilities such as computers, high-resolution 
+scanners, weapons, assault capsules, ore processors, 
+orbital shuttles, rescue pods, and much more. 
+
+Using high-resolution graphics, and more than 30 cus- 
+tom displays— distributed on several disks— Omnitrend's 
+Universe allows you to experience the life of a starship 
+captain in search of the lost Hyperspace Booster. 
+
+
+
+
+
+
+1 
+
+1 
+
+nm 
+
+
+"STROTEBICfll 
+
+Craw/Armor 32/ 32 
+ECmt ) DefProgt*) 
+
+
+
+lOCH ON CONFINtnOTlOH 
+Press C to confirm or 
+anu other Keu to abort 
+
+
+Requires: Atari 800, 1200 XL 800 XL, 130 XE with 48K, minimum 1 Atari Drive. Apple ][, ]f+, //c, //e with 48K, DOS 3.3, minimum 1 
+drive. IBM-PC, IBM-XT, IBM compatible with 192K, PC-DOS 2.0 or higher, color graphics, minimum 1 drive. Zenith Z-lOO series with 
+I92K, MS-DOS 2.0 or higher, color graphics, minimum I drive. To order contact your local dealer or telephone Omnitrend (203) 658-6917. 
+Price: S98.50 plus applicable charges as noted below. Terms and Conditions • Personal/Corporate checks allow 15 days to clear • C O D. 
+orders accepted with $5.00 non-refundable surcharge • Master Card and Visa include telephone number • All Connecticut residents, add 
+7 1/2% sales tax • Shipping, handling, and insurance $4.00 minimum per unit, additional $3.00/unit for UPS Blue Label • Alaska, Hawaii 
+and export orders subject to additional charges • Prices subject to change without notice • Dealer/Distributor inquiries invited. • Atari " 
+800, 1200 XL, 800 XL, 130 XE are trademarks of Atari Corporation. I8M-PC and IBM-XT are trademarks of IBM Corporation. 
+
+][. ][■*■. //c, and //e are trademarks of Apple Computer, Inc. Zenith Z-100 is a trademark of Zenith Data Systems. 
+
+Copyright 1984 by Omnitrend Software. 
+
+
+
+
+O 
+
+M 
+
+IM 
+
+1 T R E 
+
+IM 
+
+ID 
+
+s 
+
+□ 
+
+F 
+
+TWA 
+
+R 
+
+E 
+
+
+P.O. BOX 3 WEST SIMSBURY, CT 0B095 
+
+
+Circle Reader Service #55 
+
+
+
+
+
+
+
+CLOSE ENCOUNTERS 
+OF THE FANTASY KIND 
+
+
+
+QUESTROM? A role-playing game so spell-binding, it suspends reality and conjures up 
+an enchanted world whose only hope against the forces of evil Ls you. 
+
+GEMSTOME WARRIOR?" A lightning- fast action strategy game that will leave you breathless 
+with excitement as it takes you through the labyrinths of the netherworld on a noble quest 
+
+Open them up and step through the gateway to your fantasies come true. 
+
+At your iocal computer/software or game store today. 
+
+
+-A 
+
+
+QUCSTROM" is available on 4HK diskette for APt’l.r,''ll 
+with Apjrlesofl ROM, Apple II I, lie, and lie ($49.9,5). 
+
+On 40R diskette lor ATARI'*' home computers ($49.95). 
+On 64R diskette for OOMMODORb 64' ($59.95). 
+
+
+r 
+
+
+QEMSTOME WARRIOR* is available on 48K diskette 
+lor APPLK ■ II with Applesoft ROM, Apple Ilf, lie, 
+and lie ($.34.95). 
+
+Also on 64k diskette for COMMOOORf; 64' ($.54.95), 
+
+
+
+
+
+
+
+
+©1985 by STRATEGIC SIMULATIONS. INC. All riahts reserved. 
+
+
+If there areStQ^ convenient stores near you, VISA He M/C holders 
+can order direct by^illing 800-227-1617, ext. 335 (toll free). In 
+California, 800-772-3545^ ext. 335. Pletase s|x:cify computer format 
+and add $2.00 for shipping'and handling. 
+
+wRke for a free color catalog of all our games 
+
+APIT.r,, AlAKI anri C.ttMMtafOkI'. fS4 are tradetnarks of Apple Cornpfiter. Inr,., Atari, Inc... and f,ommodf)re Pler.lronics 
+
+
+To order by mail, send your check to; STRATKQIC SIMLII.ATIOMS IITC, 
+88.3 Stierlin Road, Bldg. A-200, Mountain View, CA 94043. (California 
+residents, add 7% sales tax.) All our games r.arry a '14-day satisfaction 
+or your money back " guarantee. 
+
+
+l.UJ,, rcs|)ectively. 
+
+
+Circle Reader Service #56 

@@ -1,0 +1,4032 @@
+Also In This Issue:
+
+House's 
+ar In Middle Earth
+
+Covering the World 
+of Computer Games 
+For Eight Years
+
+A Strategy Game for a Change of Hobbit / Chris Lombardi
+
+A Familiar System with a Cheinge of Planes / Hosea Battles
+
+COW Announces The Readers’ Choices for Best Ads
+
+Scorpion’s Tale Points To A Change in History / Scorpia
+
+Interstel’s Adventure with a Change of Genes / Scorpia 
+Ancient Battles 44
+
+Inside the Industry
+
+We’d like to add two bits of information to 
+Scorpia's excellent review of adventure game 
+development systems ("Build Your Own Adven- 
+ture Game," CGW, Feb. 1989).
+
+As noted, the Adventure Game Toolkit lacks 
+an integrated editor or debugger. However,
+
+AGT now includes a AGTMACRO, a memory- 
+resident program that automatically generates 
+templates for nouns, rooms, and creatures with 
+a single keystroke, from within your word 
+processor. Also recently added is AGTHCIM, a 
+numeric pre-processor written by William Mar- 
+tinson so that game authors can include text 
+references rather than numbers, in their game 
+definitions.
+
+I am writing in response to Scorpia’s March 
+review of Might and Magic II. As author of the 
+game, I feel 1 am obligated to respond to the 
+rather inadequate review.
+
+Might and Magic II: Gates to Another World 
+is a three-dimensional fantasy role-playing ad- 
+venture game. Combat is an important part of 
+the game, but it is not the only part of the 
+game. Might and Magic II is not a text adven- 
+ture, nor Is it a graphically enhanced parser- 
+style interactive adventure. The game incor- 
+porates many new and innovative features in 
+unique ways to enhance playability and speed 
+up game play. Many of these asp>ects were 
+misinterpreted or ignored by the reviewer.
+
+For instance, the review stated that, "Charac- 
+ter classes are the same as before." This in- 
+furiated me. Character classes were unques- 
+tionably altered. Starting from the ground up, 
+all character classes were modified and im- 
+proved from M & M I to II. I even added two 
+new character classes to heighten playability.
+
+Other statements similarly roused my ire. For 
+example, the reviewer stated that, "General ex-
+
+ploration is not worthwhile." A party will never 
+be able to find even the most rudimentary of 
+clues, information, or events without general ex- 
+ploration. She also claimed that hirelings,
+
+"Have no personalities of their own (their 
+names aren’t even imaginative)." As to their per- 
+sonalities, the game player helps create them 
+as they adventure onward, as much as they 
+add flavor to their own, personally created char- 
+acters. If, by personality, she means that the 
+hirelings do not talk to you, I must clarify that 
+M & M 11 is not a text adventure. As to their 
+names, 1 found the names to be quite 
+humorous, as have most who have com- 
+mented on them.
+
+I was highly disappointed when Scorpia con- 
+tended that "Combat has not changed at all."
+
+As she reviewed M & M I, as well as M & M II, I 
+had hoped that she would easily recognize the 
+many changes. Alas, my hop>es were all too 
+easily dashed. Perhaps, the only thing not 
+changed in combat were the command keys in 
+the actual combat menu. A major complaint 
+about the old combat system was that after the 
+initial, old combat menu (Attack, Run, Bribe, 
+Surrender), the monster picture disappeared.
+
+So, I added a completely animated window of 
+the pictured monster. In addition, the entire 
+combat screen, including the picture, is now a 
+double hi-res graphic screen. Many other chan- 
+ges were made, including the addition of the 
+Hide option and alteration of the Run com- 
+mand.
+
+Perhaps the most innovative feature in the en- 
+tire game was not even mentioned in the ar- 
+ticle. This truly shocked me as I know of no 
+other game with a similar feature. By going to 
+the control panel, the game player may adjust 
+the disposition of his/her party of adventurers 
+at absolutely any time. The disposition of the 
+party directly influences the level of difficulty of 
+the game. The party of adventurers may play 
+at one of four levels; Inconspicuous, Average, 
+Aggressive, or Thrill-seeker. The level helps to 
+determine the frequency of encounters, the 
+number of monsters contained in an en- 
+counter, and the strength of an encounter. Basi- 
+cally, the player adjusts the difficulty of the 
+game at a whim and it goes into effect instan- 
+taneously. When you desire more experience or 
+feel that you are not being challenged sufficient- 
+ly, make the disposition more aggressive. I 
+strongly believe that use of this option opens 
+up new horizons of game play and eases over- 
+all playability tremendously.
+
+Perhaps, the most dreadful blow the reviewer 
+struck was her assertion that, "the endgame is 
+remarkable for its pointlessness." Rather than 
+fall into the routine find-and-kill the evil wizard 
+scenario, I opted for something different, a puz- 
+zle. While difficult, trying to solve a real-time 
+cryptogram to save Cron from imminent 
+destruction presents an intellectual challenge to 
+the game player, instead of a test of whether or 
+not combat was mastered after countless 
+hours of playtime. To end the game after a suc- 
+cessful battle seems incredibly anticlimactic.
+
+The ending of a game should be a true test of 
+a player’s resources, not a holocaust-sized bat- 
+tle. TTius, the cryptogram.
+
+The main reason I gave a final reward of 50 
+million experience points after the successful 
+completion of M & M II is because so many 
+people continued to play M & M I after winning 
+it to hunt, search, and conquer areas which 
+had given them previous trouble. I figured that
+
+if such a large number of people enjoyed doing 
+this, I might as well make it easy for them to 
+do it in the sequel.
+
+As to the reviewer’s obvious distaste of com- 
+bat and her claims that it is disappointingly ex- 
+cessive," and an, "exercise in butchery," 1 must 
+say that approximately half of all time spent in 
+any current fantasy role-playing game is com- 
+bat time. And for those areas the reviewer com- 
+plained of when she was high level and had to 
+battle 200 plus monsters, there are spells 
+created for high level characters in just those 
+situations. If actually cast and used properly, 
+the monsters would quickly evaporate and be- 
+come no problem at all.
+
+I do not think the reviewer was looking to 
+play an FRP in Might and Magic II. Instead, 
+she was looking for an adventure game. 1 do 
+not enjoy playing a game where I have to type 
+in thousands of words attempting to get the 
+right ones. This is why I like fantasy role-play- 
+ing games and why I created Might and Magic. 
+To me, a game should consist of all single key 
+commands or multiple choice menus. In the 
+Might and Magic series, I believe that 1 have ac- 
+complished this to the finest degree possible.
+
+A final observation: maybe a different reviewer 
+should oversee the CRPG genre. Of the reviews 
+Scorpia has done of CRPGs, even those with a 
+favorable end have been thrashed to within an 
+inch of death before earning the "recom- 
+mended" status. However, most were not even 
+recommended outright. The majority of these 
+have been sequels to classic games and have 
+gone on to become classics themselves and 
+favorites of game players everywhere, bereft of 
+Scorpia’s approval.
+
+If you wish to play a CRPG which tests all of 
+your abilities as a game player, I offer Might 
+and Magic II for your pleasure. It is an adven- 
+ture which spans across the globe of a large 
+world. Might and Magic II is a modern stream- 
+lined version of classical FRPs. If you have any 
+doubts on whether or not it is a game for you, 
+go to your local software store and ask to see 
+a demo. I know you will be impressed.
+
+Each review I write is done with the goal of 
+presenting a clear picture of the game under 
+consideration. This includes the bad points as 
+well as the good. People who are going to 
+buy a game are entitled to know what they 
+will get for their money. Whether or not some- 
+one agrees with my bottom-line eissessment 
+is not important. What is important is that 
+enough information be presented in the article 
+itself for the reader to make his or her own 
+Judgment to purchase the game. This is why 
+my reviews are so detailed and don’t gloss 
+over the flaws. The game buyer needs to 
+know what the weak spots are and what, if 
+anything, can be done about them. In actual 
+fact, very few of the games I reviewed came 
+with a blunt "not recommended.” The majority 
+have been either "recommended" or "recom- 
+mended with reservations.". Overall, it is my 
+job to show a game as it is, including the 
+"warts", and let the readers make the ultimate 
+decision as to whether or not it is a game 
+they want to play, irrespective of the bottom 
+line.
+
+Captain Reddick calla you' 
+Into nis office when he hears 
+about your request for a 
+warrant "What the hell do 
+you think this Is? Some kind 
+of game?"
+
+He gives a low rumble of 
+disgust. "If you ever come In 
+here again with this Kind of a 
+joke lor a case, I’m going to 
+bust you so fast, your head will 
+spin. Is that clear?" You nod. 
+"Now get the hell out of my
+
+Seven Mysteries from the 13th Precinct
+
+The 13th Precinct is never dull. You’re 
+a rookie detective on Captain Reddick’s 
+crack force, and if you want to work here, 
+you have to stay on your toes, keep track 
+of the clues and watch your back.
+
+Your beat is the streets of Queensport. 
+Pulled from the files of the QPD are seven 
+tantalizing cases to be investigated and 
+solved by one to four detectives. Travel 
+throughout the precinct, interview 
+witnesses, gather clues and read the 
+reports. When you think you’ve cracked 
+the case, file an arrest warrant. But 
+beware! Captain Reddick does not tolerate 
+sloppy work. Come up with insufficient 
+r evidence and he might just bust you to 
+Ij traffic duty!
+
+Here are just some of the cases you’ll have to untangle:
+
+Ihe Case of the Peculiar Corpse: The trouble begins when an unidentified 
+body is found floating in the middle of Riverside Park Lake. ,
+
+The Death of Reverend Slade: The former confidence man and bunko 
+artist is found shot to death in the chapel of his new church. Has the 
+good Reverend reformed, or was this the biggest scam of all?
+
+Lincoln’s Acorn: A priceless piece of American history disappears and 
+Queensport’ s mayor gives you 12 hours to find it!
+
+The Big Takeover: Officer Janet Gale lies critically wounded in 
+Queensport Hospital after being caught in the crossfire. Your 
+investigation could clear her name, or was there a sinister motive behind 
+the attack?.
+
+The Mystery of the Missing Tracys: The Thanksgiving turkey is on the 
+table, but Walter and Crystal Tracy are nowhere to be found. Is their 
+disappearance a red herring? Be cautious on this one or you may end up 
+a dead duck!
+
+-fkCase Clock to keep track of how much time is taken
+
+by each detective to Interview suspects and travel about Queensport. . —
+
+-A- Map of Queensport showing the major locations where the action takes place.
+
+A- Two Manuals consisting of a Rulebook and an extensive Clue Book.
+
+Distant Armies
+
+DISTANT ARMIES: Players survey the 
+evolution of chess over the last 1 000 
+years with this fascinating series of 
+strategy games. Rules, hints and tips for 
+games from India, Burma, China,
+
+Romance of the
+
+The Struggle to Become Shogun
+
+Features include:
+
+• 255 Characters, each 
+with a distinct 
+personality
+
+• Five different 
+scenarios
+
+• For one to eight players
+
+You are a warlord in second century China. Central 
+government has collapsed, creating a power vacuum 
+you long to fill. Success means triumphing against 
+other warlords and the elements, to control the nation.
+
+Features Include:
+
+• For one to eight players
+
+• Two Scenarios, five 
+levels of play
+
+The Best, Longest
+
+Take the part of a Daimyo during Japans bloody, six- 
+teenth century, warring states period. Increase the 
+strength of your states slowly, or risk everything in a 
+desperate, all or nothing grab for power.
+
+Conquests Of Love And War
+
+Features include:
+
+• For one to four 
+players
+
+• Two separate 
+scenarios with five 
+levels of difficulty
+
+• A Quick Resolution 
+Mode that resolves 
+battles in seconds
+
+• Characters with dis- 
+tinct personalities
+
+Destroy your enemies in battle, or by assassination, 
+while you keep your populace happy, your treasury 
+full, and your subordinates loyal. A seduced princess 
+can produce heirs to govern conquered territories.
+
+Go back through time into mysterious, 
+distant lands, alive with conflict, intrigue 
+and passion. Koei products transport you 
+to real countries with a real past. Your 
+survival and conquest will take valor and 
+discretion, battlefield guts and financial 
+finesse, heavy handed rule and gentle 
+diplomacy.
+
+Huge databases, gorgeous graphics and a 
+friendly user interface make Koei historical 
+simulations a joy to play. Realistic, complex 
+scenarios and intelligent computer 
+opponents make them a challenge to win. 
+Each game offers hundreds of hours of 
+non-rep etitious playing time.
+
+Koei is Japans leading producer of 
+entertainment and educational software. 
+The simulations you see on this, and the 
+facing page, are some of the best, and 
+longest selling titles ever seen in Japan.
+
+A few moments with any Koei product 
+will make it clear why.
+
+Clnfinished Tale (Game Play)
+
+Game play takes place on three levels providing three dif- 
+ferent degrees of detciii. The full map level gives an overview 
+of the whole of Middle Earth, displaying ail forces as small 
+colored dots. The campaign level, where orders are given 
+and most of the game is played, gives a more detailed view 
+of the terrain and forces. Finally, the animation level gives 
+you a magnified view of a single location on the map. Char- 
+acters are fully animated on this level and are set against 
+beautiful background scenery. It is here that small battles 
+and encounters with friendly characters take place.
+
+(We couldn't decide on a title 
+for this article, so please 
+choose the one you 
+like best and 
+let us know on 
+your RID card 
+which one 
+you picked.)
+
+The objectives of the game are very similar to those of the 
+trilogy. The Ring of Power must be unmade in the fiery 
+cracte of Mt. Doom and the armies of the three races (elves, 
+men, and dwarves) must be mustered to defend their lands 
+against both the traitor Saruman cind the Dark Lord. 
+Beforeyou can muster these forces, and thus, control their 
+movements, you must present the leader of each people 
+with a token to prove the "truth of your embassy." These ar- 
+tifacts are randomly scattered 
+across the land and clues to their 
+whereabouts can be obtained 
+from various characters en- 
+countered during the game.
+
+Once these items are found and 
+presented to the respec- 
+tive leaders, the forces 
+of good can be mobi- 
+lized to prepare a 
+defense of Middle 
+Earth. If the Ring should be cap- 
+tured and brought to Saruman 
+or Sauron or three of five stron- 
+gholds of good are overrun by 
+the evil hordes, the game ends in 
+defeat.
+
+TTie game begins with Frodo 
+and friends heading south out of 
+Hobbiton. Not much can be 
+done until the hobbits reach 
+Rivendell, so this is usually the ini- 
+tial objective. This can be quite difficult at first, and may re- 
+quire a few tries. Following the story line in the books is 
+usually the best bet here. Once in Rivendell the Fellowship 
+of the Ring is formed and the quest really begins. At some 
+point the 'tokens of truth’ must be gathered, and the earlier 
+in the game the better. This can be quite time consuming, 
+so it may be wise to split up the Fellowship to speed things.
+
+Once in command of the allied forces, the war begins in 
+earnest. The first move is usually made by Saruman. His 
+threat can be best handled by the horsemen of the Rohirrim. 
+They are a strong force, comprising a large portion of your 
+army, and can hold off Saruman for a long time.
+
+The threat from Sauron is the most serious, and can be 
+handled a number of ways. If all your forces can be gathered 
+before Sauron launches his main attack, the ring may be 
+muscled into Mordor using a football type maneuver (stu- 
+dent body left?). A more defensive approach is also possible. 
+Sauron’s army is huge, but the walls of Minas Tirith are 
+strong and can hold them back for some time. Following the 
+story line by sneaking the ring into Mordor is also a pos- 
+sibility but is very risky. The gates of the land are well 
+guarded and the Valley of the Shadow is crawling with ores 
+and other nasties.
+
+J.R.R. Tolkien’s epic trilogy. The Lord of the Rings", has 
+been brought previously to the computer in adventure 
+games. Now, bMelbourne House has recreated the world of 
+the Tolkien trilogy and put new spin on the story with their 
+strategy/adventure game. War in Middle Earth (WIM). WIM 
+offers you the chance to lead the Fellowship of the Ring and 
+the good armies of Middle Earth in their quest to destroy the 
+ring of Power and defend Middle Earth from the armies of 
+the Dark Lord.
+
+War in Middle Earth
+
+The designers have taken very special care in creating a 
+Middle Earth which very accurately reflects that of the trilogy. 
+All major characters and places encountered in the books 
+are here. In the course of your journeys you'll meet everyone 
+from jolly old Tom Bombadil, and the beautiful elf queen, 
+Galadriel, to Sauron’s right-hand man, the Lord of the Naz- 
+gul. Even the numbers of the opposing forces conform to 
+those in the books. Each location on the map is accom- 
+panied by a detailed, water-color style, background scene. 
+From the campaign level, these places can be viewed at any 
+time by clicking on the location with a magnifying glass icon. 
+Some of these scenes are extremely well-rendered interpreta- 
+tions of the Tolkien text.
+
+(WARNING: This section contains specific hints which 
+some readers may wish to avoid.)
+
+Getting the Hobbits to Rivendell can be difficult with the 
+Nine Riders buzzing madly about the shire. Your best path is 
+the one chosen by Frodo in the books. Move quickly down 
+to Buckland to pick up Merry. Then, pay a visit to Tom Bom- 
+badil. If you wait long enough, the F^ders will move their 
+search down the road toward Rivendell and eventually all 
+gather at the Fords of Bruinen. Once they are gone, you 
+can go up to Bree where Aragorn can usually be found.
+
+When he joins the group, you can sit back and let him do 
+the rest.
+
+Though emphasized by the documentation as an integral 
+part of your quest, the gathering of the tokens is not really 
+necessary to win the game. If the Fellowship joins with either 
+Eomer of the Rohirrim or Faramir of the men of Gondor, 
+you will be cible to control these forces. Furthermore, once 
+the forces of Sauron are on the move, you will be able to 
+command all other forces of good, anyway.
+
+Your first objective should be to get rid of the threat posed 
+by Saruman. This is quite easy using assistance from the 
+Ents of Fangorn Forest. To acquire their help, simply pay 
+them a visit at Derndingle. You won’t be able to give them 
+orders but they will immediately march down to Isengard and 
+destroy Saruman’s main forces. They are probably the single 
+most effective fighting force available to you, and once they 
+complete their mission at Isengard they will provide the valu- 
+able service of protecting your rear from assault for the rest 
+of the game.
+
+There are a number of ways you can get the ring into Mor- 
+dor, but I’ve found the most effective is the plan suggested 
+by Boromir in the story. Take the ring to Minas Tirith and 
+gather the forces of Godow and Rohan behind its walls. You 
+should b>e able to hold off Sauron’s assault until the other for- 
+ces arrive. Once you have taken care of the larger portion of 
+Sauron’s troops, you can then sneak the ring through a gap 
+in the defense and destroy it in the Cracks of Doom.
+
+If you’re in need of additional forces, remember the oath 
+breakers of Dunharrow. Their restless spirits will be more 
+than happy to honor their oath and fight under the right 
+leadership.
+
+Return of Tolkien (Conclusions)
+
+As an avid Tolkien fan, I found War in Middle Earth to be 
+a delightful jaunt through the lore and legend that I enjoyed 
+so much in the books. The exquisite detail and accuracy of
+
+the game make this the definitive Tolkien computer game. 
+However, I found the strategic elements in the game to be 
+somewhat under par. Though the documentation stresses 
+that no two games are exactly alike, the basic objectives and 
+basic strategies for success remain the same. Once a few ele- 
+ments of strategy are mastered, the game becomes quite 
+easy to win. TTiough some may find it engaging to repeated- 
+ly play the game and try different approaches, this reviewer 
+lost interest after only a few hours. The game’s lack of 
+replayability is the largest design flaw.
+
+In summary, 
+this is a
+
+Tolkien’s world, 
+accompanied 
+by some very 
+nice graphics 
+and sound. It 
+would make an 
+interesting 
+showpiece to 
+add to any 
+Tolkien fan’s 
+software library.
+
+However, be 
+warned that the 
+strategy element is, at best, beginner level and replayability is 
+questionable.
+
+"Grand Alliance" is a fully 
+computer moderated play- 
+by-mail game which 
+involves the battle of survival 
+between human and alien 
+races. Players represent 
+either a member of the 
+human race or of the alien 
+race with the universe as a 
+setting. The game is played 
+on a map of three parallel 
+levels where each level is 
+composed of 240 planetary 
+systems. Each player must 
+solve military and political 
+problems within own camp 
+before war can be waged 
+effectively against the 
+opposing race. Each side is 
+faced with the same 
+situations and problems to 
+overcome.
+
+FIVE WAYS TO MAKE YOUR PC
+
+SUDDENLY, SPACE IS A DEADLY PLACE.
+
+here's no turning back. No place 
+to run — no place to hide They've 
+destroyed your planet and 
+mnow they're coming 
+after you. Their destruction 
+your only chance for survival.
+
+I't be easy, but survival never is.
+
+Don't settle for imitations. Add the arcade classic voted "one of the best home video games ever" by Electronic Game Player Magazine to your video collection.
+
+Now you can blast into one of the hottest arcade space games right in your own home. It's 
+the ultimate inter-planetary combat. You've never seen action like this on your home computer!
+
+bubble trouble You'\/e got to battle battalions of but- 
+r lies by blowing end bursting billions of bubbles It's a fast-paced bubble banquet through 
+100 screens of slap-happy suds Got an appetite for fun. ..then get blowing
+
+The m game in Europe for over 3 months. Scramble through 100 screens of laughs as your 
+brontosaurus buddies. Bub and Bob, drive you crazy with non-stop action.
+
+This is the original arcade hit. Thrill to the arcade quality graphics of this fast-paced, street- 
+style karate brawl. Find out what real action is all about!
+
+' right and fly .
+
+NOBODY EVER SAiD IT WOULD BE EASY
+
+Trapped deep m enemy rernrory, you've got to fly your P-40 on a top secret mission through heii The f*« are 
+th'Lk with a deadly ram of armor-piening artillery fins They chose you for one reason. You're thebestthere-s Now n
+
+Take the arcade's meanest air battle home for keeps. Strap in for explosive high-flying action. 
+Hold on for your life as you soar through incredible graphics.
+
+If you want to make your PC explode with 
+action you've got to give it dynamite games. These 
+are the world famous original arcade screamers. 
+Arkanoid™ Alcon™ Bubble Bobble™ Renegade™ and 
+Sky Shark™ will make your PC do things you didn't 
+think were possible.
+
+Everyone knows that arcade games are the 
+benchmark for all other video games and Taito has
+
+been an arcade leader since 1953. Since then we've 
+made over 1,000 classics for arcade and home play. 
+Count on Taito to bring the heat of the arcade to your 
+home computer.
+
+THE ONLY GAME IN TOWNI^
+
+Add some color 
+to your fantasies.
+
+Looking for sparkle and excitement in your fantasy role- 
+playing games? Then look for these colorful titles from SSI:
+
+QUESTRON nT Travel back in time to find the way to 
+destroy the Evil Book of Magic — before it can be com- 
+pleted by the six Mad Sorcerors led by Mantor.
+
+The superb color graphics is nothing short of stunning. 
+The visual presentation of the mystical world — from the 
+wilderness, towns and dungeons 
+to the countless characters and 
+monsters — is truly breathtaking.
+
+QuESTRon 11 offers an 
+experience so awe-inspiring, it 
+surpasses even its legendary 
+predecessor!
+
+DEMON'S WINTER." The five adventurers you guide in 
+this role-playing game are faced with the apocalyptic menace 
+of the demon-god, Malifon. Although trapped inside a 
+volcano, Malifon threw the entire world into a deep, frigid 
+winter — and turned the oceans into blood. In this desolate 
+setting, his minions thrive and threaten to free Malifon!
+
+Your mission: Search this vast world for the spells 
+needed to trap Malifon forever and undo his wintry curse.
+
+Though the Demon's Winter may chill 
+your bodies, may courage, honor and 
+perseverance warm your souls!
+
+A Fantasy Adventure Game
+
+Inside the Industry
+
+CGW Uncovers 
+"Indy Quotient"
+
+In an exclusive unveiling, 
+CQW wcis shown highlights 
+of (and given the plot to) the 
+upcoming Indiana Jones 
+and the Last Crasade 
+movie, as well as given a 
+detailed look at the com- 
+puter game based on the 
+movie. More detailed 
+coverage will be printed in 
+our June issue (coinciding 
+with the release of the 
+movie). For now, we can tell 
+you that the game will con- 
+tain both an adventure and 
+an action track. Those who 
+prefer one genre over 
+another c£in, to a degree, 
+make decisions that lead to 
+either action or adventure se- 
+quences. The game’s scor- 
+ing system will be based on 
+an Indy Quotient. Essential- 
+ly, you will be given the 
+same choices that Indy has 
+in the movie and be graded 
+on how you respond/react 
+(Indy doesn’t always mcike 
+the "perfect" choice in the 
+movie. Can you do better? 
+That is what the Indy 
+Quotient meeisures.) Accord- 
+ing to designer Moah 
+Falstein, about 80% of the 
+movie can be found in the 
+game. Mote that Lucasfilm 
+will also be developing, 
+along with their European 
+division, a straight action 
+game based on the movie 
+for the C-64, Amstrad, etc. 
+The adventure/action game 
+under development at Lucas- 
+film in San Rafael will be 
+released first for the IBM.
+
+mail order software firm 
+which has been advertising 
+in CQW and elsewhere, may 
+be out of business.
+
+The "dueling" interface has 
+been redesigned since 
+Pirates and will be more in- 
+tuitive (the joystick move- 
+ment is what happens on
+
+the screen) and the "Battle" 
+sequences follow a minia- 
+tures paradigm in a quick 
+and simple reed-time war- 
+game. Morale will be a sig- 
+nificant, if not overriding, fac- 
+tor in the battle sequences. 
+Also different from the initial 
+game in the series, there will 
+be scenario options in addi- 
+tion to the "ceimpaign" game.
+
+M-1 Tank Platoon will be 
+the first of the recent wave 
+of tank simulations to offer 
+realistic tank platoon battles. 
+The weapons systems reflect 
+careful modeling (including 
+laser targeting, and cimmo 
+types) aind the geomorphic 
+map system lends itself to 
+numerous encounters. The 
+graphics are fast and liquid, 
+offering realistic perspec- 
+tives. The scenarios will 
+cover such claissic tactical 
+problems as: defending a 
+position, cautiously advanc- 
+ing, and attempting a 
+"Schwerpunkt" -style 
+breakthrough. TTie research, 
+thainks to the "Freedom of In- 
+formation Act," is painstak- 
+ingly thorough. The CQW 
+staff is very excited about the 
+product. It’s our kind of 
+game with intriguing tactical 
+options, sufjer graphics, and 
+enough non-stop action to 
+rivet players to their seats for 
+hours.
+
+F-15 Strike Eagle II is cur- 
+rently in early-to-mid develop- 
+ment. If all goes as planned, 
+F-19 Stealth Fighter terrain 
+should be interchangeable 
+with the new F-15 game.
+
+The VGA palette may be the 
+most remarkable color we’ve 
+seen in a flight simulator 
+and the features of the 
+company’s latest games utiliz- 
+ing 3-D graphics wll be in- 
+cluded. Why is the company 
+revamping this flagship 
+product? According to 
+graphics wzard, Andy Hollis
+
+{F-19 Stealth Fighter), "I was 
+getting embarrassed by the 
+fact that we were still selling 
+tons of F-15 and it didn’t 
+reflect what we can do." This 
+thought was seconded by 
+Microprose co-founder and 
+design ace, Sid Meier, "F-J5 
+is as well-known as 
+Microprose, so we want to 
+meike sure it represents us 
+weU."
+
+What Do The 
+'Sim'ple 
+Folk Do?
+
+S tanislaw Lem couldn’t have known what creative for- 
+ces he would unleash when he told the story of an ex- 
+Ued tyrant who was provided with an imaginary city in 
+a box. The lesson to be learned from the story was that be- 
+havior patterns hold 
+true from environ- 
+ment to environment, 
+since the tyrant 
+proceeded to oppress 
+the citizens in the 
+box, just as he had op- 
+pressed his subjects 
+in the past.
+
+search of a market until Maxis developed it for the Macin- 
+tosh and presented it to Broderbund for distribution. 
+Broderbund challenged the design team to add city 
+management scenarios in order to make it more of a game. 
+Now, players can attempt to untangle traffic snarls in Bern, 
+Switzerland; manage Rio De Janeiro cifter a major flood; lead 
+Tokyo while it is besieged by a "B" movie monster; rebuild 
+San Francisco after a major earthquake; restore Hamburg 
+after the bombing; solve the crim^unemployment problem 
+in urban Detroit; eind react to a nuclecir meltdown in Boston. 
+As nice as the scenarios are, they are not anywhere near as 
+comp>elling as designing your own. All of us in the office
+
+have focused on designing our own cities. Why play with 
+someone’s used Chevy when you can build your own cus- 
+tomized Ferreiri?
+
+Since the game uses an American Urban Architecture 
+model, it offers a realistic approach to city planning. So realis- 
+tic, in fact, that a paper describing the use of SimCity as a 
+dynamic model for urban pleinning will be presented at a 
+conference of city planners in August. Dynamic is exactly the 
+right word for this product. TTiere is constant strategy in- 
+volved in placement of zones, road building, political 
+decision-making, and damage control. Add to this the 
+chrome of an animated city with chcinging demographics 
+and skyline coupled with an annual poll regarding how the 
+mayor is doing (and what the citizens ("sims") think the major 
+problems are) and you have an extremely addictive product. 
+Each member of the COW editorial staff has their own city 
+and we have established our own file of hardcopy maps to 
+use during our sessions of kibitzing with each other about 
+which city is the best to live in. Each step of growth reflects a 
+great sense of accomplishment and each of us wants an at- 
+tractive city map to point to.
+
+The program itself is actually two programs in a multi-task- 
+ing environment. The player sees the Editor, the inter- 
+face/map maker where the player clicks and drags icons in 
+order to set features on the map and pulls down menus to 
+set tax rates or view maps/graphs which measure pairticular 
+growth patterns. At the Scime time, the actual simulator runs 
+in the background Ccdculating the effects of various 
+decisions and using a common message area within the pro- 
+gram to relay important changes and events to the Editor. 
+Therefore, the player makes a series of moves and often, 
+even before he or she is finished with those moves, buildings 
+are erected or traffic is flowing. These updates are thrilling to 
+watch.
+
+Note that there is a slight problem with the menu item 
+which allows players to query the property value of their 
+zones. They only measure as high (wealthy) or low (slum) 
+value property. This problem exists only in the Mac 1 .0 ver- 
+sion and will be corrected in Mac 1.1 and in the coming 
+ports. You can get around the problem by using the symbols 
+on the map and the terrain card provided with the game to 
+monitor this value instead of relying on the query feature.
+
+TTie name of the game is planned growth. In order to have 
+the most successful possible city, there must be a solid 
+balance between population, industrialization, and commer- 
+cialization. Early on in the game, the emphasis will be on 
+creating a power plant, providing housing, and developing in- 
+dustry. This is the first priority. It takes both an industrial and 
+residential tax beise to get a city going. Later, the emphasis 
+should shift to commercial development. Roughly speaking, 
+industry represents external economy (exporting to other 
+locations) and commerce represents internal economy (i.e. 
+service-based).
+
+Population is a two-edged sword, however. Although fast 
+population growth benefits the tax base, high densities of 
+population cause a deterioration in quality of life due to such 
+factors as crime, traffic, and pxDllution. If growth is allowed to 
+continue unchecked, those fashionable suburbs intended to 
+be expensive homes may turn into high-rise apartments.
+
+Cries of anguish have rung through the CQW office suite on 
+more than one occasion as one of us has cried out, "Oh, 
+no! My prime residential airea just went condo!" There is a 
+way to avoid this, however. When the residential zone is im- 
+proved to your satisfaction, simply bulldoze one square of 
+the zone and build a park. This sends a signal to the simula-
+
+tendency to crash into the same bridge support or run 
+aground in the same bulldozed coastal square, time after 
+time. The terrain editor (which will be marketed separately) is 
+supposed to let players edit their own shipping lanes. That 
+should solve this problem.
+
+On the Mac Plus, there is a bug in version 1 .0 which 
+causes the program to "lock up" on occasion. It has been 
+corrected in 1.1.
+
+Another bug relates 
+to loading a "saved" 
+game. On the Mac, 
+your tax and income 
+rate will be set to zero 
+when you load the 
+saved city, so it is best 
+to save in December 
+so that you do not 
+lose income. In the 
+meantime, we recom- 
+mend that players ar- 
+chive their cities at 
+regular intervals (e.g. 
+every five years of 
+game time or so) 
+under different names.
+
+Godzilla Is 
+An Ecologist
+
+tion that no further development may take place in that 
+zone. Building parks accomplishes more than acting as a 
+"No Growth" campaign, however. Building parks near 
+residential areas also tends to reduce crime and increase 
+property value.
+
+In order to get the population of your city to their work and 
+the city’s marketplace, some provision for commuting must 
+be made. The design team admits a bias toward rail-based 
+mass transit. Not only is mass transit more efficient than a 
+traditional road system in terms of traffic handled, but it does 
+not pollute. In fact, where cities have traffiq/poUution 
+problems, the addition of rail lines will significantly reduce 
+pollution.
+
+Do not make the mistake of simply building rail lines over 
+the top of roads, however. This does not take the traffic bur- 
+den off the road network, because the simulator still con- 
+siders them as roads. Players must bulldoze the existing 
+roads and add rails in order to receive full benefit from the 
+transit lines.
+
+Some players, particularly at the higher difficulty levels, may 
+find that finding funding to fuel their city’s growth is tough to 
+do. There are two quick fixes for this, "Banzai" taxation and 
+Embezzlement. In "Banzai" taxation, the mayor raises the tax 
+rate to its maximum 20% in December. The taxes are col- 
+lected at this rate in January of the following year. If the rate 
+is left at the maximum level, people and corporations will 
+start to desert the city. If the mayor lowers the rate to zero 
+per cent, it will fool the populace enough that growth will 
+continue at a fast pace. Players should not forget to reset 
+the tax base at a positive percentage prior to the end of 
+December, however, or they will not collect any funds at all. 
+This technique could be utUized on an annual basis, but we 
+recommend it only as a quick fix (particularly when disasters 
+strike). At press time, Maxis was considering a change in the 
+rules that would not allow "Banzai" taxation for future ver- 
+sions of Sim City.
+
+One of the major elements in inter-city commerce is air 
+travel and/or cargo handling. SimCity allows players to build 
+airpxjrts and seaports to simulate this facet of economic 
+growth and interaction. There is a major drawback to both of 
+these major developments: potential for disaster. We wait 
+until our cities demand an airport because the plane crashes 
+are simply much too frequent. In version 1.1, the designers 
+hope to allow players to select the frequency of disasters. In 
+one game, the present reviewer had an airport for only four 
+months of game time before a plane crashed into the airport 
+itself and demolished it. Our editor-in-chief experienced five 
+crashes in six months in one of his cities. These crashes oc- 
+curred in spite of the fact that we had carefully followed the 
+advice in the manueil aibout placing the airport outside of 
+populated areas and next to large bodies of water.
+
+Seaports also present problems. Since the shipping lanes 
+are established arbitrarily by the program, ships may have a
+
+Although the 
+monster which attacks 
+a city is not named, 
+there is something of 
+a resemblance be- 
+tween the "B" movie monster of the ’50s and the monstrous 
+reptile in SimCity. Godzilla in the movies was rather random 
+in his destruction, but the monster in SimCity has a pur- 
+pose. He tends to avoid parks and usually heads right for the 
+heavy industry. The bigger the city, the longer he stays 
+around. Therefore, it pays to landscape your cities if you 
+don’t want to have to fool with damage control after the En- 
+vironmental Protection Agency - Lizard Division gets through 
+with your city. Tornadoes tend to stay longer in larger cities, 
+as well, but we are unaware of any contingency related to 
+that disaster.
+
+The simulation is becoming so popular and so many 
+groups of friends have become as avid in developing their 
+cities as those of us at CGW that Maxis is considering a Sim- 
+County product. This one would allow players to put all their 
+cities on the same map, in the same county, cind would, 
+presumably, allow political interaction to occur. If one city 
+was heavily polluting the county, the other cities might gang 
+up on the first and put political and/or economic pressure 
+on the offending city. All we can say is, "Buy this game. We 
+want them to make lots of money so they’ll develop Sim- 
+County, SimState, SimNation, SimPlanet, SimGniverse . . . 
+billions and billions of games!" CGW
+
+Avoidance of Entropy
+
+One final word of warning. Entropy is a biological and 
+sociological phenomenon. Everything that is not growing 
+tends to decay. SimCity takes the laws of entropy seriously. 
+In time, developed zones begin to erode. A successful mayor 
+will embark upon urban redevelopment at an appropriate 
+time (usually by the 21st century). It is the responsibility of 
+the player/mayor to stay on top of the city and nurture it.
+
+A s our B-17 started the attack run on the industrial cen- 
+ter of Lille, the fighters which had plagued us for miles 
+broke off the action. We soon found out why as flak 
+began bursting all around us. Suddenly, a B-1 7 on the left 
+of the formation began to fall earthward as its left wing blew 
+apart. This was the most critical and dangerous part of the
+
+mission, the 
+bombing run it- 
+self. We had to 
+stay straight and 
+keep our planes 
+level in order to 
+drop our bombs 
+on target. CJnfor- 
+tunately, the 
+enemy anti- 
+aircraft gunners 
+now had our 
+range and al- 
+titude! Our al- 
+ready crippled 
+craft shuddered 
+under the impact 
+of another hit! 
+Both the number 
+two and four en- 
+gines were 
+windmilling. I 
+finally heard the 
+welcome "Bombs 
+Away" sounded 
+by our bombar- 
+dier. Closing the 
+bomb bay doors,
+
+1 could now 
+begin turning the 
+craft. Before we 
+could make our 
+escape, however, the plane shud- 
+dered from an impact and ex- 
+plosion on our left wing. Our num- 
+ber one engine was completely 
+destroyed. We began to lose al- 
+titude, so I quickly gave the "Bail 
+Out!" order before we fell too far 
+earthward.
+
+Such is the action to be encountered in SSI’s newest 
+release and sequel to B-24, First Over Germany. It is a 
+simulation that covers the actual missions flown by the 
+306th Bomb Group. It takes players through their training 
+up through twenty-five combat missions, each consistent 
+with what a pilot might have flown in the historical situation. 
+The player plays the part of the pilot of one of the B-1 7s as- 
+signed to the group.
+
+The Sound and The Fury 
+(Game Presentation)
+
+Sound is very important to this simulation. Would-be pilots 
+can hear the hum of the engines throughout the game. If an 
+engine is hit, the player will immediately be able to tell from 
+the change in the sound. Another nice touch is the sound of 
+the enemy fighters as they pass by the B-1 7s on their attack 
+runs.
+
+The graphics, using routines from Polarware’s The 
+Graphics Magician, are not cutting edge. They are viewpoint 
+oriented, depending on what is necessary to game play. For 
+example, during a fighter attack, the player will view the 
+fighter from the gunner’s point-of-view. The angle will be dif- 
+ferent, depending on which gunner was initially chosen. The 
+fighters increase in size as they get closer and decrease as 
+they fly by. At another point in the game, players see the B- 
+1 7 formation and ground from an overhead view. This view 
+portrays a ten mile diameter and Comes complete with 
+clouds moving across the screen. Whenever the plane enters 
+a cloud, however, the view switches to the cockpit view 
+where players see the B-17 they are following in formation. 
+Another nice touch is the bursting flak over the city which 
+gets heavier as the bombers approach the target.
+
+Crash landings are inevitable. This is illustrated on the over- 
+head view by means of a dramatic explosion. Then, the 
+screen shifts to a display of the wrecked B-17, complete with 
+a message window which describes the condition of each 
+crew member.
+
+Another dramatic screen occurs during the bail out se- 
+quence. The B-17 is pictured at the top of the screen and 
+each individual crew member is shown jumping out of the 
+aircraft, falling for a short time, having his parachute unfold, 
+and floating off the screen. A message describing the condi- 
+tion of each crew member soon follows to indicate if he sur- 
+vived the crash or not.
+
+(Game Controls and Play Mechanics)
+
+Control of the B-1 7 is primarily joystick-driven, but utilizes 
+the keyboard for special functions like: p>owering up the en- 
+gine, raising and lowering the landing gear, opening and 
+closing the bomb bay doors, and bailing out. Each engine is 
+individually controlled in case you have to feather or windmill 
+one because of damage.
+
+After the player chooses his crew, game play begins with 
+pilot training. The training consists of eight training mis- 
+sions. In the first three, you learn the basics, especially how 
+to comp>ensate for wind drift. The next five involve the transi- 
+tion to the home base of Thurleigh England with stops at 
+four bases for refueling.
+
+Once at Thurleigh, players get their first combat mission.
+
+They are to bomb the industrial center at Lille, France. Pilots 
+are given the formation altitude and bombing altitudes. The 
+correct number and pounds of bombs are automatically 
+loaded on the craft, so all a player has to do is take off, form 
+up, and leave the English shores. That is easier said than 
+done and it won’t be long until the enemy fighters attack in 
+droves. If they don’t attack right away, there is some real- 
+time deadtime in the program, but once the bomber group 
+nears the target, the action gets hot! Fortunately for the 
+average player, the B-17 can take a lot of punishment. This
+
+The last War is over; the planet is toast. The ravaged surface 
+is covered with radioactivity and crawling with mutants, 
+condemning survivors to a life underground. This is the 
+future that awaits you in SCAVENGERS OF THE MUTANT 
+WORLD™.
+
+Are you ready? In this role- 
+playing adventure, lead a 
+Scavenger team on a quest 
+for survival as you scrounge 
+through the junk of a lost 
+civilization. Crab anything 
+you can find — you never 
+know what might come in 
+handy.
+
+Can you hack it? Search through swamps, mountains, 
+forests, rubble, city ruins, and more. But stay alert — 
+mutant monsters are everywhere, and they're hungry! 
+Wander into a RAD zone, and you could become a mutant 
+yourself.
+
+Are you tough enough? Few 
+are chosen, and fewer sur- 
+vive. 20 able-bodied re- 
+cruits are available for your 
+Scavenger team. Try not to 
+spend them all in one place.
+
+Screens shown are from the IBM version. Requires 256K,CGA.
+
+T he people have spoken! The winners have been
+
+declared! Last January Computer Gaming World held 
+its first annual TOP AD Awairds. CQW advertisers 
+took the opportunity to "strut their stuff for our readers 
+and other advertisers.
+
+A weighted scoring system gave 3 points to first place 
+votes, 2 points to second place votes, and 1 point to third 
+place votes.
+
+The New World Computing ad for Might & Magic II told 
+you clearly what you were getting and created a sense of 
+adventure at the same time. Many readers pointed out that 
+they want to see screen shots in advertisements. New 
+World's ad had FIVE screen shots. Accolade’s second 
+place Grand Prix Circuit ad with the blonde babe had just 
+two screen shots, but it also generated a sense of adven- 
+ture for the heavily male readership, although not of the 
+role-playing kind (fantasy maybe, but not the kind you find 
+in computer games). Third place went to Interplay for 
+their sinister and effective three-screen-shot Neurormincer 
+ad.
+
+The voting for fractional sized ads drives home the fact 
+that color ads outpull black and white ads. The only two 
+color fractional ads in the issue placed first and second. 
+First Row Software placed first with their Take 3 half 
+page ad. XOR Corp. placed second with their Take The 
+Challenge ad. The composition of the First Row ad show- 
+ing large box covers against an eye pleasing background 
+color was effective. The use of color type also added to the 
+impact of the ad. Third place went to Cyborg Games for 
+their attractive hex-filled half page black and white ad on 
+The Next Empire; gamers love hexes.
+
+3 computer games destined 
+to rise to the 'Top of the Charts”!
+
+Oraphlu— Why rtot the best oT both worlds? entertain 
+yourself with the largest 3-0 graphics window while 
+simultaneously taking full advantage of our overhead 
+mapping aid.
+
+Auto-Biappliig— Tired of endless mating? Our auto- 
+mating feature remembers every square your party has 
+been throu^. both Indoors srtd out.
+
+Aalmated Hoastcr*— Doted to death by lifeless monsters? 
+We have over 230 monsters, fully animated, to amuse your 
+party.
+
+Spells and Weapons— Lookirtg for new attd exciting spells 
+and Items? Next time you go trtonster bashing cast one 
+of our 96 potent spells or wield one of Mir iSo 
+devastatiivg weapons.
+
+Unparalleled Adventure— Seeking the best In computer 
+role-playing games? Enter the world of CROn and eidoy Its 
+hundreds of different quests tailored to your pcrson<u skill 
+level. Experience detail so Intricate that even the torches 
+which light your path flicker and sputter with life.
+
+adopt a hit and run policy: hit 
+the thug, move away, return 
+and clobber him, back off, and 
+so forth. Also, the inevitable 
+shrinking down of the graphics 
+to accommodate the limited 
+memory on the C-64 left me 
+personally disappointed. 1 
+didn’t re^y expect the game 
+to be as good as the arcade 
+version, but a bit more 
+similarity 
+would have 
+helped.
+
+Players still 
+fight the same 
+characters, 
+only now they 
+can know their 
+names by read- 
+ing the instruc- 
+tion manual. 
+Villains still 
+wield baseball 
+bats and 
+whips, but the 
+dynamite 
+throwing thug 
+is missing. At 
+least, the "Big 
+Boss" with the 
+machine gun 
+is still present. 
+In the home
+
+Renegade 
+deletes the two- 
+player option, but 
+provides an even 
+greater variety of 
+villains and weapons than the arcade version. Gnlike Double 
+Dragon, however, players do not have the option of taking the 
+bad guys’ weapons after defeating them. Also, the assortment of 
+gangs is more interesting than the group assembled in Double
+
+C harles Bronson has 
+been doing it in the 
+Death Wish film series 
+for years. The Guardian Angels 
+have been both praised and 
+cursed for doing it. Berncird 
+Goetz went to jail for carrying 
+a gun to do it with. What is it? 
+Vigilantism! Taking it upon 
+oneself to defend the public 
+safety and morals without 
+authorization.
+
+A Trio of Vigilante Games
+
+This is not 
+only a popular 
+theme in 
+movies, books, 
+and television, 
+but it has also 
+been carried 
+over to the 
+video arcade.
+
+Enter any video 
+arcade and you 
+£ure sure to see 
+a high p>ercent- 
+age of games 
+which allow a 
+player to utilize 
+martial arts to 
+fight street 
+geings and 
+evil villains. A 
+trio of these 
+games are now 
+available for the 
+home com- 
+puter: Double 
+Dragon,
+
+Renegade, and 
+Bad Dudes.
+
+The big question in most 
+arcade fan’s minds will be 
+"How good are the adapta- 
+tions?" Double Dragon has 
+been extremely popular in 
+the coin-ops because of its 
+great variety of 
+moves. Of course, 
+as one wag typed 
+eloquently on a 
+BBS system,
+
+"How will they 
+ever get all of 
+those moves into 
+a joystick?" The 
+truth is, they 
+didn’t. Oh, some 
+of the moves are 
+there, but players 
+cannot reproduce 
+all of the coin-op’s action. In looking at both the Commodore 
+and IBM versions, the IBM was certainly more like the coin-op ver- 
+sion and allowed more flexibility. The C-64 version was a pale 
+shadow of the original. The moves were not there, the character 
+icon didn’t move as freely, and one could not stand toe-to-toe 
+with the bad guys and slug it out. Instead, it was necessary to
+
+versions, nine 
+basic moves 
+are available to 
+defeat the vil- 
+lains, so 
+players are not 
+likely to be- 
+come too tired of repetitive action. 
+Also, the two player option in which 
+partners bash the bad guys simul- 
+taneously is a feature which the per- 
+sonal computer version offers 
+and Nintendo version does not 
+have. The game is certainly
+
+easier when the 
+two twin brothers, 
+Billy and Jimmy 
+Lee face the odds 
+together rather 
+than taking turns 
+at fighting like the 
+Nintendo pro- 
+gram.
+
+1 research and progranuning have been
+
+i m ^e footsteps of Frodo, Aaragom and Gandalf as they battle to get
+
+'X to the Cracks of Doom. Ranged against you are all the evil forces of
+
+r Roiiii at will across foe 36-screen scrolling map of Middle Earth, wherein are
+
+wOr^W sSlimated characters and armies. Test your strategic abilities as you
+
+tdmmand entire legions to move against the forces of evil.
+
+With foe almost infinite variety and multiple layers of play. War in Middle 
+Earth is a game you can finish in days or weeks, or savor for months.
+
+It will delight and enthrall, and ultimately become a firm favorite in any 
+software library.
+
+The Northern Kingdoms were once peaceful.
+
+Then, Zoras the Necromancer, unleashed his army 
+of evil spirits into the land. Zoras killed King Lordan 
+and took over his castle, Craggamoore, — but not 
+before Lordan had enabled his son, Brodan, and 
+daughter, Shardan, to escape to a distant land.
+
+There, their grandfather (Sedan) raised them to 
+avenge their father with an enchanted sword.
+
+Discovery Software’s Sword of Sodan (SOS) is 
+an exciting new action game where one hacks-and- 
+slashes across eleven levels of multi-screen excite- 
+ment, faces the evil minions of Zoras, and beards 
+the evil magician in his den. From the [3orian Val- 
+lejo (son of Boris) cover art to Julian LeFay’s eerie 
+soundtrack and the more than four megabytes 
+worth of animation, SOS quickens the blood and 
+stimulates the senses.
+
+One welcome asp>ect of SOS is the ability to play 
+either a male (Brodan) or female (Shardan) charac- 
+ter with no penalty in choosing one over the other.
+
+Players have five "lives" to defeat the villain. [Ed: In 
+the Amiga version, we found an "Easter Egg" in 
+which players can receive an unlimited number of 
+lives.)
+
+As each game level is loaded into memory, a 
+map delineates the player’s current location within 
+the adventure. Then, a scroll describes in verse the 
+events to be encountered in the upcoming level.
+
+Play commences and the player fights through 
+several screens. Levels scroll horizontally from left 
+to right as the player battles his/her way past adver- 
+saries and obstacles. Characters can walk, jump, or 
+kneel, as well as use their sword to stab, slash, or 
+strike downward. Gnfortunately, characters may not digress 
+from a straightforward linear path, even to sidestep ob^ous 
+obstacles. The game would certainly have been stronger and 
+the illusion of a three-dimensional world more effective if 
+characters could have moved sideways.
+
+During the action sequences, players see a side-view of the 
+hero/heroine. Statistical displays are kept to the minimum:
+
+(hit strength, current score, and number of lives remaining). 
+In addition, a bar graph denotes stamina and a smaller bar 
+graph beneath each adversciry displays the enemy’s remain- 
+ing strength.
+
+Each level presents a new and increasingly difficult series of 
+challenges to be mastered. First, he/she battles past the 
+guards and through the city’s gate. Then, he/she fights 
+against the same type of guards, while spiear points poke up- 
+ward from under a balustrade. Another combat pits the char- 
+acter against a giant while barrels roll toward him/her.
+
+Another battle requires passage through a cemetery replete 
+with dozens, of zombies which must be vanquished while the 
+character jumps over unidentified round objects rolling right 
+at him/her.
+
+Fortunately, one of four types of magic potions can be pick 
+ed up on each level: extra life, increased hit strength. Magic 
+Zapper (kills the first monster encountered), and a Power 
+Shield (a magic force field lasting thirty seconds). When pick- 
+ed up, these piotions are displayed as icons, labeled "FI" 
+through "F4" respectively, and may be activated with the ap- 
+propriate function key.
+
+Sights and Sounds Galore
+
+The biggest plus for SOS would have to be its graphics
+
+and sound. In many action games, each level is only one 
+screen in size eind the objects and characters to be found 
+within them are small. In SOS, Brodan and Shardan fill the 
+screen, their musculature is well-defined, and movement suf- 
+fers no apparent jerkiness.
+
+On the Amiga, all sounds are digitized and in stereo. The 
+background noises are different on each level. In the first 
+level, crickets chirp outside the city gate. In the cemetery en- 
+counter, the howling wolves sound so realistic that one of 
+this writer’s dogs heard the howling and came to investigate. 
+Characters groan in pciin when struck and the clank of metal 
+striking metal accompanies the parrying of an opponent’s 
+weapon.
+
+Nothing Is Perfect
+
+SOS has some weeik points, however. First, there are only 
+eleven levels to be conquered and a single degree of difficul- 
+ty at that. It would have made the game wear longer to have 
+the ability to adjust the difficulty level upward. Second, the 
+game may be a bit too blood-thirsty for the younger crowd. 
+Whenever a sword strikes someone, a bloody wound ap- 
+pears. Also, the giant is killed by decapitation, not a pretty 
+sight for the squeamish. Third, it seems that in these days of 
+document based protection, there should be no need to 
+save any information to the original program disk.
+
+SOS is a quality product from beginning to end. The excel- 
+lent graphics, sound, and action will keep players of all ages 
+on the edge of their seats. CGW
+
+Grey Seas 
+In Harm's Way 
+Long Lance
+
+In Harm's Way 
+Joan of Arc
+
+Find out what's New, what's Hot & what's Not.
+
+Find out what's coming.
+
+Our operators will guide you away from the software "dogs" 
+and tell you about the best of the new releases.
+
+Coming Soon
+
+Dragon. For in- 
+stance, Renegade 
+players must 
+face, among 
+others: a subway 
+gang, a motor- 
+cycle gang called 
+the "Angels of 
+Death" (how 
+original), a group 
+of women armed 
+with clubs and 
+whips, and a 
+group of thugs 
+armed with sharp 
+razors whose 
+leader has a gun.
+
+The important ar- 
+cade "feel" is car- 
+ried over into the 
+personal computer versions of 
+Renegade. Playing Renegade 
+makes the player feel like he is 
+trained in martial arts. His 
+movements are smoother and 
+faster than in the other games.
+
+One important strategy to remember in Renegade is fighting 
+with one’s back to the wall. After all, if the goons can’t get behind 
+you, you will only have to worry about what is in front of you.
+
+Also, be aware 
+that even though 
+the creeps with 
+the clubs can do 
+the most damage 
+to your character, 
+they are actually 
+wimps. A couple 
+of punches and a 
+jump-kick will 
+usually knock 
+them down.
+
+Data East adds 
+their arcade hit. 
+Bad Dudes, to 
+the melting pot of 
+martial art vigilante games. The IBM version converted well from 
+the coin-arcade machine. The Apple 11 conversion suffered greatly 
+due to the limited graphics capability of the 128k machine. This 
+is one game that Apple 11 owners will have to live without. The 
+C64/128 version was unaveiilable for review at press time.
+
+The premise behind Bad Dudes is that the president has been 
+kidnapped and the player has been zisked to rescue him. It’s a 
+delightful romp across the screen eis players attempt to fight their 
+way through the city to where the president is being held by an 
+evil Dragon Ninja.
+
+Bad Dudes, like Double Dragon, cillows players a little help 
+ailong the way with regard to weaf)ons. While Renegade forces 
+the player to fight only with hands and feet, the other two allow 
+use of liberated enemy weapons. If the player’s "Bad Dude" can 
+defeat the red garbed ninjas, they can amciss helpful items like of- 
+fensive weapons and defensive aids (energy drinl« and extra 
+time).
+
+One of the Dragon Ninja’s super warriors is placed at the end of 
+each level, much like the "boss" at the end of each Renegade 
+level. When battling it out with the bad guys in Bad Dudes, 
+players should remain in the center of the screen as much as pos- 
+sible. In this way, you avoid enemies that are off-screen, but can 
+still harm you should you venture too near the edge. Fortunately, 
+Bad Dudes does not require the constant hit and move techni- 
+que necessary in the other two games. Instead, it is more ad- 
+vantageous to the player to force the enemy to come to him.
+
+This reviewer found the IBM version of Bad Dudes to be the 
+best of the trio with regard to both graphics and action. On the C- 
+64, the graphics of Double Dragon are superior to Renegade, 
+but this is a trade-off since it also takes forever to load. The slow 
+access makes the Epyx Feistload or Cinemaware Warp Speed 
+cartridges almost a requirement for the game. Renegade, to its 
+credit, loads fast enough with the on-disk "fast loader."
+
+Still, in spite of the graphics edge held by Double Dragon, 
+Renegade offers more intensity than Double Dragon. Part of this 
+is because of its use of a time limit. Players have a minimal 
+amount of time to complete each level before they lose a life. It 
+may be an old idea, but it works.
+
+Showing off one’s Kung Fu ability to computerized thugs may 
+not be some people’s idea of a clever game. Sometimes, though, 
+we need a break from our more serious gaming pursuits. Even 
+the most serious readers occasionally resort to pure escape litera- 
+ture. That’s the idea with these games. For this reviewer, they 
+make an excellent break from the tantalizing puzzles of more 
+complex strategy or adventure games. CGW
+
+Progress is made 
+by moving from one 
+game area and its re- 
+lated quest to 
+another. Shown top 
+view, the whole world 
+beyond those dingy 
+dungeon walls is 
+blacked out. Never- 
+theless, there is no 
+mistaken movement 
+from one game area 
+to another without 
+completing your 
+quest. Each section 
+is so thoroughly self- 
+contained (at least, 
+until you do not 
+need it to be any 
+more) that all you 
+have to do is sure 
+to explore the entire 
+section.
+
+Each area is also 
+further subdivided 
+into individual 
+screens (mentioned 
+earlier), which are 
+easily traversed (once 
+the monsters are 
+killed). Characters 
+simply walk from one 
+screen to the other. 
+Such parceling off of 
+the game might 
+seem, at first 
+thought, to impede 
+seriously the suspen- 
+sion of disbelief in 
+the world to be ex- 
+plored, but in this 
+writer’s gaming ex- 
+perience, there has 
+never been more of 
+a sense of there 
+being a real world 
+just beyond the edge 
+of the next screen.
+
+Everything in 
+Prophecy adds to that belief: the 
+graphics, the ease-of-movement (joystick- 
+or keyboard-driven, they are equally effec- 
+tive and easily toggled back and forth), 
+the manual (clear, precise, informative, 
+and necessary as copy protection), and 
+the storyline (wonderfully structured and 
+tremendously reminiscent of Star Wars).
+
+The game is well-balanced. Magic is use- 
+ful, but you cannot lean on it. Gse of 
+weapons is also important, but, once 
+again, it cannot always save your hide.
+
+The game's action is fast and lively, but 
+not exhausting. Game speed can be ad- 
+justed and there are also respites within 
+the game itself. Further, even though the 
+action is in real-time, there is no place 
+you have to be by a certain point in the
+
+Nermon: A Nice Place To Visit
+
+The game is big (requiring 51 2K) and 
+fast (since it uses very little disk access).
+
+In fact, it manages to jam so much in 
+{Gauntlet/Pool of Radiance style 
+graphics. Gauntlet paced game speed, Ul- 
+tima level interactions, and an ease of 
+play like no game ever written) by only al- 
+lowing access to small portions of the 
+seemingly boundless world at a time.
+
+S imply put. 
+Prophecy is 
+the most excit- 
+ing role-playing 
+game this reviewer 
+has ever played on 
+the home computer;. 
+Its combination of 
+fast-action, charac- 
+ter/NPC interaction, 
+questing, character 
+development and 
+graphics is reminis- 
+cent of almost every 
+game which has ever 
+been written in the 
+genre and, at the 
+same time, unlike 
+any of them.
+
+Prophecy is what 
+most of the others 
+should have been 
+like.
+
+Although its scope 
+is not quite as mag- 
+nificent as that of the 
+Ultima series.
+
+Prophecy offers, 
+nonetheless, a com- 
+pletely unique blend 
+of arcade-level action, speed, and role- 
+playing complexity and depth. Combat oc- 
+curs in real time, with the monsters and 
+NPCs moving independently of and simul- 
+taneously with your character. As soon as 
+you enter a room, they come at you, 
+whether slinging arrows, CEisting magical 
+fireballs, or wielding their swords and it is 
+up to your character’s quickness and 
+your nimble fingers to get out of the way, 
+even as you move toward a more 
+strategic location. While this may, initially, 
+seem to encourage chaotic and over- 
+whelmingly fast-paced gameplay, it is an 
+indication of the balance in the game 
+that such a revolutionary change in role- 
+playing battle sequences adds a seamless- 
+ness to the fiction and a sense of realism 
+unseen in any previous quest adventure.
+
+game to keep from 
+automatically losing 
+the game.
+
+Prophecy can be 
+played as an arcade 
+game, allowing 
+players to go 
+around bashing 
+monsters and col- 
+lecting treasure to 
+their heart’s con- 
+tent, but its real 
+magic is that the fic- 
+tion is totally believ- 
+able. Consistent and 
+flashy, its early quests, while designed 
+primcirily to help your character build up 
+strength and skills, are still related to the 
+plot and the fact that great evil has taken 
+over the land.
+
+It seems that your character is the son 
+of a famous knight of years long past. 
+Your father has hidden our hero, far from 
+the reaches of the evil Krellane Empire, 
+in a tiny, out-of-the-way village named 
+CrissCross. Nervously, your character and 
+the villagers keep a wary eye out for any 
+sign that the evil Empire has found you. 
+One day, though, when the hero’s 
+presumed "father" ventures out with a 
+few companions to investigate reports 
+that the Empire’s soldiers have been seen 
+nearby, he does not return.
+
+When CrissCross is destroyed, it be- 
+comes the hero’s task to seek out Jed, 
+the legendary leader of the resistance 
+(whose followers are called "Jedists") and 
+discover the character’s real identity, his 
+real father, who the Qendors are, and 
+why they are so mean, strong, and ugly. 
+(Hint: Do not attack the very first Qendor 
+encountered.)
+
+Magic in the game is simple and 
+straightforward. Ten of a possible thirty 
+spells can be "memorized"— that is, be 
+t^d onto a list accessible via the func- 
+tion keys. All the spells are immediately 
+available, their names need only be in- 
+cluded on the list. Certain magical 
+prefixes, also available, allow the spells to 
+be increased in power, but you may not 
+have the spell points to cast them for a 
+while.
+
+Though spell points, like hit points, 
+regenerate as time passes, spell jxsint re- 
+placement is very slow. As your character 
+increases in level, though, so, too, does 
+the number of maximum sp>ell points. 
+Also, rumor has it that ancient books of 
+arcane magic could increase one’s under- 
+standing of the art, but such books have, 
+surely, long since vanished.
+
+To cast a spell, players simply press the 
+corresponding function key. Simple,
+
+elegant — like the entire game. Almost 
+everything you could p>ossibly hope about 
+how the game would operate is exactly 
+the way it does. If you don’t want to be 
+chasing around at breakneck speed, 
+having your throat cut before you take a 
+step, you can slow the game down. If 
+you don’t like the treasure you’ve just got- 
+ten out of a chest — ^well, one of this 
+writer’s favorite tricks was to save the 
+game (again, simply and easily) just 
+before opening a chest. That way, if I 
+didn’t like the contents. I’d just reload the 
+game and keep repeating the process 
+until 1 did like the goodies.
+
+Options allow players to set the 
+machine speed, graphics level, joys- 
+tick/keyboard control, and game speed. It 
+does not take long to get comfortable in 
+moving through the game and the game 
+speed toggle must get the praise for that.
+
+Yeah, But Why Can’t 
+I Sell It In Gobar?
+
+Dozens of items can be found in the 
+game — weapons, armor, and "whatnot" — 
+but Prophecy’s only shortcoming is that, 
+once you begin to pick up the treasure 
+and you have outfitted your character as 
+well cis possible, there is nothing to do 
+with the rest of the stuff. The only armory 
+is the entire game will only sell you some- 
+thing, which is a shame because gold is 
+valuable. By the end of the game, my 
+character was a walking warehouse.
+
+Also, the pre-set character might seem, 
+at first, like an annoyance with all those 
+pre-set skill levels. TTre truth is, however, 
+that the character builds up so quickly 
+and the gameplay is so smooth that you 
+will most likely forget about those pre-set 
+levels almost immediately. It won’t take 
+long — once you see your best friend 
+bleeding by the side of the road and two 
+slobbering, smelly goblins leering over 
+him.
+
+After a while, the only attributes you will 
+worry about are your damage (amount of 
+injury you can put onto a bad guy) and 
+defense (armor class). Combat is primari- 
+ly resolved by utilizing those two numbers
+
+versus the 
+monsters’ ratings 
+in those areas. Of 
+course, the hard 
+part is actually hit- 
+ting your target, 
+since it will be 
+moving. Not only 
+do you see your 
+hit points, but the 
+screen also shows 
+how many hit 
+pxDints your op- 
+ponents have (a 
+thoughtful touch).
+
+Sometimes, it’s better to Baenaturlik 
+rather than to wade in with your sword 
+waving.
+
+The graphics, of course, in EGA mode, 
+are excellent. Fireballs blaze, lightning 
+bolts flash, zind weapons slash. Your icon 
+is brilliantly colored with armor and 
+weapons that change dynamically with 
+each different outfitting. Movement is 
+sharp and turns are on the money.
+
+Interaction is accomplished by moving 
+next to another icon and pressing T." 
+Chests open and other important events 
+occur simply by moving adjacent to the 
+proper space. Although the game in- 
+cludes a "Look" function (for searching), 
+it is basically a superfluous command.
+
+The most Important hint is to go 
+everywhere! There is no telling where a 
+clue about your world will turn up. Also, 
+it is significant that not every NPC is your 
+enemy. Of course, if you happen to at- 
+tack them first, you will make them dis- 
+like you very quickly.
+
+Assorted Thoughts
+
+Though the Jedist philosophy seems to 
+want to indicate some sort of code for 
+your character to live by, nowhere is it 
+necessary to do so (as, say, in Ultima 
+/V). Finally, a warning is in order. I col- 
+lapsed from exhaustion after my first 
+three nights of play (and it’s been a long 
+time since that has happened). Then, 
+common sense and the work week 
+(along with my boss’s disapproving 
+frowns) set in. After that, I only spent 
+every other single night staying up and 
+playing the game. My wife, who is glad 
+I’ve finished Prophecy so that our 
+livelihood is no longer threatened, says 
+the game is not to be recommended for 
+schoolboys or anyone who has respon- 
+sibilities.
+
+For everyone else, though, for arcade 
+enthusiasts, RPQ nuts, and questhunters 
+the world over. Prophecy must not be 
+missed. It is a terrific game, a classic, and 
+maybe the best around. CGW
+
+Its a whole new ball game!
+
+* An addictive mixture of strategy and arcade 
+action featuring:
+
+it 8 way ultra-smooth scrolling through 3 
+distinctive domains containing multiple 
+levels.
+
+ir Over 250 highly detailed screens, superb 
+graphics and sound effects.
+
+* More than 100 monsters and 400 traps.
+
+The future of the world lies in the hands of an elite
+
+squadron of men. YOU are the leader of the Time
+
+Warriors. Can you save the earth from the evil
+
+The message is simple: co-operate ordiel
+
+It's double fun and double trouble all the way in 
+Captain Fizz, the most exciting simultaneous two- 
+player game you and a friendare ever likely toplay. 
+It's a whole new world of split-screen, high-speed 
+action, as both of you take on the nasty Blaster- 
+Trons infesting the planet Icarus.
+
+Yup, it's a tough missionalright, butyou mightjust 
+win out with the right blend of co-operation, 
+courage, laser-hot reflexes, tactical sense. . . and 
+brains. The action Is fast and furious in Captain 
+Fizz, but if you can't work outthe right tactics you'll 
+both be dead meat.
+
+Sick of silly old soccer ? Tired of pathetic pinball? Then you 
+need a dose of Ballistix - the fastest, wackiest, toughest ball 
+game yet to appear on a computer. Ballistix just explodes with 
+excitement, puzzles and an amazing 1 30 different screens of 
+frenetic action.
+
+The aim of the game is simple: score more goals than your 
+opponent to win the match. Doing it is a different matter as 
+splitters fill the screen with dozens of balls, tunnels hide them 
+from view, bumpers bounce balls all over the show, fiendish 
+red arrows speed them up to almost Impossible velocity, 
+magnets pull them away from your control, and much, much 
+more.
+
+His army of undead have stolen an awesome 
+weapon of destruction, a War Machine.
+
+As leader of the ultimate battle fighters, your 
+quest is to invade BAAL's domain, fighting off his 
+monstrous demonic beasts to retrieve the War 
+Machine . . . but . . . you must kill BAAL in the 
+process.
+
+Can you succeed? There is no option . . . the 
+alternative is literally 'Hell on Earth'.
+
+There are 22 levels of savage and relentless action 
+to battle through before you reach your objective, 
+the central computer that's causing the evil 
+infestation. You'll never get there, though, unless 
+you put your heads together and co-operate; your 
+buddy can't do it on his own, and neither can you. 
+This is one program where even the easy games 
+are hard. So remember — united you stand, but 
+divided you fall. . .
+
+Warning: this game isimpossibletobeatonyour 
+own.
+
+Two joysticks required for two-player game. 
+Screen shots taken from the Atari ST version 
+A VAILABLE NOW ON THE PSYCLAPSE LABEL
+
+Two joysticks required for two-player game 
+Screen Shots are from the Amiga version
+
+Warning: Although 'The Scorpion’s 
+Tale" is a warm and comfortable 
+tavern of the mind with a nice cozy 
+lire of vibrant images, our resident 
+storyteller conjures up illuminating 
+hints about games. If the gentle 
+reader eschews hints, let him beware!
+
+Well, here we are, barrelling 
+through spring into summer, 
+the time when a grue’s fancy 
+turns to... hmm... maybe it’s best 
+not to go into that. Fred is 
+hyper enough these days (grin).
+
+Anyway, have a seat, a cool 
+drink (psst, Fred! Wake up! Cus- 
+tomers!) and we’ll talk about his- 
+tory: what was, what might 
+have been, and what could be.
+
+Guardians of Infinity: To 
+Saue Kennedy is billed as an "in- 
+teractive strategy text adven- 
+ture," but this is not by any 
+means your standard adventure 
+game. The only one I can think of that 
+comes close is Infocom’s old 
+Suspended, but the resemblance is super- 
+ficial at best.
+
+The action is handled entirely through 
+conversations. There is, with a couple of 
+exceptions, no object gathering and no 
+puzzle-solving in the usual sense. After 
+years of playing standard adventure 
+games, this one takes a little getting used 
+to.
+
+The basic premise is that John F. Ken- 
+nedy should not have been assassinated 
+in Dallas on November 22nd, 1 963. His 
+death was a forced event, something 
+never meant to happen in the normal 
+flow of history. This diverting of the true 
+time line causes "chronal abnormalities" 
+to occur and the very fabric of time itself 
+begins to unravel.
+
+By the year 2087, the problem has 
+reached epic proportions, and the exist- 
+ence of all reality is in danger of collaps- 
+ing and vanishing. Dr. Alan Cooper, a bril- 
+liant scientist, has traced the problem to 
+the assassination in Dallas. With a dedi- 
+cated band of five people, including his 
+daughter. Cooper steals a time machine. 
+His hope is to go back in time and 
+prevent the murder from taking place, 
+thus restoring history to its proper se- 
+quence and putting an end to the 
+chronal abnormalities.
+
+The game begins with the time 
+machine appearing outside Fort Worth 
+one week before the assassination. The 
+player takes the role of Alan Cooper. 
+Cooper does not leave the time sphere at 
+all, except in the end game (if you’re 
+lucky enough to reach it). His function is 
+essentially managerial; he tells the agents 
+where to go and whom to see.
+
+This is the basic feature of Guardians:
+
+interviews with prominent politicians and 
+officiEils of the government, all of whom 
+are (or were) actual people of the time. 
+Cooper’s goal is to obtain a private inter- 
+view with JFK and convince him not to 
+take the motorcade through Dallas. Since 
+it isn’t, of course, possible to just saunter 
+into the White House and see the presi-
+
+dent, Cooper must "go through chan- 
+nels." Hence, the interviews.
+
+Your agents always want to know 
+whether or not to tell the interviewee that 
+they are from the future. This is a delicate 
+point. Unless the agent can provide 
+some sort of definitive proof, it is usually 
+best to say, "No." They will be getting 
+into enough trouble as it is.
+
+Every so often, the agents report back 
+on their success or failure in carrying out 
+their assignments. A particular person 
+may have been unavailable. In that case, 
+your agent asks what you want him (or 
+her) to do next. You can give them a new 
+assignment, tell them to wait and call 
+back at a certain time, or recall them to 
+the time sphere.
+
+On the other hand, your agent may 
+have been fortunate enough to see the 
+subject. At these times, the agent rep>orts 
+back on how things went and will tell you 
+if an appointment has been made with 
+someone higher up in the chain of com- 
+mand. When this happens, the agent al- 
+ways asks if he or she should keep the ap- 
+pointment. Some appointments are bet- 
+ter left unkept.
+
+Those are the essentials of game play. 
+However, before you boot up, sit down 
+and go through the docs thoroughly, 
+especially the spiral-bound manual. The 
+manual, an amazing achievement in dedi-
+
+cated research, is absolutely vital to suc- 
+cessful completion of the game.
+
+It contains tips on playing the game, 
+dossiers of your agents, a day-by-day 
+itinereuy of Kennedy’s last week, 
+schedules of over 1 00 real-life people for 
+that week, as well as several pages in the 
+back that are chock full of all 
+sorts of interesting (and oc- 
+casionally very personal) infor- 
+mation on some of these 
+people. This is the information 
+that your agents use to prove 
+they are from the future.
+
+Once you’ve gone through 
+the manual a few times, you're 
+ready to plan out your strategy. 
+Since the really top people are 
+not directly accessible, you have 
+to decide which of the "lower 
+echelon" to send your agents to 
+visit.
+
+This is where you need to have a lot of 
+patience. Not all agents work out with all 
+the politicians and much of the game is 
+played through trial and error. If you find 
+that, for instance, Alex, doesn’t get 
+anywhere with a particular person, try 
+someone else.
+
+Earlier, I mentioned pitfalls and there 
+are quite a few in the game. For one 
+thing, some of the people visited will be, 
+to say the least, highly suspicious of how 
+your agents came by their information on 
+the assassination plot. Your agent could 
+head to an interview and find himself (or 
+herself) arrested. Any time this happens, 
+the game is over, since none of the time 
+travellers can stay in 1 963 beyond mid- 
+night of the 22nd.
+
+Another danger is the Highfather (read 
+the novelette that comes with the game 
+to find out more about him). A total 
+maniac, it was he who arranged the as- 
+sassination, knowing full well what would 
+happen because of it. He has agents in 
+this time period who are working to stop 
+your agents, making life more difficult all 
+around.
+
+The minions of the Highfather \wll do 
+what they can to foil your efforts. They 
+may kill your agents or make anonymous 
+phone calls that get them into trouble.
+
+TTie only thing you can do cibout these 
+agents is avoid them. Generally, if you 
+find an interview (or attempted interview) 
+is interfered with by a Highfather agent, it 
+means that that section of the game is a 
+dead end. Give it up and try another 
+route. The same is true of any interview 
+that leads to the arrest of any of your 
+agents. So, be careful out there!
+
+There are some people you will never 
+get to see. For instance, anyone out of
+
+Guardians 
+of Infinity
+
+As Told By Scorpia
+
+Y 'bu lost the passive line of bearing almost three
+
+minutes eigo when you ordered the Los Angeles below 
+the thermal layer and increased speed. The sommrmin 
+sits hunched over his console to your right, watching the 
+world around the thin pressure hull with his ears. The air
+
+in the compart- 
+ment is flat and 
+compressed with 
+palatable ten- 
+sion, an odor the 
+air scrubbers can- 
+not eratse despite 
+the length of the 
+patrol. Feeling 
+the time is right, 
+you order the en- 
+gine to stop and 
+commence a 
+slight up bubble 
+drift to periscope 
+depth.
+
+"Very well," you 
+reply, feeling sud- 
+denly naked 
+without the 
+temperature in- 
+version which 
+masked your 
+high speed ap- 
+proach. The cant
+
+of the deck begins to diminish as you 
+approach the ordered depth and your 
+gaze is fixed upon the sonarman, once 
+more. He sits treinsfixed by sound, his 
+eyes vacant and useless for his chosen 
+profession. Suddenly, his fingers begin 
+to fly across the signal analyzer.
+
+"Cciptain, we've still got the contact . . 
+discrete frequencies indicate possible Slava Cruiser!"
+
+"Up scope," you order. As the scope breaks the surface, 
+you do a quick 360 degree scan, lingering but an extra 
+second on your chosen victim.
+
+"negative! This will be a passive attack . . . call range at 
+6.5 nautical miles . . . fire when ready."
+
+The seconds seem an eternity until the boat shudders with 
+a faint whoosh, the hunter loosing the arrow. Almost imme-
+
+diately, the sonarman turns to you with widened eyes, his 
+ears seeing more than he wishes.
+
+Before you can react, the boat rocks violently as the first 
+torpedo rips through the hull into the reactor compartment. 
+The blast knocks you from your feet, your head striking the 
+comer of the plot table as you fall. The hunter has become 
+the hunted, the cycle is complete.
+
+Electronic Arts’ latest offering, 688 Attack Sub, places 
+players in the role of Commanding Officer on either a Los 
+Angeles class or a Soviet Alfa class submarine. As an un- 
+natural predator of the deep, your mission is to support state 
+policy objectives in whatever manner dictated by higher 
+authority. The specific tasks {performed range from 
+peacetime training missions, through cold and hot war opera- 
+tions, to a long range cruise missile strike into the heart of 
+Mother Russia! Each mission offers players unique and chal- 
+lenging game play and some contain very nasty surprises 
+that just might leave your jaw agape. Have you ever played a 
+computer game that made you sweat? If you are a jaded 
+player who thinks such a thing impossible, be forewarned, 
+688 will open your pores!
+
+Starting Patrol
+
+The game’s interface is icon-driven, easy to master, and 
+contains on-screen help functions. The icons themselves are 
+the various control consoles within the submarine and they 
+are mainipulated by moving an arrow around the screen with 
+either the keyboard or a mouse. Function keys also allow 
+you to rapidly move between menus without having to 
+return to the main screen each time.
+
+The game’s graphics range from above average in Her- 
+cules or CQA to spectacular in EGA and VGA. The area 
+where the differences are most apparent is the bottom con- 
+tour imaging option provided when commanding the Los An- 
+geles class submarine. This high frequency, short range 
+sonar allows players to see the ocean terrain in proximity to 
+their submarine in a very realistic 3-D display. Aside from the 
+obvious advantage of avoiding bottoming out (a very real 
+danger) when operating near the ocean floor, this sonar also 
+allows 688 skippers to utilize the topography to their ad- 
+vcintage. Every shelf, ridge, fXDcket, and chasm is portrayed 
+in vivid detail. This is very much a game of hide and seek.
+
+Other fine graphics include: detailed representations of the 
+surface and air platforms encountered, the ability to watch 
+cruise missiles break the surface and lock onto their targets, 
+and extremely satisfying explosions (unless they happen to 
+occur on ships you are supposed to be protecting, of 
+course). When you issue orders, a digitized picture of one of 
+several crew members respxsnds to your commands. What’s 
+more, the crew members even look like you would expect 
+them to. Additionally, the Soviet Alfa’s controls are marked
+
+in a pseudo-cyrillic script. Details are evident throughout and 
+yield the impression that this game was a labor of love for 
+the designer.
+
+Target Rich Environment
+
+Each mission varies significantly from the others, both with 
+regard to the mission objectives and the classes of enemies 
+encountered. Although players may only command the two 
+aforementioned classes of submarines, they may encounter 
+numerous other types, including diesel boats (noisy when 
+snorkeling, very quiet when on batteries), ballistic missile sub- 
+marines, cruise missile submarines (which Ccin wreck havoc 
+upon surface groups), and the infamous Akula class. The lat- 
+ter can do it all faster, deep>er, and more quietly than the Los 
+Angeles you command. Put that in your torpedo tube and 
+jettison it.
+
+Although it is possible to start playing the game without 
+reading the entire manual (76 pgs.), the complexity of the 
+situations you encounter will force you to read it soon 
+enough. Once you have done so, however, and played one 
+or two of the multi-threat scenarios, only minimal reference 
+back to the manual is required.
+
+At the completion of each mission you are rewarded with 
+some well-deserved shore leave, if you survived and ac- 
+complished the objectives delineated in the pre-brief. If you 
+escajjed destruction but could not complete the mission, 
+your Admiral will walk away with a substantial section of your 
+butt in his teeth. Worse yet, if you happen to be lost at sea, 
+a very chilling rendition of the Navy’s death notification is 
+shown laying on a desk.
+
+Once you become proficient at the scenarios, it will be time 
+to make the challenge even more realistic. Electronic Arts 
+anticipated this need by allowing players the option of head- 
+to-head modem combat. When utilizing this option, players 
+may complete one of the standard scenarios or define their 
+own mission objectives. Also, during the course of a game, 
+or at the end, players may communicate with each other by 
+transmitting messages from their respective radio rooms.
+
+The manual contains only sparse data on successful sub- 
+marine tactics and you must tailor the basics to each unique 
+situation you encounter. Without compromising some things 
+which are best learned through experience, some good 
+general guidance follows.
+
+Always know how many thermal layers exist and at what 
+depths.
+
+Make frequent course, speed, and depth changes to com- 
+plicate enemy targeting efforts.
+
+Utilize your towed array for gaining initial contact and estab- 
+lishing the intended movements of your targets. It should be 
+retrieved prior to making an attack approach, as it will slow 
+you considerably should you be fired upon with it streamed.
+
+You will lose contacts while turning with the array streamed 
+because of its instability. Don’t worry, they will still be there 
+when you steady on a new heading.
+
+Remain aware of your baffles and periodically clear them by 
+turning back suddenly along your previous course.
+
+In peacetime situations, utilize noisemakers only as a last 
+resort in evading your pursuers. The enemy is a nervous
+
+crew who may interpret the sound as a torpedo attack 
+directed at them.
+
+(Warning: The following section contains specific hints 
+on game play. Readers who prefer a more general brief- 
+ing should avoid this section.)
+
+Mission briefings will only tell you what your intelligence 
+knows. Every mission 
+has little surprises that 
+you won’t discover 
+until they happen to 
+you. Here are a 
+couple of examples.
+
+In "Torpex ’89," there 
+is a Soviet Alfa laying 
+quietly on the bottom 
+to observe the exer- 
+cise. He may be 
+chased off if you head 
+directly at him and 
+ping him hard a 
+couple of times. In 
+the "Goulash" 
+scenario, you are 
+guarding a group of 
+merchants from two 
+Soviet surface ships 
+when, suddenly and 
+without warning, a 
+flight of Backfire bom- 
+bers arrives and 
+decimates your 
+group. "Dirty Pool!" 
+you scream, since 
+your submarine ob- 
+viously cannot attack 
+aircraft. The key here is to engage the Soviet ships to the 
+northeast before they discover your group and radio the loca- 
+tion to the bomber group. Clever, but nasty when you ex- 
+fDerience it the first time. Such twists as these make the 
+game intensely enjoyable and there are quite a few of them.
+
+688 is advertised as a simulation. In a market replete with 
+very accurate aircraft simulators, the use of this term for 688 
+is misleading. The primary rationale behind this assessment 
+involves the excessive amounts of damage you can sustain 
+and still continue to function (i.e. six hits to sink as opposed 
+to two for your enemies). Other considerations include the 
+ease of targeting (although merchants and biological targets 
+are added for confusion), the limitation of all torpedoes to a 
+range of ten nautical miles, and the significant simplification 
+of almost all aspects of submarine warfare. Having said that, 
+it is important to note that the absence of these items does 
+absolutely nothing to detract from exciting game play, they 
+only detract from the ability to call 688 a simulator. In fact, 
+the designers are aware of the trade offs made and their ra- 
+tionale was to go for greater speed and excitement in order 
+to make a better game.
+
+688 Attack Sub represents a quantum leap in quality for 
+naval-oriented wargaming. Its’ minor flaws are excusable in 
+light of the game’s tactical challenge, superb graphics, and 
+sheer excitement. It is highly recommended and would be 
+this reviewer’s personal candidate for "Game of the Year."
+
+the country (such as George Ball) is not 
+reachable. Others eire being watched by a 
+Highfather agent who will kill your agent 
+if he or she attempts an interview. For- 
+tunately, there aren’t too many of these 
+(do not ever send anyone to see Lem Bill- 
+ings).
+
+One thing you will have to put up with 
+is a lot of repetitious typing, as well as oc- 
+casional denseness by your agents. For 
+instance, you send Iris to see someone 
+and you want her to say she’s from the fu- 
+ture because you have information you 
+think will convince the person. You have 
+to type in exactly what you want Iris to 
+say, which is usualiy several lines’ worth.
+
+Now, Iris calis back and says she 
+couldn’t see the person because he 
+wasn’t at home. You tell her to try again 
+at a later time. She asks the future ques- 
+tion, you say yes, and end up typing in 
+the same information all over again. 
+Neither she nor any other agent remem- 
+bers this stuff. Considering how many 
+times you will end up restoring the game 
+or starting over from scratch, this can get 
+to be a bit much.
+
+This is also the case with some of the 
+assignments you give your agents. In- 
+stead of just running right off, they may 
+ask you who a person is (in which case 
+you give their official title or relationship 
+to some other person in the game) and 
+why you think it’s important the agent 
+should see him or her. If you don’t tell 
+them what they want to hear, they won’t 
+go to see the person.
+
+You may run into trouble occasionally 
+with explaining why someone is impor- 
+tant to visit. If an agent doesn’t seem to 
+understand what you’re saying, try typing 
+in what the manual has to say about the 
+interviewee. That will pretty much always 
+work (you don’t have to enter everything, 
+only what is reievant, usually a meeting 
+with Kennedy on a certain day).
+
+Watch out when using the notes in the 
+back to prove your agents are from the 
+future, ^me of the information is public 
+knowledge, or facts that could easily be 
+obtained with a little research. These will 
+not help your cause. You are best off
+
+picking out the most personal and 
+private information, and using that.
+
+Do not overlook Bridgette (Cooper’s 
+daughter). While very young (only 19), 
+she can be just as effective as anyone 
+else in some situations, sometimes more 
+so. You have five jDeople to utilize and no 
+one is superfluous.
+
+When to save the game can be a 
+vexing question, since you have, unfor- 
+tunately, only one save position. If you 
+save at the wrong time (such as just after 
+sending someone on an assignment that 
+will lead to arrest or death), you’re stuck, 
+because there is no way that you can call 
+your agents. Once they are out of the 
+time sphere, you must wait for them to 
+check in with you.
+
+TTiis is a major oversight, because there 
+is no way to stop an agent once he or 
+she receives an assignment. Combined 
+with the single save position, it causes a 
+lot of aggravation and re-starting. Multi- 
+ple saves, or a way of contacting agents 
+away from the time machine, should 
+have been implemented in the game.
+
+While there are many people you can 
+visit, it is best to stick to the Washington 
+environment generally. The only way you 
+can win the game is by obtaining an in- 
+terview with Kennedy and this can be 
+done only by going through those who 
+are close to him (after you’ve worked 
+your way up to these people). Kennedy 
+must receive three (count ’em, three) 
+warnings from (different) people who eire 
+close to him before the interview comes 
+about.
+
+When you think you’re about ready to 
+see JFK, make certain you have your in- 
+formation prepared. Kennedy will be skep- 
+tical and you have only fifteen minutes 
+real time to convince him of the truth. 
+This is not the time to be flipping 
+through the manual. Know what you 
+want to say, and say it fast.
+
+Well, 1 see by the old invisible clock on 
+the wall it’s just about that time again. 
+Remember, if you have a question about 
+an adventure game (please folks, adven- 
+tures and role-playing only; I really can’t 
+give help with arcades or war games) you 
+can reach me in the following ways:
+
+A PLAY-BY-M AIL GAME OF BATTLE, INTRIGUE AND DIPLOMACY
+
+WRITE FOR FREE NO OBUGATION SET UP AND RULES.
+
+An interstellar, interactive, 
+role-playing space opera.
+
+There's not another game 
+like it on earth.
+
+BEYOND THE BOUNDARY
+
+DeJa Vu II is a very linear game. Each location a player 
+visits has a limited number of exits. It is possible to backtrack 
+and switch between several locations, however, so lacking 
+the proper information or item that some locations require is 
+not a simple dead end. It is possible to recover by retracing 
+one’s steps.
+
+The program can be copied onto your hard disk, but you 
+will need to insert the original game disk before play can 
+begin. The game runs on any Mac with enough memory, in- 
+cluding the Macintosh II -I- color system. Although Deja Vu 
+had two disks and Deja Vu II only has one, both games 
+seem to be the same size. Those who have seen the game 
+box can be assured that the manual is just as cute as the 
+packaging. In fact, the manual offers several useful hints con- 
+cerning the command windows and how to use them more 
+effectively. The hints could have been slightly more direct 
+and helpful, however.
+
+Deja Vu players will find few changes in Deja Vu II with 
+regard to geime mechanics. In fact, there are even a few old 
+friends like Rudy and Gabby that can be quite helpful. In ad- 
+dition, many of the same old haunts will also figure in the 
+early screens.
+
+For those who didn’t play Dga Vu, the click and drag sys- 
+tem used in the games are quite unique. There are times.
+
+however, when there are just too mciny windows that need 
+opening. After a couple of re-starts, though, players should 
+get more efficient in knowing what to take and what is really 
+needed.
+
+Players can save the game at any point where no direct ac- 
+tion is taking place. For instcince, you cannot save when 
+being confronted by the ever present human gorilla. Stogie.
+
+It is a good idea to make saves when getting off the beaten 
+track. Getting off the track is often fatal.
+
+The chciracters have a tremendous carrying capacity. Beds
+
+and sofas are out, 
+but you can start 
+your own green- 
+house with all the 
+plants you can col- 
+lect. Later choices 
+will have to be 
+made about what 
+is to be carried.
+
+After all, do you 
+really need the two 
+towels from the 
+hotel? What the 
+heck, have some 
+fun!
+
+Also, players 
+should note that 
+dawdling will result 
+in simply running 
+out of time. This is 
+played out by 
+having a nicotine 
+fit with no cigaret- 
+tes, being 
+harassed by Stogie 
+the human gorilla, 
+getting assaulted 
+by a bag lady, and 
+other un- 
+pleasantries.
+
+You can "talk" to people, but they rarely talk back. It is rare 
+to get even one useful bit of information. Should you get 
+said information, your sources will instantly clam up like 
+everyone else.
+
+"Seeirch" everything everywhere. Do zin "Operate" and 
+"Open," as well. There is no telling what you will find: day old 
+pizza to "Consume," dull pencils, hidden keys, . . . whatever.
+
+The sequence of commands is very important. Incorrect se- 
+quences will gain you no results. Even turning on a flash- 
+light can be complicated in the extreme. To whit, "Flashlight- 
+Operate-Flashlight." So, what’s wrong with "Operate Flash- 
+light?" Oh, because you can use it as an ineffective weapon 
+instead. Oh, I see . . . scratch cin hour and a half of this 
+reviewer’s time . . . Grumble!
+
+For those of you who haven’t passed the Deja Vu II school 
+of pencil sharpiening, here is "How Not to Sharpen a Pencil." 
+"Penknife-Open-Penknife-Operate-Pencil." You are then told 
+what a klutz you are and the pencil is now shorter, but not 
+sharp. "Operate-Penknife (Open or Closed)" doesn’t work 
+either. Another hour and haff shot.
+
+I simply must refuse to reveal how long it took me to work 
+out other simple commands. Let’s just say that I would
+
+Seems Like Old Times
+
+Now you can play an electronic version of 
+TSR’s SNIPER!™ war g^me solo or man-to-man 
+against other Sniper players. Right from your 
+computer keyboard
+
+Choose your mission and re-create the ^
+
+unpredictable, explosive flow of World War II
+
+squad leader advancing men 
+through an enemy-held village. — *
+
+All you need to play the SNIPER!™ game 
+K and many other challenging interactive games 
+iJ on CompuServe is a personal computer 
+^ a modem, and a CompuServe membership.
+
+combat in close-quarter, house-to-house 
+. raids or patrols, whether you’re , 
+an unprotected American under 'v 
+German sniper Are or a French N
+
+Or will you, as George Gordon 
+Meade, stop the Army cf Northern 
+Virginia at Gettysburg and fatally 
+turn the war against the 
+Confederacy... ?
+
+The Decisive Battles Game System lets you step into the past and command the armies which fought out 
+these great battles. The simple menu structure which drives the game is so easy to use that you'll be issuing 
+orders like a veteran ten minutes after booting up the disk. You'U have complete control over the computer 
+battlefield when you use the comprehensive wargame construction set, WARPLAN™, and our unique graphics
+
+WARPLAN™ lets you construct original battles of yoixr own design as well as creating endless variations to 
+the historical scenarios. WARPAINT™ gives you complete graphic control over the icon and terrain symbols 
+used in the game. Shapes and colors can be changed at will to produce your own special effects.
+
+Can you, commanding the veterans 
+of Robert E. Lee's Army of Northern 
+Virginia, stop Ulysses S. Grant's 
+Army of the Potomac from capturing 
+Richmond... ?
+
+Or will you, as William T. Sherman, 
+defeat Joe Johnston, destroy 
+Atlanta and march to the sea... ?
+
+Conquer Your 
+Galaxy
+
+Reach for the Stars is our aR- 
+time classic game of space 
+exploration and conquest.
+
+The third edition contains 
+two great games in one; the 
+original Reach for the Stars 
+and an entirely new scenario, 
+with lots of options for 
+advanced play. Its a four- 
+cornered contest for 
+domination of the galaxy and 
+there's only one winner. The 
+computer plays all places not 
+taken by humans and it never 
+gives anyone an even break.
+
+The Battlefront Game System mechanics are so simple 
+to use, you will be issuing orders like a veteran within 
+ten minutes of assuming command. 
+You'll have complete control over the computer 
+battlefield when you use the comprehensive wargame 
+construction set, WarPlan™, and our unique graphics
+
+To win a game of Reach for the Stars you must have 
+explored the galaxy and colonized the choicest portions. 
+You will have expanded your industry, engaged in R&D, 
+and produced a huge navy. This will have been employed 
+in settling disputes with your neighbours. As always, 
+the biggest navy gets to adjust the border.
+
+Whatever your qualifications as a space tyrant. Reach 
+for the Stars is guaranteed to be totally addictive. . .
+
+Under The Ice is a simulation of submarine warfare in 
+the GIGK (Greenland-lceland-CJnited Kingdom) gap 
+during World War 111. The player may choose either 
+NATO or Soviet forces in three scenarios (Ambush, in 
+which a Red Battle Group attacks a NATO SSN [attack 
+submarine] group; Wolfpack, in which a NATO SSN 
+task force has penetrated the Soviet Bastion; Missile 
+Boats, in which NATO must stop the SSBNs [Strategic 
+Missile Submarines] from reaching safety in the poleir ice 
+pack). The player commands his submarines individual- 
+ly, plots moves and executes actions in both reeil eind 
+compressed time. The name of the game is Stealth, 
+Search, Seek and Neutralize.
+
+The documentation serves as an introduction to 
+Under The Ice, but it does not delineate the game play 
+or tactics satisfactorily. A "README" documentation file 
+is included on the disk and is mandatory reading be- 
+cause of modifications to the game system. Do not at- 
+tempt play without thoroughly perusing the documenta- 
+tion file. Game play is mouse-driven and, although a 
+mouse is noted as "optional," utilization of keyboard in- 
+puts is less than satisfactory. This reviewer recommends 
+that a mouse be considered as a requirement for play, 
+as keyboard input is slow and tedious. The manual does 
+succinctly explain the individucd scenarios, however pay 
+attention to the victory conditions described, especi^ly 
+in playing Missile Boats. For example, NATO destruction 
+of SSNs is worthless in the strategic gestalt, and with 
+the action rising to a crescendo of destruction, the 
+player can often forget his initial goal and be sidetrack- 
+ed into "cheap" enemy kills, thereby allowing a Soviet 
+decisive victory when their SSBNs achieve a position of 
+safety where they can launch their missiles against the 
+Americcin Heartland.
+
+The documentation is only sixteen pages long, and at- 
+tempts to explain both game play and the principles of 
+sonar. The notes on sonar principles are interesting, but 
+of insufficient depth to allow a proper comprehension of 
+what is/should be happening. Consider the fact that con- 
+vergence zones play a major role in submarine warfeire, 
+but the documentation never explains their role. In ef- 
+fect, convergence zones are a "skip" effect of sound 
+waves through the ocean. Similar to a pebble thrown 
+into a pond, these zones are widening circles ap- 
+proximately every 23-32 miles apart (dep>ending on sur- 
+face and sub-surface conditions). At the zone, one may 
+"see" the signature of another vessel. However, such sig- 
+natures disappear as the vessel traverses the zone. In 
+terms of tactics, if the signature of a contact should 
+abruptly disappear, such vessel is on a contact course 
+and the proper procedure would be to reverse course 
+until the contact is reachieved. On the other hand, if the 
+signal gradually fades, this means that the vessel is head- 
+ing away, and one cam react accordingly.
+
+The documentation is a start- 
+ing point, but many of the 
+game play mechanics are left to 
+the user to discover. The im-
+
+plementation of sonar techniques ap- 
+p>ears relatively accurate, but attempting 
+to decipher them isn’t an enjoyable ex- 
+perience.
+
+UNDER THE ICE
+
+The graphics are adequate. However, since they rely 
+heavily on windows, puU-down menus and mouse input, 
+it is apparent that Under The Ice was ported from an ST 
+program. The sea location is well-portrayed and zoom 
+features allow in-depth mag- 
+nification of a factor of sixteen.
+
+In addition, convergence zones, 
+grid lines and distance circles (a 
+known-distance measurement) 
+may be toggled on and off.
+
+The submarines themselves 
+are represented by am icon, 
+which may be accessed via key- 
+board/mouse. Also, when a ves- 
+sel is "spotted," the program al- 
+lows one to mark up to sixteen 
+separate locations. This is very 
+useful for determining beairings 
+and contact approaches. How- 
+ever, judicious use should be 
+made of these; too much clutter 
+merely confuses the issue.
+
+Under The Ice is not a "shake out the box and begin 
+play" tyjje of simulation. Accessing information eind 
+projjer utilization of tactics requires both time and ex- 
+perience. Moves are "plotted" on screen, with time of 
+travel and ETA (estimated time of arrival) noted. Often, 
+one will suffer from information overload and a careful 
+analysis of contacts and bearings will be required in 
+order to achieve success. In addition, wolfpack tactics 
+must be utilized. Historically, the Gnited States Navy has 
+never optimized submarine wolfpack operations zind sub- 
+marine commanders work as "lone wolves." However, 
+Soviet methodology reflects lessons learned from the 
+Germcin wolfpacks of World Weir II and the simulation al- 
+lows NATO to operate in a similar fashion. Such opera- 
+tions are a "guesstimate" of future capabilities and may 
+or may not reflect actuality. However, use of multi-boats 
+allows one to accurately fbc and engage an enemy ves- 
+sel. While a single submarine might only be cible to get 
+a bearing on a contact, a piack of three could achieve 
+both range ^d bearing in the same amount of time by 
+triangulating the data received.
+
+S cavengers of the Mutant World is the latest in the 
+wave of post-nuclear-destruction games to come on 
+the market. It is set in a shattered world where cities 
+lie in ruins, monsters roam the outdoors, radiation zones 
+are everywhere, and the few bands of humans left do what
+
+they can to survive. 
+Overall, it’s a pretty grim 
+picture.
+
+One such tribe of 
+humans lives in the 
+ruins of Lau. Each year, 
+they select the best of 
+their young people and 
+send them to forage 
+among the other ruins 
+for anything: food, 
+weapons, armor, tools, 
+parts, etc. This scaveng- 
+ing gives the game its 
+title and is also the 
+major activity of play.
+
+You begin by running 
+a world-creation routine 
+to set up the various 
+ruins, objects, charac- 
+ters, and so forth. Thus, 
+each game is, in one 
+sense, unique: towns 
+and the objects they con- 
+tain will not be the same 
+from world to world, al- 
+though most items can
+
+Scavengers of the
+
+be found somewhere. Otherwise, there 
+isn’t much difference from one game to 
+another.
+
+Once the world has been created, you 
+choose a team of four from a pool of 
+twenty characters. The character sym- 
+bols themselves are fixed, but the
+
+names and attributes of the characters
+
+do differ from world to world. Note that you do not get to 
+"roll up" any characters. You’re stuck with what comes with 
+the world.
+
+Attributes are pretty much standard with one addition, 
+rad points. These rad points determine how much radia- 
+tion a character can absorb before dying of radiation 
+fXDisoning. There’s a lot of radiation out there, in different 
+forms, and a high rad point attribute is important.
+
+The initial team members come with a supply of food 
+and nothing else. It is, therefore, necessary to walk around 
+and explore the interior of Lau to find weapons and armor 
+before going outdoors. Scattered around the interior are a
+
+number of humans. These are the sixteen characters who 
+weren’t chosen for the teeim. Their only importance in sit- 
+ting around is to wait until you invite them into the team 
+to replace a dead or dropped member. Otherwise, you can 
+ignore them.
+
+Expect to have some hostile encounters inside Lau. 
+Remember, it is a ruin, not a safe haven. Hostile creatures 
+roam the interior and you will have to fight them. You are 
+usually safe when you are (CA)mping, however.
+
+Once you’ve found everything there is to find in Lau, it’s 
+time to begin exploring the outdoors. Everything you meet 
+there is hostile. Aside from other Lauans, everyone and 
+everything is out to kill you. So, the rule to follow is: "If it 
+moves, kill it. If it doesn’t move, kill it anyway."
+
+There are two special dangers in the outdoors: rad zones 
+(also found in some ruins) and rad storms. Rad zones 
+show up as areas of red dots; the closer the dots, the 
+more intense the radiation. Since walking over one of 
+these zones reduces rad points, they are best avoided.
+
+Rad storms come along every so often. CJsually one of 
+your party members will sense the approaching storm and 
+give warning. Then, the only thing you can do is run for 
+the nearest ruin and wait for the storm to pass. Being hit 
+by a rad storm is the same as walking over a rad zone, ex- 
+cept that storms vary in intensity and you never know how 
+bad the storm is until it hits.
+
+The game has an auto-mapping feature for the outdoors 
+only. At any time, you can call up the world map to see 
+where you are and where you’ve been. It can point out un- 
+explored areas, and is also helpful for locating ruins when 
+you need to duck in somewhere to avoid a storm.
+
+Exploring ruins is simply a matter of going inside, walk- 
+ing all around, and picking up whatever you can find and 
+carry. There are weight limits defined by strength, so you 
+can’t pick up every single thing. However, you can drop 
+items or trade them 2imong party members if you need to 
+get weight down.
+
+Much of the time, you will be fighting the creatures that 
+inhabit the ruins. Weapons vary from chains and swords to 
+bows and shotguns (the most potent weapon). Armor, 
+oddly enough, is strictly from fantasy games: leather, 
+chain, plate, etc., except for the addition of rad suits. All of 
+these items must be found. They cannot be purchased.
+
+You can usually see an oppxDnent coming toward you, al- 
+though that is not pcirticularly helpful. Almost all types of 
+opponents are faster than you are and they tend to catch 
+up to you sooner or later (the only exceptions are that 
+monsters encountered inside don’t follow you out and the 
+ones encountered outside don’t follow you in).
+
+When combat begins, the scene is a "zoom in" of the ac- 
+tual area you occupy. The party is automatically set up in 
+a diamond shape and there is no way to change the forma- 
+tion before fighting begins. In a neirrow corridor (only three 
+spaces wide), this can be disastrous if a weak party mem- 
+ber happens to be close to the monsters. Monsters, by the 
+way, can come from any direction: front, recir, or side. 
+Those that can fly (there are plenty of them) seem to 
+come from the walls, but that is simply an optical illusion.
+
+Who goes when is determined by the speed attribute. 
+Most of the time, this means the monsters get to go first. 
+On a character’s turn, he or she can move, change direc- 
+tion, equip a new weapxDn (if one is available in the charac- 
+ter’s inventory), or take a swipe at a monster. For non-
+
+projeciite -weapons, Ihis means being up next to an op- 
+ponent. For missile weapons (bows, spears, slings and the 
+like), distance is not a factor, but having a clear path to 
+the target is. If a teammate is in the way, the shot will hit 
+him, not the creature.
+
+It is possible to retreat from combat, as individuals, by 
+moving them off the combat screen. When the last (living) 
+member is off, the screen changes to the normal one and 
+the party as a whole is moved in a random direction away 
+from the scene of combat. TTiis, however, is only a tem- 
+porary respite, since the monsters will continue to chase 
+the group until: (a) the monsters have all been killed; (b) 
+the whole party has been killed; or (c) the party leaves or 
+enters a ruin.
+
+This means that you have to fight everything you come 
+across in order to thoroughly explore any ruin. Smearing 
+monsters provides experience, but you only know when 
+you’ve "gone up a level" by the increase in a character’s 
+rad jxsints and hit points. Physical attributes do not 
+change except by using one of the "teaching machines" 
+that can be found in the ruins. Gsing such a device will 
+raise one of the character’s stats at random. The machines 
+have some dangers: on occasion they will explode, wound- 
+ing whoever tried to use it. At other times, the device is 
+simply "used up" and no longer functions. The number of 
+uses for any given machine is also random.
+
+In general, playing Scavengers is like playing pick-up- 
+sticks in a killer dungeon. There are no puzzles to solve, 
+no one to talk to, no real obstacles to overcome; you simp- 
+ly march around ruins grabbing what you can, when you 
+can, while fighting a never-ending stream of monsters, in- 
+doors and out. Eventually, the monsters become so power- 
+ful that you don’t really have a fair chance of surviving.
+
+Opponents are geared roughly to the level of the group; 
+as the characters become more powerful (relatively speak- 
+ing), so do the monsters. Unfortunately, there comes a 
+time, at around 300-1- hitpoints, where the creatures are 
+just too devastating to survive combat with them. This is 
+particularly the case with monsters that emit radiation, and 
+there are many, far too many, of these.
+
+This radiation causes immediate mutations in characters. 
+Some mutations, such as telekinesis, are beneficial, but 
+the majority are harmful. TTiis is especially the case with 
+the radiation reaction mutation, which reduces a charac- 
+ter’s rad points to 1 . As you might expect, any further 
+radiation this character absorbs will kill him. Rad suits, I 
+found, do not protect against this type of radiation.
+
+Imagine your party running into something like three 
+giant condors which are very, very fast and emit radiation. 
+Each condor will get about 3-4 moves before your party 
+can do anything, even in a non-surprise situation. At least 
+one member of the group will probably be dead before 
+you even have a chance to fight back. Unfortunately, there 
+are not only a plethora of condors, but there are quite a 
+few other monsters that are just as fast and just as deadly.
+
+Adding to the frustration is the fact that there is no way 
+to avoid these creatures, since the game is sending them 
+out based on the level of the group. The only thing you 
+can do is get your team back to Lau and have them drop 
+everything they are carrying. TTien, drop the characters 
+from the team (one at a time) and replace them with the 
+first-level characters that are sitting around. It is difficult to 
+think of a more inane procedure than this for getting 
+through a game.
+
+Even worse. Scavengers features the same sort of "non- 
+save" made infamous in Alternate Reality, the death of 
+any character is immediately written to disk and you have 
+only one save position. If you want to keep your charac- 
+ters going and have real saves, there is orily one thing you 
+can do about it. Save the game, exit to CXDS, and copy 
+the save file to a backup. Then, if something unpleasant 
+happens, you can copy 
+the backup over to the 
+game data file and try 
+again.
+
+Of course, this means 
+re-booting the game 
+after each such save. It 
+also means having to 
+go through the "enter 
+word X from line Y on 
+page Z" routine. You 
+may have trouble with 
+this if you do not have 
+the printed insert of the 
+revised page 1 0.
+
+There is an endgame. The pick-up-sticks eispect is not 
+entirely without purpose. Somewhere in the ruins are 
+plans for one of two items. Locating the plans and parts 
+needed to construct it and then, constructing the device is 
+the real goal of the game. This is actually a nice idea, and 
+makes for a non-violent ending (at least, you don’t have to 
+kill Foozle the evil Mutant King).
+
+Interstel may have attempted the impossible in trying to 
+create a CRPQ with replayability. Unfortunately, the rather 
+limited goal of the game and the lack of a definite plotline 
+works against it. In effect, players end up with a diversion 
+rather than an absorbing adventure. The good idea ends 
+up being torpiedoed by everything that comes before. If 
+one is really looking for a CRPQ, the frustration and ag- 
+gravation just isn’t worth it.
+
+Pay particular at- 
+tention to ocean 
+conditions. Use 
+of ocean layers, 
+weather condi- 
+tions and conver- 
+gence zones 
+have an impor- 
+tant bearing on 
+detection of submarines and the intelligent commander 
+will place emphasis on proper utilization of these factors. 
+The torpedo is the weapon of choice and utilization of 
+proper search techniques will place one in a proper 
+firing position (hopefully, before the enemy reaches a 
+similar state). Playing the Soviet side allows one a dif-
+
+ferent perspective. Generally outnumbering the NATO 
+opponent, one can attrition his way to victory. Again, 
+however, use of coordinated wolfpack information and 
+sonar techniques is the key to victory.
+
+Under The Ice simulates operational submarine war- 
+fare. Not as tactically oriented as Microprose’s Red 
+Storm Rising (soon to be released for the IBM), it puts 
+the user in the position of the commander and execu- 
+tive officer, plotting the vessel dispositions on the map- 
+board. However, the paucity of documentation and the 
+resulting slow learning curve results in a product with 
+appeal to the true submarine buff and not to the 
+general gaming public. CGW
+
+‘NEW RELEASES
+
+THE LATEST TITLES — THE LOWEST PRICES
+
+Q. What do you get when you mix sharp graphics
+
+and sensationai sound with 
+unbeatabie game play?
+
+The mission: Find and destroy the evil 
+Quadraliens who have infested Cybernetic Power Station 
+ASTRA and bring the reactor back under control. Work your 
+way through ASTRA's nineteen chambers with only six droids 
+(each with its own unique feature) to find and destroy the 
+Quadralien Mother Creature. You'll need ingenuity - as well 
+as lasers I - to fight through the aliens and maze-like corridors
+
+puzzle-solving mind, and a quick 
+trigger-finger are all required, so 
+take your time and plan your 
+moves. But you'd better hurry - the 
+temperature's rising toward a 
+meltdown of cosmic proportions!
+
+The equipment: The new top secret 
+fighter, codename STARGOOSE, packed to the hilt with every 
+weapon imaginable. The assignment: Steal the power crystals 
+from the eight cities on the planet NOM. But watch out! The 
+rolling landscape is covered with machine gun nests, laser pill 
+boxes, automatic rocket launchers, and pre-programmed robot 
+attack vehicles. Fuel and ammo will go like crazy, so be ready to 
+steal more from the storage tunnels^^
+
+under the cities. Absorb yourself in 
+spectacular 3D graphics, as you 
+climb, dive, dodge and twist your way 
+along the alien landscape. The aliens 
+await your attack. Come back with 
+the jewels or don't come back at all!
+
+ANCIENT 
+BATTLES
+
+Y ^ou feel the flanks of your mount shudder under the 
+barded armor as the cold north wind sweeps along 
+the ridge where your Huns have gathered. The Roman 
+legions are formed in squat, menacing squares to your 
+front in the valley below. The stalemate has continued for 
+two hours since daybreak, despite feints designed to force
+
+the Roman leader, 
+Aetius, to commit to 
+a course of action. 
+You now realize that 
+he is far too wise to 
+cissault uphill as you 
+had originally hoped. 
+Continued inactivity 
+will only result in the 
+demoralization of 
+your troops, so your 
+decision is clear. Lift- 
+ing your standard 
+above your head, a 
+sudden hush falls 
+upon the ridge line, 
+pierced only by the 
+short, crisp snorts of 
+the horses. As your 
+arm sweeps 
+downward, the eeuth 
+explodes under the 
+thunder of a 
+thousand hoof falls. 
+You are filled with 
+sadness and Joy as 
+your brothers go forth to death 
+and glory.
+
+As the first product in Case 
+Computer Simulations’ En- 
+cyclopedia of War series, Ancient 
+Battles (AB) was a risky gambit 
+for the British firm because of its 
+subject matter. After all, it is a pretty safe assumption that 
+you could hold a world-wide convention of ancient history 
+buffs at a Holiday Inn in Skokie, Illinois and still have room 
+for a Shriners’ banquet. Fortunately for CCS and wargamers 
+alike, you do not have to be an ancient history buff to enjoy 
+this game.
+
+Ancient Battles
+
+All of the major armies and weapon types of antiquity, from 
+Alexander’s Macedonian Hypaspists to Julius Caesar’s 
+Legions, are represented in the game. The broad range of in- 
+fantry and cavalry types available provides a diversity in game 
+play that remains one of the major strengths of AB. Addition- 
+ally, each of these unit types employed different strategies for 
+success against each of their opponents. Consequently, 
+since the game is a tactical level simulation, it is possible for 
+you to experiment with a multitude of approaches rather
+
+than methodically recreating the actuail events of a particular 
+battle.
+
+A Cohort Is More 
+Than A Partner In Crime
+
+Before addressing the finer p>oints of the game, it should 
+be noted that AB is not simply fun, it has educational value 
+as well! (Groan! Shudder! You game purists are all alike!) 
+Nevertheless, AB does not set out with the purpose of 
+educating players on the finer points of ancient tactics, it 
+simply allows the players to absorb these points through ex- 
+perience. It is impxassible to play the game without gaining 
+an appreciation of the problems faced by the great generals 
+of antiquity, as well as the tactical changes that occurred as 
+a result of new formations and weaponry. Barbarian skir- 
+mishers, Phalanxes, Legions, and Cohorts (a later reorganiza- 
+tion of the original Roman Legions that consisted primarily 
+of Heavy Infantry) are depicted in conjunction with chariots, 
+archers, elephants, and conventional cavalry to round out 
+the diversity inherent in warfare throughout the ancient world.
+
+AB comes with five pre-generated scenarios. The first of 
+these is the Battle of the River Hydaspes. This is the site 
+where Alexander the Great soundly defeated the Indian army 
+in 326 B.C. by utilizing combined arms tactics. The second 
+scenario is the Battle of Zama (202 B.C.), where Hannibal’s 
+Carthaginian army was enveloped from the rear by the 
+Roman forces under the command of Scipio. A similar plight 
+befell Philip of Macedonia in the Battle of Cynocephalae (197 
+B.C.), the third scenario. The Battle of Pharsalus (44 B.C.) is 
+portrayed as illustrative of the importance of maintaining a 
+strategic reserve (the source of Caesar’s victory over Pompey 
+in spite of being grossly outnumbered). Finally, one of the 
+largest battles of antiquity was the Battle of Chalons in A.D.
+
+451 . Although the historical battle was inconclusive, this 
+scenario provides the best presentation of infantry vs. cavalry 
+tactics among the group and should test the mettle of even 
+the best armchair generals.
+
+Within each of these scenarios, the player has the option of 
+altering the length of the battle, the level of visibility, and 
+whether the forces will use normal or free deployment. The 
+number of players may also be altered once a game is in 
+progress, a very handy feature that this reviewer would like to 
+see included in all strategy wargames. Replayability is also en- 
+hanced by the presence of a powerful map editor and 
+scenario builder.
+
+Once you have the game up and running, you will find it 
+to be guided by a very user friendly menu system. After you 
+have either selected a scenario or designed one of your own, 
+you must determine whether each side will be controlled by 
+Human, Computer, or Shared command. The option for 
+shared command allows a player to control only those forces 
+directly assigned to the commanding general of a given side 
+while the computer controls eill of the subordinate generals 
+in accordance with the deployment plan decided by the 
+human. CIse of this option precludes total control of all one’s 
+forces, but provides a more realistic command simulation.
+
+The sequence of play for each turn of a battle is completed 
+in the following manner:
+
+• Computer checks which units are visible to each side.
+
+...to world class chess like you've never seen before! 
+With the strongest chess program (as proven in 
+matched head-to-head competition) and the best 3D 
+graphics, SARGON 4 is computer chess at its finest. 
+The novice levels, with hints and special teaching 
+features, are ideal for the beginner, while the higher 
+levels can challenge - and beat - a master. All the 
+standard features are there for either 2D or 3D play, 
+plus extras like the Piece Sculptor for customized 
+sets (Mac), Notepad for game annotations, and 
+Mood files (IBM) that personalize the graphics and 
+menus. Find out why over a quarter of a million 
+chess fans have already made the Sargon choice.
+
+and I challenge YOU
+
+• Players give orders to units.
+
+• Computer carries out the orders of both sides.
+
+• Computer adjudicates missile fire.
+
+• Computer calculates effects of hand-to-hand combat.
+
+• Computer checks morale of all units.
+
+• Players are shown which units rout or must retreat.
+
+• Gnits are given another chance to complete their orders.
+
+A Point system 
+based upon the 
+number and 
+strength of units 
+remaining on 
+the battlefield is 
+utilized to deter- 
+mine the victor 
+and status 
+reports of a 
+battle’s progress 
+may either be 
+called up on the 
+screen or 
+dumped to a 
+printer at the 
+player's discretion.
+
+Tactics, Too! (Tips on Playing Well)
+
+Always use the "Follow" command to preserve the integrity 
+of your infantry lines. This should be ordered, even though it 
+may be difficult over rough, uneven terrain. Further, strive to 
+outflank the lines of your enemy while precluding him from 
+doing the saime. Also, do not squander your cavalry on fruit- 
+less frontal assaults on massed infantry, these units are 
+much more effective at harassment and flanking maneuvers.
+
+In addition, remember that your generals are valuable as- 
+sets that are best employed by using their mobility to inter- 
+cede at key p>oints of the battle, this can make the difference 
+between victory and defeat. Finally, if you really want to 
+excel, go to your public library and check out a good book 
+on ancient tactics. The hammer and anvil maneuver utilized 
+by Philip of Macedon, for instance, really works.
+
+Parade Rest (Conclusions)
+
+Ancient Battles is an enjoyable game that will continue to 
+challenge players long after other games have started to 
+gather dust on the shelf. The subject matter is a refreshing 
+change of pace for experienced wargamers, but remains 
+basic enough for budding enthusiasts to master. Flopefully, 
+CCS will continue this series with a treatment of ancient 
+naval warfare or a solid look at the medieval world. One 
+thing is certain, however, AB is capable of keeping players 
+busy until a sequel is released. CGW
+
+Having a hard time getting enough 
+players together for your favorite role play- 
+ing or boardgame? Eliminate this problem 
+by Joining the world of play-by-mail gaming.
+
+Subscribe to PAPER MAYHEM and 
+discover the world of play-by-mail (PBM) 
+gaming. Virtually every fcicet of PBM gam- 
+ing is covered by PAPER MAYHEM; Fan- 
+tasy, science fiction, historical, and sports. 
+Each bimonthly issue brings you the latest 
+on various PBM games in the forms of 
+reviews and articles.
+
+Also in PAPER MAYHEM, you learn 
+about what the PBM companies are doing 
+by reading our Gameline section. Plus, in 
+our PBM Activity Corner section, you can 
+see what is happening in the current PBM 
+games that are running.
+
+PAPER MAYHEM has been publishing 
+news about the PBM games and com- 
+panies since 1983. We have improved cind 
+expanded to keep up with this ever popular 
+activity of PBM gaming.
+
+So why delay and miss out on all the fun? 
+Read PAPER MAYHEM ar)d take advan- 
+tage of PBM gaming.
+
+the widest selection of computer 
+game software anywhere!
+
+It's the hottest story 
+in London and you've 
+just been scooped! 
+Your editor is furious 
+and your rivals at the 
+Morning Star are gloating. 
+Save your paper - and your 
+job - by solving the murder 
+and scooping the Star!
+
+The Scoop is big. ..over 80 
+locations in and around London. 
+But it's not too big to play. The 
+obvious-to-use menus let you 
+question suspects, eavesdrop on 
+conversations, search rooms, gather 
+evidence, and do it all rapidly and easily, 
+with no cumbersome typing of words or 
+sentences. You'll meet over 30 animated 
+characters, who move around London on 
+their own, react to what you do and say, even 
+lie and conceal evidence. And remember... 
+one of them has killed once and could kill again 
+to get rid of a troublesome reporter!
+
+Based on the murder mystery 
+by
+
+J.he near future and Iran has 
+closed the Strait of Hormuz. 
+President Bush sends in the 29th 
+Light Division to preserve the 
+West’s vital oil link.
+
+Your mission is to open the 
+Strait, keep it open, and fend off 
+counter attacks from Iranian, and 
+possibly, Soviet forces.
+
+This computer version, 
+programmed by Eric Hyman 
+is the first in a series of board 
+game conversions which will 
+include Tomorrow the World, 
+Decision at Kasserine, and 
+Forward to Richmond. These 
+games will take full advantage 
+of each system’s memory, 
+graphic and sound capabilities.
+
+Chutes And Ladders
+
+HOSTAGE: The player controls a six- 
+pierson strike team, assigned to rescue 
+embassy hostages from a terrorist band. 
+You can access different points of view, 
+shoot out windows, repiel down walls, 
+smash through windows, observe from 
+helicopters, or snipe at the terrorists, just 
+don’t accidentally kill the hostages!
+
+INTERNATIONAL TEAM SPORTS:
+
+Players compete against 31 different 
+countries in five team sports; volleyball, 
+water p>olo, soccer, swimming and track. 
+One or two players can play or coach in 
+this joystick driven action game. As
+
+rather have been playing the game instead. When the major 
+puzzles to solve involve the interface, it gets old quick. If only 
+the manual would have offered a little more assistance.
+
+Linear text games with "Guess The Commands" are right
+
+down on the 
+bottom of 
+my list of 
+boring ways 
+to waste 
+time.
+
+Lengthy ex- 
+perimenta- 
+tion to figure 
+out how to 
+take a taxi 
+somewhere 
+has never 
+been a use- 
+ful, fun, part 
+of any game.
+
+Players who don’t mind the mental gymnastics necessary to 
+accomplish this might really like Deja Vu II.
+
+The first order of business is to acquire funds. Fortunately, 
+you are in a casino. Gnfortunately, the games here are 
+tough and it happens to be the only casino in this version of 
+Vegas. Here, the lucky quarter sometimes works. If that fails, 
+though, you can always look for an old friend. As it says in 
+the manual, don't get greedy. It also helps to have a fast 
+hand on the mouse in order to shovel chips quickly into 
+your pockets.
+
+The next order of business is to get home. In fact, this is 
+really the only thing you can do. Avoid wandering in the 
+desert. Vegas may be small, but the desert is big. You’ll find 
+there isn’t much in the train station except trains. Check 
+departure times and run (don’t walk) to the train. Don’t cross 
+the tracks or you’ll get crunched.
+
+Chicago starts off pretty well. You will meet Gabby and 
+then, it’s off to the Bar, the Morgue, or your own apartment. 
+There are really no other choices.
+
+K ids are key to America’s future. And so are computers.
+
+By the year 2010, virtually every job in our nation 
+will require some computing skills. That means preparing 
+all of our youth today to take on technology tomorrow.
+
+Our students’ math and science scores are far below those 
+in other countries. To excel in our high tech times, our 
+kids need to catch on to computers. They’re tools that can 
+inspire them to think more independently. More creatively.
+
+The Computer Learning Foundation is a non-profit 
+organization that’s taking the lead in computer literacy 
+efforts nationwide. We’re bringing together companies, 
+state departments of education, national non-profits and 
+local groups.
+
+Our Computer Learning Month in October is a focus for 
+thousands of community and classroom programs. We’ve 
+involved millions in discovering the benefits of computing,
+
+reviewer made it back to base with severely crippled aircraft 
+on more than one occasion.
+
+One very nice touch to the game is the sequence after the 
+pilot is wounded. If the pilot should be wounded, the B-17 
+will respond sluggishly and the co-pilot must help fly the 
+plane. If the co-pilot is low in aptitude and experience, con- 
+trolling the plane will be difficult. Wise players will pay close 
+attention to the aptitude and experience level of the co-pilot 
+during initial crew selection.
+
+There are some disappointing facets to the game. For ex- 
+ample, when planes are over a target and heavy flak is burst- 
+ing around them, the joystick response is extremely sluggish. 
+This is true even if the pilot is completely healthy and has 
+not been wounded. One must also wonder why a map of 
+potential target areas (such as the one on the back of the 50 
+Mission Crush manual) was not included. It could certainly 
+have been helpful.
+
+Finally, when players are selecting gunners to shoot at the 
+enemy fighters, there is a major problem. Should the player 
+select a gunner that is wounded or out of ammunition, it is 
+not possible to select cinother gunner to fire. That enables 
+the enemy to get a free shot at the player’s B-17, even 
+though another gunner might have had an equal chance to
+
+down the bogey. This seems unrealistic, since any gunner 
+with any kind of shot at the enemy would be bound to have 
+his gun blazing in such a situation.
+
+Overall, First Over Germany is an interesting product. It 
+has adequate graphics and sound, but does not press the 
+limits of any computer’s capabilities. It offers the kinds of ex- 
+citement gamers have come to expect from a simulation, 
+but not the kind of 
+technical flash and 
+visual stimuli one as- 
+sociates with the first 
+person viewpoint. The 
+real value of the pro- 
+gram is in taking on 
+the role of a WWII 
+bomber pilot and ex- 
+periencing his career 
+in a compressed time 
+frame. Perhaps, the 
+empathy engendered 
+toward this leader of 
+men and his respon- 
+sibility for the welfare of his crew is the most salient facet of 
+the experience. Any player that wants to know the human 
+factor of the air war will be interested in this game and those 
+who enjoyed 50 Mission Crush and B-24 will definitely want 
+to play this game. CGW
+
+Join us. We’re here to help you discover the ease and fun 
+of computing.
+
+CHESS: Gnlike most chess programs, 
+this one plays more of a "jailhouse" or 
+"coffeehouse" style of attack game.
+
+HIDDEN AGENDA: The player as- 
+sumes the role of a Central American 
+revolutionary leader who has just come 
+to power. You must appoint a cabinet, 
+bargain, negotiate, compromise, deal 
+with diplomats and journalists, show 
+badges (Badges? We don’t haff to 
+show no stinking badges!) all the while 
+improving the economy, and guiding 
+your country to prosperity, or ruin. An in-
+
+Entertaining and Educational Games 
+Now Cover a Wide Variety of Interests
+
+I gather that there are still computer users out 
+there who don’t use their machines for entertainment, 
+and for them there is no hope. For the rest of us, games 
+are the ideal Christmas gift.
+
+To that end. I’ve compiled a short list of the very 
+best in every genre but arcade games. There is some- 
+thing here for everyone who likes to think, to one de- 
+gree or another.
+
+So here, with every best wish for the season, is my 
+list of all-time greats:
+
+The best games, for me, are those that educate as
+
+they entertain. The historical role-playing games are 
+excellent examples of this, as are two which for the life
+
+of me I cannot classify. They may, however, be the best 
+adult computer games ever devised:
+
+Space Max (Final Frontier, IBM) is a game in which 
+the player manages every aspect of a private-sector 
+project to construct an orbital space station; bring it in 
+on time and within budget or you lose. It’s written by a 
+former NASA expert; it’s used by the Harvard Business 
+School.
+
+Balance of Power (Mindscape, Apple/IBM/Mac) is a 
+towering achievement. You are the president of the 
+United States; your task is to avoid Armageddon for 
+eight years while maintaining the nation’s place in the 
+scheme of things. It’s extremely sophisticated.
+
+THE SIMULATION IS COMPUTER GENERATED. . . 
+THE CHALLENGE IS REAL'
+
+BACK ISSUES ARE 
+AVAILABLE
+
+Cold Rush; Avenger Hunt Results; and more!
+
+...the only game that sends you 
+fabulously detailed maps like 
+this one, showing your fleet's 
+sensor views every turn ...along 
+with clear, complete stats on 
+each starship you design, build, 
+and maneuver Individually using 
+up to 21 different onboard 
+systems. ..plus status 
+reports on Star- 
+bases, probes and 
+asteroids you 
+control I
+
+The Next Empire 
+Is a completely 
+computer-moderated 
+game, over 6 years 
+in the making.
+
+Each universe is 
+a unique, complex 
+gaming environ- 
+ment populated with 21 alien 
+players itching to blow the hulls 
+off anyone who gets in their way!
+
+• fast game (two weeks per turn) or s/ow game 
+(three weeks per turn)
+
+• clear, concise rules; our complexity comes 
+from your gaming freedom
+
+C+, C-, etc.). As always, rate only those games 
+that you have played.
+
+Over the next three issues we will rerate all of 
+the games on our current R.LD. list and a num- 
+ber of other titles as well. Remember that 
+thousands of gamers will be making buying 
+decisions based on the results of these ratings, 
+so help your fellow gamer out and let him 
+know what is a worthy purchase and what is 
+not.
+
+1. What is your age ?
+
+2. What machine(s) do you play games on?
+
+(List all numbers that apply. List the machine 
+you use most often first, the others in decend- 
+ing order of use).
+
+3. How much time do you typically spend play- 
+ing computer games each week?
+
+Be it known to all gentle persons that the above named games have been well 
+spoken of by our readers over a goodly period of time. Therefore they Itave been 
+enshrined in the CGW Hall of Fame as 
+games of renown and worthy of play by all
+
+Conspicuously absent from "The Top 100" are the three new inductees among pure Wargames. The top-rated Action game was "Battlehawks 1942". 
+into the CGW Hall of Fame. This month, we celebrate the secular 
+apotheosis of Interstel’s "Empire," the popular strategy game which won
+
+CGWs 1988 Game of the Year Award. The strategy game finished with The Categories
+
+a 9.97 rating under CGWs new system (7.84 in the old). Also, Strategy (ST): Games that emphasize strategic planning and problem
+
+Microprose’s "Pirates" (CGWs 1988 Action Game of the Year) anchors solving.
+
+in the safe shoals of software stardom as it enters the Hall of Fame with Simulation (SI): Games based on first person perspectives of real world 
+a 9.71 rating in the new poll (7.57 under the previous guidelines) and environments.
+
+"Earl Weaver Baseball" from Electronic Arts enters the Cooperstown of Adventure (AD): Games that allow you to take your alter ego through a
+
+Computer Games with an 8.82 rating (7.31 on the old list and CGWs storyline or series of events.
+
+1987 Game of the Year). Role-Playing Adventures (RP): Adventure games that are based on char-
+
+"Dungeon Master" continues to rank as the highest rated Role Playing acter development (usually involving attributes).
+
+Adventure and "F-19 Stealth Fighter" as the number one rated Simula- Wargames (WG): Simulations of historical or futuristic warfare from a
+
+tion. "King’s Quest IV" became the number one Adventure game. Histori- command perspective.
+
+cal figures loomed large in this rating period as "Genghis Khan" ended Action/Arcade (AC): Computer games that emphasize hand-eye coor-
+
+up as top Strategy Game and "Battles of Hapoleon" ranked number one dination and reflexes.
+
+Battles of Napoleon
+
+Pool of Radiance
+
+Typhoon of Steel
+
+Reach for Stars
+
+Heroes of Lance
+
+Defender of Crown
+
+Guardians of Infinity
+
+Crusade in Europe
+
+Stealth Mission
+
+Seven Cities of Gold
+
+Balance of Power
+
+and play a game that's one 
+vigorous workout.
+
+Each time you play HuLsrAR, 
+your character will stumble 
+upon a quest. To fulfill this 
+mission, your hero must 
+engage in different exercises, 
+but nothing quite as simple as 
+weight-lifting.
+
+For honing 
+combat skills.
+
+Every game inside HiasrAR 
+is a different experience; The 
+quest and options avaiiable 
+will change each time to suit 
+your character's specialty 
+(thief, mage, cleric or fighter).
+
+When you're done with
+
+Hillsfar, your 
+character will 
+emerge with
+
+more potent skills and a wealth 
+of experience that will serve 
+you in good stead in our AD&D 
+computer role-playing games.
+
+The Forgotten Realms 
+is no place for wimps.
+
+To survive our AD&D‘ 
+computer role-playing 
+games, you need charac- 
+ters that are smart, 
+strong, fast and exper- 
+ienced. These kind of heroes 
+don't just grow on trees.
+
+You get them by having 
+your characters go through 
+some serious training.
+
+Send them to Uillsrar, a 
+magical city in the foroottem 
+realms" game world.
+
+Transfer any character from 
+Fool of Radiauce into FIillsfar 
+(or create one from scratch).
+
+there's fighting in the arena 
+against ill-tempered ores or 
+raging minotaurs like the one 
+you see above (which inciden- 
+taily is an actual IBM* screen 
+display). Other activities 
+include maze-running, lock- 
+picking, archery, and horse- 
+back-riding.
+
+Fast-paced, exciting 
+combat demands the 
+use of all your wits 
+and endurance to best 
+a world teeming with 
+assassins, wizards 
+and monsters. Expe- 
+rience captivating graphics of an unprecedented cal- 
+ibre. Relentless opponents will hone your combat 
+skills to a razor's edge. A simple yet powerful menu 
+and icon interface provides effortless interaction with 
+the world and its people, while the incredibly smooth
+
+animation 
+presents a 
+continuous 
+panorama of 
+action and 
+adventure.
+
+• Stunning graphics and animation 
+• Fast-paced combat action 
+Dynamic conversations 
+Compelling plot
+
+Fantasy 
+role- 
+playing 
+at its best!
+
+Astonishing realism 
+is yours through 
+scores of unique char- 
+acters and sophisti- 
+cated conversations. 
+Immerse yourself in 
+the sights and sounds 
+of an ancient world embroiled in turmoil — the disap- 
+pearance of the king and his young 
+son — the struggle 
+for control of the 
+realm. The stakes 
+are high; your role 
+as the hero-for-hire 
+requires all the cour- 
+age and savvy you 
+can muster. Your 
+quest for truth will 
+teach you much of 
+the distinction be- 
+tween appearances 
+and reality. Magic 
+and intrigue com- 
+bined with finely 
+crafted game-play 
+bring you the best 
+of fantasy in...
+
+Screens 
+shown 
+are for the 
+Commodore.
+

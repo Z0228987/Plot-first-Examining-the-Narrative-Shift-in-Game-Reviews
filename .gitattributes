@@ -1,0 +1,11 @@
+*.text filter=lfs diff=lfs merge=lfs -text
+*.csv filter=lfs diff=lfs merge=lfs -text
+cgw_text_crawled filter=lfs diff=lfs merge=lfs -text
+outputs filter=lfs diff=lfs merge=lfs -text
+data filter=lfs diff=lfs merge=lfs -text
+keywords filter=lfs diff=lfs merge=lfs -text
+filtered_reviews filter=lfs diff=lfs merge=lfs -text
+src filter=lfs diff=lfs merge=lfs -text
+analysis filter=lfs diff=lfs merge=lfs -text
+src/results/checkpoint-189/model.safetensors filter=lfs diff=lfs merge=lfs -text
+src/results/checkpoint-189/optimizer.pt filter=lfs diff=lfs merge=lfs -text

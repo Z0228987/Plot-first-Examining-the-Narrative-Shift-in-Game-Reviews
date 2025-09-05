@@ -1,0 +1,4607 @@
+Now we are proud to present 
+its sequel — GALACTIC 
+ADVENTURES.- More than a game 
+of tactical battles, it is a full-fledged 
+science-fiction, role-playing adventure 
+strategy simulation. Jt starts out by taking 
+you to a space port of an alien pla'net. As a 
+' stranger in a strange land, you must go into the 
+, Streets to get corribat experience. And what 
+better way- than by getting into a few fights? "/ou 
+must also learn assorted Advanced Skills' (such as 
+Noetic' Logic, Linguistics, Star Piloting, Lockpick- 
+ing), earn some money and recruit fellow 
+adventurers to join you. Only then can you 
+hope to survive off-worldly forays and even- 
+.tually achieye the title of Independent '* 
+Adventurer.
+
+To embark on an adventure, you must apply 
+to one of four guilds; each stressing different 
+Advanced Skills. All of them will send you to 
+different worlds, where who-knows-what 
+’ awaits you. '/ou may find nothing or you may find 
+treasures. Then again, there may be monstrous 
+creatures just dying to kill, maim or capture your 
+team. If between fleeing and fighting, you choose 
+the latter, you’ll get a complete strategy game of
+
+Unlike other adventur j gamqs, this one doesn't 
+just use a bunch of text to describe the action. 
+Instead, screenfuls of Hi-Res color graphics 
+vividly depict all the different uaearthly battle- 
+. • grounds, the warriors and
+
+Aside from all the 
+adventures already prepared 
+by' our designer, you can 
+create ypur very own — ones 
+that are as long and intricate as you 
+like. You can even store all of them on 
+disk for future play.
+
+f * But before you can start 
+on any of these Galactic 
+■ Adventures; you've got to 
+• take a little down-to-earth trip
+
+SOME READER COMMENT 9
+
+Game Ratings of the Past 10 Months
+
+Inside the Industry 3
+
+Another bothersome area far me 
+is the sniveiing rivalry between 
+computer enthusiasts. There is the 
+APPLE group, the ATARI group, the 
+TRS-80 group, the PET group, and 
+lord knows what others. Many times i 
+have feit that i am personaiiy being 
+chastised because I happen to own 
+an APPLE ii PLUS, i have nothing 
+against ATARi, TRS-80, or PET owners. 
+Why do they insist upon making 
+snide remarks about the APPLE ii 
+PLUS? For exampie there are three 
+such remarks of chiidish rivairy in the
+
+Thank you for promoting Robot- 
+war activities, it is a game that 
+requires continuing competition 
+with other piayers to be fuiiy 
+appreciated.
+
+Good luck on your 2nd Annual 
+Robotwar tournament.
+
+Games or SoFtware
+
+INSIDE THE INDUSTRY
+
+Last issue we listed almost 400 
+different new game software titles 
+that were released in 1982. Looking 
+at the data provided by the survey 
+forms returned from the computer 
+game publishers, we find some 
+interesting facts,
+
+Out of over 150 computer game 
+software publishers, 81 listed their 
+1982 game releases, 6 were still 
+active but had no new game 
+releases, one was out of business, 
+and one was no longer publishing 
+game software. 69 were sent forms 
+but never replied, despite two 
+separate requests. Of the 81 
+responding, a total of 394 games 
+were produced in 1982 (abouf 5 
+games per company). If we assume 
+that at least 60 of the non- 
+responding companies also had 
+game releases last year, that would 
+bring the total number of computer 
+software games published in 1982 
+to 6941
+
+A list of the 30 most prolific game 
+software publishers follows. Even 
+when including the games from 
+none-reporfing companies, fhese 
+30 software publishers (20% of the
+
+game manufacturers) account for 
+nearly half of all game releases in 
+1982. In fact, just counting the top 
+ten on the list shows that these firms 
+(7% of fhe industry) account for 
+one-quarter of all 1982 game 
+software releases.
+
+It must be noted that this list does 
+not rank the companies by their 
+size or the number of any one 
+particular game sold. Some of the 
+publishers with only a few game 
+relases in 1982 had tremendously 
+successful titles. This list is just one of 
+several methods of measuring 
+America's most rapidly-growing 
+hobby: computer gaming.
+
+The 30 Most Prolific Computer 
+Game Publishers of 1982
+
+6 Avant-Garde Creations
+
+(The remaining 51 companies 
+that reported publishing games in 
+1982 had four or fewer titles 
+released.)
+
+SubLOGIC has announced the release of their 
+game, “NIGHT MISSION” PINBALL for the IBM PC. 
+The game will run on any IBM PC with 64K and an
+
+as a character's gold, experience, attributes, 
+spells, and other items that Wizardry players 
+need printed.
+
+Two more new releases from Sir-tech are PITS 
+OF PERIL an arcade game for the Apple II (48K), 
+and POLICE ARTIST, a childrens game which is 
+basically a face recognition program for ages 7 
+to 14.
+
+For those who may have joined 
+this series iate, here is a brief recap 
+of the previous instaliments.
+
+A simuiation game is a game that 
+mimics a real world field of interest. 
+It can allow players to experience 
+some of the excitement of being 
+anything from a stunt pilot to a mil- 
+lionaire businessman. In the last 
+three issues we have covered the 
+System Definition, Data Collection 
+and Model Development phases in 
+constructing a simulation game.
+
+System Definition is the first step. It 
+is similar to making an outline of 
+your subject for a speech or an arti- 
+cle. You define a "system boundary" 
+that tells what things are "inside 
+elements" and what things are 
+"outside influences". At this point 
+you also list the relationships between 
+the elements of the system.
+
+Next comes Data Coiiection 
+where you observe and investigate 
+the system you have chosen as the 
+basis for a game. You try to answer 
+the questions "How often do things 
+happen?", "What quantity of things 
+occur?" and "How do things affect 
+other things?".
+
+In Mode/ Deveiopment you take 
+all the pieces of information that 
+you collected about your system 
+and "boil them down" to probabili- 
+ties, averages and ranges. All out- 
+comes and relationships have to 
+end up as some form of numeric 
+data or you can't use them in your 
+game.
+
+Now that everyone is up to date
+
+we are ready for the next step — 
+Programming. Although this phase 
+does include actual computer pro- 
+gramming, it involves much more 
+than just writing code in your favor- 
+ite language. You are now faced 
+with the job of designing a GAME! 
+Up until now we have talked about 
+developing a simulation model. This 
+model ( if done well) should be a fair 
+representation of what things are 
+like in the real world. But, just as 
+animation by itself does not make a 
+good arcade game, a good simula- 
+tion game needs more than simply 
+a model I
+
+The previous three sections of this 
+column covered some of the tech- 
+nical aspects of the design of a sim- 
+ulation game. The information pre- 
+sented was mostly objective since 
+systems simulation is based on 
+scientific methods. However, the 
+design of a game is more of an art 
+than a science. There are very few 
+rules and even those are occasion- 
+ally broken to produce good games. 
+So, the things I present here cannot 
+be footnoted and referred to in a 
+text book. They are "approaches" 
+that others and myself have used to 
+create games.
+
+One approach uses a tool called 
+a story-board. This is a script of the 
+game as it will be experienced by 
+the players. The story-board will help 
+you examine the flow of the game 
+before you spend a lot of time writ- 
+ing the program. Included in the 
+story-board are all of the main fea- 
+tures you will use in your game. This 
+information will allow you and oth- 
+ers to better imagine what it will be 
+like to play your game. It is easier to 
+revise your design to fix any prob- 
+lems at this point than later when 
+you are chasing program bugs.
+
+One main element the story- 
+board helps you visualize is how the 
+players will interact with the model. 
+From the standpoint of the model 
+design, the key question previously 
+was "How does the system func- 
+tion?". Now you have to decide 
+"How will the players affect the sys- 
+tem?". The player interaction with 
+the system can be thought of as 
+their decisions. There is some rela-
+
+tionship between the number of 
+decisions you allow the players and 
+the realism of the simulation. But it is 
+not a simple relationship. Partici- 
+pants in real life systems typically 
+(though not always) have numer- 
+ous alternatives open to them. 
+However, it is not necessary to give 
+players all the options the system 
+can support to make a realistic 
+game. For instance in a business 
+game I wrote. Cartels & Cutthroats, 
+only seven decisions were needed 
+by players to manage their hypo- 
+thetical companies. Obviously, in 
+the real world there are many more 
+factors for a corporate president to 
+analyze. However, for playability it 
+was more important that the deci- 
+sions made be direct and simple. 
+Even with this small number of inputs 
+it was possible to create a very real- 
+istic "feel" through a mixture of ran- 
+domness and factor influence.
+
+Thus, to complete your game 
+design you need to know how many 
+and what types of decisions players 
+will have to make. You must also 
+plan how they will input the informa- 
+tion. Although a keyboard provides 
+the greatest flexibility, serious con- 
+sideration should be given to game 
+input devices. Paddles and joysticks 
+are a lot less intimidating than a 
+keyboard to almost everyone. In 
+addition, from a programming point 
+of view it is often easier to flag bad 
+inputs from a joystick than to catch 
+a bad key press or misspelled word.
+
+Input is only half of the player 
+interaction of your game. The other 
+part is the output from the system to 
+player. Although it is possible to 
+produce a simulation game where 
+all of the output is in the form of text, 
+my own experience indicates this 
+may not be desirable. In 1979 1 wrote 
+a football game. Computer Quar- 
+terback, that was based on exhaus- 
+tive research on the outcomes of 
+combinations of offensive and de- 
+fensive plays. For each running play 
+against each defense I derived five 
+values that were used to generate 
+outcomes. For each passing play 
+there were seven variables used to 
+determine the outcome against 
+each defense. Overall, this model
+
+In addition to games mentioned elsewhere 
+in this issue, the following products have been 
+received by CGW. Some of these products will 
+receive more detailed attehtion in future issues. 
+Readers wishing to review any of these 
+products should cohtact CGW.
+
+GFS SORCERESS; The first in a continuing 
+series of games based on the saga of Joe 
+Justin and Selena Sakarov. A two-word text 
+adventure game. In addition to the disk and 
+rule book you get "Restless Universe" a fic- 
+tional story that introduces the adventure 
+and the "Galactic Federation Naval Officer's 
+Manual."
+
+K-RAZY KRITTERS; A Space Invaders type 
+game for the Atari 400/800. 10 levels of play. 
+Cartridge.
+
+CAVES OF OLYMPUS; A hi-res adventure 
+game using two-word command format.
+
+DEMON ATTACK; Imagic has translated their 
+popular Demon Attack Atari VCS game to 
+the Atari 400/800, The cartridge based 
+arcade game is well done graphically, 
+however the game desigh itself is nothing 
+new (basic Phoenix type game). Game 
+variations allow two player games, ad- 
+vanced games, and tracer shots that can be 
+controlled after firing. Atari 400/800
+
+WHATS SO FUNNY ABOUT COMPUTERS; A
+
+Color Graphics Adapter necessary on all Mirror 
+Images IBM games.
+
+SPYDER: A arcade game of invading the 
+cave of the Arachnid King. Play involves 
+shooting decending Spyders, stooping 
+crawling Spyders, and destroying eggs. The 
+number of points awarded for each Spyder 
+or egg killed depends on such factors as how 
+you killed it and where it wasat the time. IBM 
+PC.
+
+TACHYON: An arcade game with elements 
+of the old "Star Trek" computer games. The 
+galaxy is divided up into 25 quadrants. Each 
+quadrant contains one of fhe following: 
+refueling station, space storm, blackhole, 
+enemy fighters. Action within a quadrant is 
+executed in arcade like action as you use 
+your lasers and torpedoes to survive. IBM PC.
+
+THE CAVERNS OF FREITAG: This is going to be 
+a popular game. According to some of fhe 
+people at Muse TCOF is better than their 
+popular Castle Wolfenstein. We agree. TCOF 
+is an underground fantasy adventure in 
+which you work your way through a large 
+maze to seek out and destroy the evil dragon 
+Freitag. You can select from fhree different 
+display modes. The three modes allow you to 
+get a variety of overhead views: from close/ 
+detailed to far/plain. Other features include 
+spells, increasing rank, selectable speed and 
+level of play. Apple II.
+
+“What it comes down to is this thing is capable of 
+telling us a lot more than we really want to know."
+
+Hide and Sink
+
+What’s So Funny About Computers
+
+PANDEMONIUM: A word game tor the Apple 
+and TRS-80. The object of the game is to 
+place twenty-five randomly generated let-
+
+FLIPOUT: A nice little strategy game in which 
+a hi-res screen of gates open and close to 
+trap or release marbles which must be made 
+to fall to the bottom of the playing field. A 
+mental challenge. There are nine different 
+playing 'fields". Apple II. Atari,
+
+DUNGEON: A computerized version of their 
+popular board game of the same name. As 
+a solo adventure forget it. As a multi-player 
+game (up to eight can play) in which each 
+player is vying for the same treasures. 
+Dungeon is worthwhile. Good graphics and 
+packaging. Apple II,
+
+The Desecration
+
+SOME READER COMMENTS
+
+Here are some answers you readers sent to us in 
+response to recent questions on the READER- INPUT 
+DEVICES,
+
+WHAT WAS THE PRIME REASON YOU 
+PURCHASED A PERSONAL COMPUTER?
+
+The breakdown on this question from RID #5 was:
+
+Several readers indicated two reasons why they 
+bought a computer hence the responses totaled more 
+than 100% by category. Those that picked two 
+categories picked entertainment along with one of the 
+other four.
+
+WHAT WAS THE SINGLE MOST IMPORTANT 
+GAME RELEASE AND/OR OCCURENCE IN 
+THE COMPUTER GAMING HOBBY AND 
+INDUSTRY IN 1982?
+
+This question, also from RID #5, brought a wide 
+range of responses. Most of the respondents selected a 
+game release as the most important game/event of 
+the year. Topping the list of MOST IMPORTANT GAME 
+RELEASES OF 1982 were; Guadalcanal Campaign (25 
+votes); Choplifter! (12 votes); Wizardry (11 votes); 
+Eastern Front (7 votes). Others that received votes as 
+the "most important game release in 1982" were: 
+Legionnaire; Galactic Gladiators; Southern Command; 
+Pursuit of the Graf Spee; Napoleon's Campaigns 1813- 
+1815; David's Midnight Magic, Time Zone, Ultima II, The 
+Mark of the Sun, Cytron Masters, Aztec. Among those 
+selecting a “Most important occurence in computer 
+gaming in 1982" there was a wide range of opinions. 
+Here are some of those opinions:
+
+THE MOST IMPORTANT OCCURENCE IN 
+COMPUTER GAMING IN 1 982 WAS:
+
+— The capture of the gaming market once 
+dominated by Apple and TRS-80 by the Atari.
+
+— SSI's acknowledgement of Atari gamers and 
+their expansion of their Atari line.
+
+— Announcement of the improved Apple II 
+coming out early in 1983.
+
+— That the news media awoke to the booming 
+growth of the microcomputer and told the general 
+public,
+
+— Introduction of strategy/action games which 
+combine strategy and arcade action.
+
+DO YOU PREFER BUYING GAME PRO- 
+GRAMS FROM DISCOUNT MAIL ORDER 
+HOUSES OR FROM LOCAL RETAILERS? 
+WHY?
+
+This question which was asked in RID #4 gained a 
+lot of response. Everyone had an opinion on this one. 
+Of those responding the breakdown was:
+
+The most common reason given for buying from the 
+local retailer was the opportunity to preview the game, 
+the most common reason given for buying from a mail 
+order house was lower prices. The question of customer 
+support was a toss-up. Some felt they got better 
+support form the local dealer since he could often 
+repalce a product on the spot. Others thought that 
+they got better support from the mail order house 
+which knew more about the games and had a better 
+selection from which to choose. Some said that they 
+would like to buy from local retailers but because of 
+Icoation (Alaska, Spain, etc.) were forced to shop 
+through the mail.
+
+BACK ISSUES ARE AVAILABLE
+
+The Winter Consumer Electronics 
+Show held recently in Los Vegas gave 
+us a g I impse of what wi 1 1 be the trends 
+in computers in 1983 and beyond. 
+CES, which showcases consumer elec- 
+tronic products, covers much more 
+than computers, but this particular 
+edition of CES illuminated the fact 
+that personal and home computers 
+are the wave of the future in the 
+electronics field.
+
+Perhaps the most significant fact 
+that CES revealed was that the line of 
+demarcation between personal com- 
+puters and home video systems has 
+disappeared.
+
+However with the introduction of 
+the Vic-20 in 1982, the cost of 
+computers coming down, and the 
+functional power of the game 
+machines increasing, we can no 
+longer look at the field as two distinct 
+entities. Manufacturers are now 
+looking at the home electronic market 
+more as a continuum which they can 
+reach with three types of machines, 
+the home video machine, the HOME
+
+The home computer is seen as a 
+machine which IS a microcomputer 
+much like the personal computer but 
+is marketed for the family and 
+designed to meet applications in the 
+home rather than in business. For 
+example, the Atari 400/800 is now 
+seen as a home computer and the 
+Apple computer is seen as a personal 
+computer. The former costs less, 
+emphasizes entertainment and other 
+home related functions such as 
+educational programs. Choosing this 
+type of target and combining it with 
+mass merchandising techniques has 
+resulted in Atari by passing Apple. 
+Game manufacturers, realizing this, 
+have begun to change emphasis 
+from the Apple to the Atari. While the 
+Apple has been used by many as an 
+entertainment device, its' main 
+function is perceived to be as a 
+business or professional machine. The 
+IBM pc also falls into the personal 
+computer catagory.
+
+According to David Blumstein, 
+Executive V.P. of Softsel, a major 
+software distribution company, the 
+Apple is now on the decline as an 
+entertainment machine in terms of 
+market share. The manufacturers are 
+looking instead to the mass market of 
+the home computers such as the 
+Atari 400/800, Commodore Vic-20, 
+andTI 99/4A. Blumstein goes on to say 
+that "the (game software) industry is 
+following the marketplace and the 
+marketplace is in the small home 
+computers".
+
+"This is nottosay that Apple is being 
+abandoned", says Blumstein, "There 
+will always be good Apple game 
+products. In fact the Apple products
+
+should be of better quality in the 
+future (due to the competition from 
+the home computers)". The Apple 
+games will become more and more 
+strategic and cerebral oriented while 
+the home computers will maintain 
+the arcade orientation presently so 
+popular. Arcade games will not 
+disappear on the Apple but strategy 
+and adventure games will dominate 
+personal computer game software in 
+the future speculates Blumstein.
+
+Jon Loveless, of Synapse Software 
+which has several Atari 400/800 
+programs on the market, also sees 
+"thinking" games as the wave of the 
+future. People are becoming dis- 
+satisfied with the hand-eye co-or- 
+dination game and are beginning to 
+look for something more mental 
+according to Loveless.
+
+Something of the same viewpoint 
+can be seen in the thinking of Mattel 
+Electronics. At the computers/games 
+conference held af CES Richard Hoag 
+of Mattel pointed out that Mattel will 
+be putting emphasis on "user modifi- 
+able games". User modification is a 
+feature found on many strategic 
+games (e.g. the ability to select the 
+forces and or strengths of each side in 
+a military simulation).
+
+Another aspect of the changing 
+computer game marketplace is the 
+status of the individual game de- 
+signer. One speculates about possible 
+raiding of personal computer game 
+companies by the big mass mer- 
+chandising cartridge game manu- 
+facturers to find top game designing 
+talent. At this point it has not been a 
+problem, but what about the future. 
+Doug Carlston of Broderbund Software 
+feels that personal computer software 
+houses such as Broderbund will always 
+be able to be attractive to game des-
+
+igners not only because they pay well 
+but also because designers working 
+In orwith personal computer software 
+houses are an active part of the 
+creative process, not just a cog in a 
+corporate wheei. Cariston sees this 
+creative relationship between the 
+companies and the designers as a 
+key reason that companies like 
+Broderbund will be able to compete 
+effectively with the mass market 
+giants.
+
+No one has to be told that the 
+market for computers and computer 
+games grew enormously in 1982. In 
+terms of computer games, entertain- 
+ment software makes up 45% of the 
+volume for home computer software 
+and, according to Future Computing 
+of Richardson Texas (a consulting 
+group on computer marketing), that 
+market share should grow to 58% by 
+1987. The only other area that is 
+expected to grow is educational 
+software which now makes up 1 2% of 
+the software but should command a 
+21% share by 1987 (see chart).
+
+With the growth of the personal/ 
+home computer marketplace comes 
+the growth in Number of products 
+available. In recent days both Atari 
+(Atari 1200) and Apple (lie) have 
+released new computers. While these 
+two machines are more business 
+oriented and fall into the personal: 
+computer category, never-the-less 
+they will bring more customers into 
+the computer game marketplace.
+
+Mattel also plans to release a 
+computer keyboard upgrade to their 
+Intellivision game system and call the 
+new system the Entertainment 
+Computer System. It will, according to 
+Gary Moskovitz, Mattel Marketing 
+director, be "right between video 
+games that compute and computers 
+that play video games".
+
+The Sinclair and Tl 99/2 computers 
+are two low-cost entries that bear 
+watching in the months ahead.
+
+It CES revealed nothing else, it 
+revealed that computerized enter- 
+tainment will be a major force in the 
+1 980's. There is in that marketplace a 
+need for the game retailer who can 
+offer computer game products and 
+give the consumer expert advice in 
+choosing where to spend his enter- 
+tainment dollars.
+
+Another show of importance to com- 
+puter gamers took place in January. 
+The Hobby Industry Association of 
+America (HIA) held ifs annual con- 
+vention and trade show in Anaheim 
+during the last week of the month. 
+One of the divisions of HIA is Adventure 
+Gaming. The member companies of 
+this division are major manufacturers 
+of strategy board games as well as 
+role-playing games.These companies 
+produce most of the "Dungeons and 
+Dragons" type games as well as nearly 
+all the strategic and/or wargames 
+that can be found in any game store. 
+Avalon Hill has been one of the few 
+companies in HIA that hove also been 
+producing computer games. Al- 
+though not a member of HI7V SSI is 
+another computer game manu- 
+facturer whose games are similar in 
+subject matter to the type games 
+produced by these board game and 
+role playing game companies.
+
+All-in-all it looks like there will be 
+many more companies producing 
+strategy computer games in 1983. 
+This is a plus for the hobby. However, a 
+word of caution is in order. Successful 
+board games sometimes make poor 
+computer games. It will behoove 
+designers and manufacturers to 
+analysze what goes into a successful 
+computer game and make sure that 
+their games, whether translations of 
+board games or original designs, 
+contain sound computer game 
+design elements (e.g, good human 
+engineering and documentation, 
+etcetera). B
+
+THE _ 
+PERFECT 
+GIFT for the 
+avid video 
+gamer and 
+an attractive 
+addition 
+to your TV 
+game machine
+
+Each show features hundreds of exhibits of the newest, 
+state-of-the-art products for the Apple. You can see and 
+try out software for every conceivable application— from 
+arcade games to investment programs, music to machine 
+language, teaching systems to accounting packages, word 
+processors to graphics processors. You can sample 
+hundreds of different peripherals, including printers, hard 
+disks, modems, memory cards, video displays and 
+synthesizers, plus accessories, publications and invaluable 
+support services.
+
+Applefest is the place to view the most technologically 
+advanced products for the Apple.
+
+At Applefest you can try out and compare hundreds of 
+products in an exciting, information-filled environment. You 
+can learn more in two days than you could in months of 
+visiting computer stores and reading trade journals.
+
+This year a whole new conference program is being 
+introduced to Applefests nationwide. The program will show
+
+you howto squeeze absolutely the most power, versatility 
+and usefulness out of your Apple.
+
+Seminars and workshops will teach you the ins and outs 
+of buying software intelligently, using spreadsheet and 
+database programs, putting Apples to work in classrooms 
+and using the Apple as a management tool. You’ll learn 
+about new programming languages, important applications 
+for telecommunications, exciting ways to use graphics 
+and more.
+
+No matter what you do (or want to do) with your Apple, the 
+Applefest seminars and workshops will help you do it better.
+
+Software Spotlights will provide an in-depth, understandable 
+look at hundreds of different software packages. Each 
+Spotlight will cover the features, capabilities and limitations 
+of a group of packages, to help you find the software that’s 
+best suited to your applications. Experts will be on hand to 
+answer all your questions.
+
+So plan on attending Applefest for 1983— the biggest and 
+best Apple-user show ever. It’ll be a mind-expanding 
+experience for both you and your Apple.
+
+Cosmic Balance is possibly the 
+best tactical space wargame avail- 
+able today. It has many positive 
+features, such as the ability to design 
+an infinite number of nev/ ships, 
+simultaneous movement and fire, a 
+variety of weapons and equipment, 
+intricate tactical possibilities, a very 
+competitive subroutine for solitaire 
+play, the “feel" of a good Sfartrek® 
+episode, good graphics, optional 
+combination with a new strategic 
+game, and the speed and sophis- 
+tication of machine language pro- 
+gramming.
+
+Good tactics and ship design 
+require a basic understanding of the 
+available weapons and equipment 
+With this in mind, the manual proves 
+to be very informative, and the 
+summary of systems on the last page 
+is very helpful.
+
+The tactical options in this game 
+are numerous and complex. The 
+following ideas are only an intro- 
+ductory guide. On the first turn you 
+should check the mass of the op- 
+ponent's ships. If his mass is greater 
+than yours, then you should im- 
+mediately try to disengage unless 
+you have reason to believe that he 
+has unarmed transports/or lower 
+technology ships. Do not hesitate. If 
+you decide to run, then RUN. If his 
+speed is equal to or greater than 
+yours, he has ten turns to overtake 
+you before you can warp out. If he 
+inflicts sufficient damage to your 
+warp drive, your ship will explode if 
+you try to warp out. You cannot risk 
+even one reconnaissance pass be- 
+cause your first approach may be 
+your last.
+
+On the first turn, if you discover 
+that your mass is greater than the 
+enemy fleet's, then you should press 
+him closely and try to destroy as 
+many ships as possible in the first ten 
+turns before he warps out.
+
+If both fleets have about equal 
+mass, then you should approach 
+cautiously in an oblique or spiral 
+course. If the enemy fleet begins 
+inflicting more damage than you, 
+he may have higher technology 
+ships or better designed ships, and 
+you should try to disengage immedi- 
+ately.
+
+If you have any ships that have 
+mainly long range weapons, such as 
+Ship A (see listing); they should ob- 
+viously stand away from the enemy 
+ships. However, if the range exceeds 
+100, the computer's ships may au- 
+tomatically try to warp out in soli- 
+taire play after ten turns.
+
+If you have more than one ship 
+with short range weapons, you 
+should keep them in a close forma- 
+tion and try to gang up on a single 
+enemy ship, preferably his smallest 
+ship first. Once you select your 
+target, it is probably best to stay 
+close and continue firing at it, as 
+your fire will become increasingly 
+destructive as you wear down his 
+shields. Additionally, you will prob- 
+ably get more victory points for 
+destroying one ship than for partially 
+damaging two and, in the new stra- 
+tegic game, there wil be automatic 
+free repairs for all damaged ships 
+which escape.
+
+Carefully observe which shields 
+the enemy is firing through, what 
+types of weapons he fires, and 
+whether his fire is more effective 
+than yours at different ranges. If it 
+appears that he has few weapons 
+in certain areas, try to maneuver 
+one or more ships in close on that 
+arc. If your weapons are more effec- 
+tive at a certain range than his, 
+then try to keep that minimum dis- 
+tance between your ships. If he is 
+using weapons for which you have 
+special defenses, such as belts, then 
+be sure to keep your belts fully 
+charged. All of this is easier said 
+than done, as you don't know where
+
+he will move next, but you should 
+try. You may be able to detect 
+patterns in how he maneuvers 
+which wili enabie you to predict his 
+next move.
+
+In general, you should not move 
+in straight iines too often; making it 
+easier for the opponent to predict 
+your next move. It is better to ap- 
+proach your target in a curving or 
+spiral maneuver in order to keep 
+him guessing, and also to hopefully 
+trigger premature fire by him at 
+iong range if he has set his weap- 
+ons to fire at the "last instant" 
+command.
+
+You should try to plot courses 
+which will bring you in close to the 
+target and then back out to a safer 
+distance all in the same turn. As you 
+make your pass by the target, your 
+short range weapons should be set 
+on the "time point" command to 
+blast him at the estimated shortest 
+range, but do try to leave some 
+margin for error in the angle of your 
+approach, or your weapons may 
+not be able to bear on the target. If 
+you are successful in timing your fire 
+at the shortest feasible range, and if 
+his weapons shoot at longer range, 
+you should be able to inflict sub- 
+stantially greater damage than you 
+receive. Try to avoid ending the turn 
+in a position close to his ship, as this 
+might give him a free "cheap shot" 
+at the start of the next turn.
+
+You should use the "time point" 
+command to set your weapons to 
+fire in several bursts on consecutive 
+time points in order to inflict maxi- 
+mum damage, not all on the same 
+time point. Each burst should be 
+calculated to inflict about 40 dam- 
+age factors in order to overwhelm 
+any shield. After the shield is pen- 
+etrated, if any damage factor strikes 
+a layer of armor, all additional 
+damage in that time point will be 
+deflected. Therefore two bursts of 40 
+damage factors each in two con- 
+secutive time points will probably 
+be more destructive than one burst 
+of 80 in one time point. Armor will 
+deflect much of the damage from 
+each burst, therefore it is better to 
+have several smaller bursts than
+
+one large burst. As you begin to 
+wear down his shields, you should 
+try to reduce the size of each burst 
+to 30 or less on a greater number of 
+fime points, as less damage will be 
+needed to overwhelm his shields.
+
+The plasma torpedo is the only 
+weapon which can destroy armor 
+sectors, but it must be used at point 
+blank range to be effective. If it is 
+fired at long range, it will not inflict 
+as many damage factors, or the 
+target may simply turn away from it 
+and outrun it. Ideally, you should try 
+to time this weapon to fire at a 
+range of five or less as fhe target is 
+moving toward you, so that he will 
+have less time to take evasive ac- 
+tion. You should also try to launch 
+one light seeker on the same turn 
+as you fire the plasma torpedo so 
+that the seeker will hopefully reduce 
+his belt strength before the plasma 
+impacts the target.
+
+If you are giving more damage 
+than you are receiving, then press 
+him closely so that he will not have 
+time to recharge his shields or es- 
+cape. However, if he succeeds in 
+breaching one of your shields, you 
+should try to withdraw temporarily 
+to repair the shield before making 
+another close pass. Try to keep the 
+breached shield facing away from 
+him until it is recharged.
+
+If an enemy ship takes a straight 
+line course away from you,this prob- 
+ably means either you have critical- 
+ly injured him and he is trying to 
+escape, or you have destroyed 
+enough of his subwarp drives so 
+that he can no longer maneuver at 
+subwarp speed and is coasting 
+away from you. Either way, you 
+should immediately pursue and try 
+to finish him off. If you observe that 
+he has no weapons covering one of 
+his four rearward facing arcs, then 
+try to overtake him with a conver- 
+ging course approaching through 
+that arc. It may be unchivalrous, 
+but it is better to pound a cripple 
+through a defenseless arc than to 
+trade punches through his strong 
+arcs.
+
+Your priorities for allocating your 
+ship's power to its various systems 
+will change as the tactical situation 
+changes, but the following general- 
+ities should be useful in most situ- 
+ations. Electronic counter measures 
+are a good investment of power, 
+and you should always use them. 
+Electronic counter-counter meas- 
+ures are also very effective. Speed 
+and course changes should be your 
+second priority for allocation of 
+energy except at point blank
+
+ranges. At short ranges you should 
+give priority to charging and firing 
+weapons over recharging shields, 
+but reverse this order of priority at 
+long ranges. Draining shield batter- 
+ies in order to obtain additional 
+power to boost other equipment is 
+not a good idea, unless this is your 
+only way to charge all of your weap- 
+ons at short range.
+
+The program's subroutine for soli- 
+taire play against the computer is 
+very effective, and you can improve 
+your own play by understanding 
+how the computer "thinks". On 
+each turn the computer first identi- 
+fies which arc of each of its ships 
+has the strongest combined value 
+for both shields and weapons, and 
+then plots a course which will hope- 
+fully turn that arc toward the closest 
+player ship. Hence, if arc one or 
+eight is the strongest, the comput- 
+er's ship will fly directly toward the 
+target. If arc four or five is the 
+strongest, the computer's ship will 
+fly directly away from the target. If 
+arc two is the strongest, the com- 
+puter's ship will spiral toward the 
+target in a clockwise turn. If arc 
+seven is the strongest, the com- 
+puter's ship will spiral toward the 
+target in a counterclockwise turn. If 
+arc three or arc six is the strongest, 
+the computer's ship will spiral away 
+from the target in a clockwise or 
+counterclockwise turn. If all arcs 
+have equal strength, the computer 
+arbitrarily selects arc eight as the 
+strongest, and tries to turn that arc 
+toward the target. If the range be- 
+tween the computer's ships and the 
+player's ships exceeds 100, the 
+computer's ships may try to warp 
+out after ten turns. Be warned, the 
+computer is very effective at pre- 
+dicting the target's course and tim- 
+ing fire at the closest range.
+
+The computer's priorities for alloca- 
+ting power to its systems are as 
+follows: First, it charges multiple turn 
+charge weapons such as disrupters 
+and plasmas. Second, it charges 
+electronic counter-counter mea- 
+sures, and third it charges belts. 
+Fourth, it makes speed and course 
+changes, and charges single turn 
+charge weapons such as phasers. 
+Fifth, it charges electronic counter 
+measurers. Lastly, it charges trans- 
+porters for boarding parties and 
+recharges shields.
+
+The main idea about ship design 
+is that there is no singie perfect 
+design. If you know the capabilities 
+of the opposing ship or ships, you 
+can probabiy create a special de- 
+sign which will be superior to that 
+particular opponent. Therefore, you
+
+should always design your ships 
+secretly and arrange to play against 
+unknown ships in order to get the 
+most challenging competition.
+
+The starship designs provided with 
+this article are only introductory 
+models, and each could be im- 
+proved with modifications. Each 
+ship is a large dreadnought de- 
+signed for command by the com- 
+puter in solitaire play against a 
+human player, but you could of 
+course use or modify these ships for 
+use by a player.
+
+The major consideration in design- 
+ing ships is the intended use of the 
+ships. For the new strategic game, it 
+will be important to develop new 
+designs for large unarmed trans- 
+ports, fast commerce raiders, small 
+unarmed scout ships, and cheap 
+slow convoy escorts. But for the 
+CGW starship design tournament, 
+you should probably concentrate 
+on single dreadnoughts for ship to 
+ship combat. Under the tourna- 
+ment's 250 victory point ceiling for 
+entries, a single dreadnought should 
+have several advantages over an 
+entry composed of several smaller 
+ships. First, the single dreadnought 
+will have more space for weapons 
+and equipment than any entry 
+composed of several smaller ships. 
+Second, ships in multiple ship entry 
+would have to duplicate the single 
+dreadnought's costs for warp drive, 
+armor, shields, subwarp drives, en- 
+gines and belts. Third, the dread- 
+nought's size should give it greater 
+survivability than any smaller ship, 
+therefore even if all the judges do 
+well against a dreadnought entry, 
+the dreadnought will at least have 
+a better chance of escaping with a 
+respectible score by warping out to 
+safety after the tenth turn.
+
+Ship A is a fighter carrier which 
+should be effective against any 
+single ship with a small number of 
+belts. It has no armor and high 
+speed, just like a naval aircraft car- 
+rier, and has strong rear arcs so that 
+it will spiral away from the oppo- 
+nent. Lacking armor and short 
+range weapons, it depends on 
+speed and distance to escape in- 
+jury. This design may not be able to 
+destroy another dreadnought be- 
+fore it warps out, but it has a good 
+chance of running up a small posi- 
+tive victory point differential, which 
+could be decisive under the CGW 
+starship design tournament rules.
+
+Ship B is designed to transport 
+boarding parties for capture of 
+enemy ships. This type of ship could 
+be a big winner in the CGW design 
+tournament because you get extra
+
+victory points for capture of enemy 
+ships. This design requires iots of 
+engines and excess power because 
+transportation of boarding parties is 
+a very iow priority in the program's 
+soiitaire piay subroutine, The target's 
+shieids must be penetrated before 
+marines can be beamed aboard. 
+Aithough this ship is very siow and 
+ciumsy, it doesn't need much ma- 
+neuverabiiity because transporters 
+have unlimited range and a.re 
+omni-directional. The forward arcs 
+have been made much stronger 
+than the other arcs so that the
+
+computer will turn the ship toward 
+the target in order to hopefully close 
+to effective phaser range.
+
+Ships C, D and E are short range 
+siege phaser dreadnoughts. Ship C 
+has strong forward arcs and speed 
+so that the computer will hopefully 
+rush in close enough to increase 
+the effectiveness of its short range 
+weapons. Ship D has high speed 
+and a strong arc two so that the 
+computer will hopefully spiral in to 
+increase the effectiveness of its 
+phasers. Ship E is very slow, but it
+
+has omni-directional weapons so 
+maneuverability is less important. 
+This ship will not be able to run 
+away, but it should inflict a lot of 
+damage on any pursuer. Ship C 
+also has a plasma torpedo, as it is 
+the only design which the computer 
+will probably be able to bring to 
+point blank range where plasmas 
+are most effective. The computer is 
+usually ineffective in using plasma 
+torpedoes, as it tends to fire them at 
+long range.
+
+Computer Gaming World an- 
+nounces it's COSMIC BALANCE 
+STARSHIP DESIGN TOURNAMENT, 
+Design an unbeatable ship using 
+Strategic Simulation's COSMIC 
+BALANCE and you can win a 
+free SSI game of your choice. All 
+entries must be received by 
+CGW by April 30, 1983, in accord 
+with the following tournament 
+rules:
+
+2. A panel of three or more judges 
+will play each entry. Each judge will 
+use a ship or ships consistent with 
+the tournament rules. Your entry will 
+be played by the computer at level 
+two in solitaire play.
+
+3. Each entry must be worth no 
+more than 250 victory points. Each 
+game will be played on Scenario 
+Five: Dogfight. There can be no 
+more than four ships per entry. Each 
+ship must have a range of one, and 
+no ship can have a maximum 
+speed greater than 32. No dread- 
+nought can have more than 12 
+drives.
+
+4. Each entry will play each judge 
+once. The difference between the 
+entry's and the judge's victory points 
+will be recorded at the end of the 
+game. Each entry's score differentials 
+against all judges will be averaged. 
+The entry with the highest average 
+score differential will be declared 
+the winner of the tournament.
+
+5. After ten turns, if any entry 
+warps out of retreats to a range of 
+more than 100 from the judge's 
+ships, and if the judge's ships do not 
+pursue, then the entry will not receive 
+full credit for any victory points 
+recorded unless the entry suffered at 
+least 25 percent damage; if the 
+entry suffered less than 25 percent 
+damage it will only receive half 
+credit for any victory points recorded; 
+if the entry suffered zero damage 
+then it will receive zero credit for any 
+victory points recorded. The purpose 
+of this rule is to discourage ship 
+designs which immediately retreat 
+from the judge's ship or ships, be- 
+cause each game with such a 
+design might last too long or might 
+end in a stalemate if the judge 
+decides not to pursue.
+
+INTRODUCING OUR NEW SERIES OF WARGAMES
+
+WHEN SUPERPOWERS COLLIDE!
+
+SSI has just turned the Cold War into 
+a very hot one. We've produced an 
+entire line of wargames under the title: 
+WHEN SUPERPOWERS COLLIDE.- Each 
+game in the series presents a different 
+scenario of probable U.S.-Russia con- 
+frontations in various parts of the world.
+
+The first lour releases are GERMANY 
+1985,’ RDF " (in the Persian Gulf), 
+NORWAY 1985,’ and BALTIC 19851’ 
+Designed by Roger Keating, creator of 
+SSI's highly-acclaimed SOUTHERN COM- 
+MAND!’ these strategy simulations boast 
+the same successful look and play as 
+his previous masterpiece: beautiful color 
+graphic displays, easy-to-use movement 
+system and realistic combat rules.
+
+In GERMANY 1985, battalions of 
+Soviet Infantry, tanks, artillery units, and
+
+paratroopers have breached the southern 
+center of West Germany through the 
+Fulda Gap. NATO forces must contain 
+and repel the Red invasion.
+
+We've introduced several innovative 
+rules to this game: Speed of movement 
+is inversely proportional to the number 
+of enemy units that can see you: smoke 
+screens can be called upon to help cover 
+an attack or retreat: and the concepts 
+of HO units, divisional integrity, and air 
+superiority are fully incorporated.
+
+For improved playability, the computer 
+can actually move and fire for you. For 
+example, if you wish to move from point 
+A to B, simply order the computer and it
+
+will move the designated units along the 
+most efficient path — stopping whenever 
+enemy units are encountered. Or you 
+can have the computer direct your 
+artillery fire for you. In the solitaire 
+mode, the computer can piay either the 
+Soviet or U.S. side.
+
+The Zork trilogy is a series of three 
+enjoyable, exciting-to-experience, 
+text-oriented adventures. Unfortu- 
+nately, describing an adventure, 
+without revealing clues, is like trying 
+to describe a treasure chest without 
+saying exactly what's in it. You'll just 
+have to believe me, Zork is filled 
+with many valuable jewels, and 
+forgive me if I inadvertently slip you 
+a clue to solving one of its many, 
+many mysteries.
+
+In ZORK I, The Great Underground 
+Empire, you begin your adventure 
+west of a great white house. From 
+there you must explore and gain 
+entrance to the underground 
+empire. Points are gained by finding 
+the twenty treasures and putting 
+them into the trophy case. But, as 
+you might expect, the treasures are 
+not easily found. First, riddles must 
+be answered, puzzles solved, and 
+hazards (such as an axe wielding 
+troll) overcome.
+
+The most common hazards are 
+the grues. Grues are carnivorous
+
+cave creatures that make meals of 
+adventurers when the lights go out. 
+Also, Zork I is inhabited by a thief 
+who is apt to pick a fight, pick your 
+pockets, or both.
+
+In ZORK II, The Wizard of Frobozz, 
+you begin in a Stone Barrow, 
+already within the underground 
+realm. You earn adventuring points 
+by discovering treasures and by 
+accomplishing difficult feats. As in 
+Zork I, this usually means using the 
+right objects in the right room in the 
+right sequence. The consequence 
+of failing to do so is death or 
+frustration, or both. Zork II is 
+inhabited by a prankster wizard 
+who is obsessed with hexing you 
+with spells that begin with the letter 
+"F". Unlike the thief in Zork I, the 
+wizard is more of a nuisance than 
+an adversary.
+
+In ZORK III, The Dungeon Master, 
+your goals are to discover treasures 
+and solve puzzles such as how to 
+succesfully operate the machinery 
+in the technology room. The 
+documentation for Zork III states 
+that ". . .your quest hinges upon 
+discovering the secret purpose of 
+the Dungeon Master who will 
+oversee your ultimate triumph — or 
+destruction — in the realm of Zork." 
+These words have left this adventurer 
+truly puzzled. I achieved the total 
+potential score (seven out of seven), 
+yet I did nothing to make that 
+game description make sense. So, 
+there may be even more to Zork III 
+than I've discovered.
+
+Each adventure in the trilogy is 
+different (and sold separately, by 
+the way), yet each retains the same 
+feel and flavor — like visiting three 
+different towns in the same foreign 
+country. Each adventure occurs at 
+a definite point in time in the history 
+of Zork. The adventures are pretty 
+much independent, although I 
+would recommend experiencing 
+them in sequence.
+
+(with only a few changes and a few 
+new predicaments). Zork ill is, as tar 
+as I can tell, entirely new. More 
+details on the history of the 
+program's development can be 
+found in these articles by the 
+game's authors: "lEEEE Computer", 
+April 1979, and "byte", December 
+1980. (Good reading if you're into 
+adventure software design.)
+
+Many features, besides its longev- 
+ity and years of play- testing, come 
+together to make Zork great. 
+Fiowever, the one feature that 
+makes it truly superior is its user- 
+friendiiness. Most of the user- 
+friendliness can be attributed 
+directly to the parser. A parser is the 
+portion of an adventure computer 
+program that analyzes your input 
+and, if well done, responds appropri- 
+ately. What this means to the 
+adventurer, is that Zork allows you 
+to enter commands not only as 
+complete sentences, but as very 
+complex complete sentences. For 
+example:
+
+TELL THE ROBOT "PUSH THE TRI- 
+ANGULAR AND THE SQUARE BUHON."
+
+In other adventures, I sometimes 
+knew what I wanted to do, but had 
+to experiment with different combi- 
+nations of two word (verb/subject) 
+input to overcome the program's 
+limitations. Not so with Zork. Virtualiy 
+every one of my commands was 
+understood.
+
+To add to its adventurer-friend- 
+liness, Zork tries harder than any 
+other adventure I've ever seen to do 
+what is commanded. Consider this 
+exchange (Zork's replies are in 
+parenthesis):
+
+OPEN THE DOOR 
+(Which door do you mean?)
+
+Notice that Zork discriminates 
+between like objects (in this case, 
+different doors) in the same 
+location, and a single word of input 
+is all it takes to get you going again.
+
+If Zork makes an assumption 
+about your command, it lets you 
+know:
+
+OFFER WATER 
+(To the Troll)
+
+Adventuring is further facilitated 
+by Zork's ability to reoognize 
+abbreviations and to accept 
+multiple commands by recognizing 
+commas, conjunctions (such as 
+“and" and "but"), and periods. So, 
+this command is valid:
+
+ZORK recognizes the above 
+abbreviations (for compass direc- 
+tions) and carries out your com- 
+mand. You can even ask "WHERE" 
+and “WHAT" questionsi
+
+WHERE IS THE LAMP 
+(You are carrying it.)
+
+Even though the Zork parser is 
+state of the art, its not definitive. 
+Due to space limitations, Zork
+
+•3 modes of play-2 player, solitaire 
+spectator
+
+•8 programs in one 
+•Blow by blow narrative 
+•Computer generation of boxers
+
+sometimes does not recognize 
+words that it uses in its colorful, 
+detailed room descriptions. This is 
+true despite the fact it does 
+recognize over 600 nouns and 100 
+verbs.
+
+As I mentioned above, Zork is all 
+text— that means no graphics. None 
+are needed. The authors have not 
+skimped on the vividly detailed 
+descriptions of each location; 
+descriptions to which not even Atari 
+graphics could do complete justice. 
+For example:
+
+Great Cavern
+
+This is the center of the great 
+cavern. A great room of 
+flowing color has been carved 
+out of the limestone.
+
+Stalactites and stalagmites of
+
+•Historical boxers included
+
+• Boxers rated for 9 characteristics
+
+• Boxers gain experience
+
+• Ageing of boxers
+
+many sizes are everywhere. 
+The room glows with dim light 
+provided by phosphorescent 
+moss, and wierd shadows 
+move all around you. A narrow 
+path winds among the stalag- 
+mites. There are many little 
+trails leading in here and 
+there, but a good one leads 
+southwest toward the edge of 
+the room, and another leads 
+northwest.
+
+These eloquent descriptions give 
+their readers a real sense of the 
+place. However, they are more than 
+just flowery verbage that takes up 
+disk space. Often, clues to solving 
+the mysteries of Zork are cleverly 
+embedded in the prose.
+
+Zork is like most other adventures 
+in that it consists of many episodic 
+plots (one episode, for example, 
+being to acquire a particular 
+treasure). You must do the routine 
+things that all adventurers do: fight 
+foes, explore room, find objecfs, and 
+piece them together to solve 
+puzzles that yield treasures (or 
+points). As always, objects are 
+seldom useful in fhe same room in 
+which they are found (for example, 
+don't count on finding a locked 
+chest and a key that fits in the 
+same room.) Usually the obstacles 
+or riddles can be solved by logic or 
+common-sense (like finding keys to 
+doors). Occasionally, they are not- 
+so-logical (like rubbing things not 
+ordinarily rubbed).
+
+The mechanics of testing your 
+hypotheses about how to use 
+objects or get past obstacles is 
+nicely done. For starter, the Zork 
+screen display is straight-forward. 
+The text scrolls up (and off) and the 
+top line displays your status: location 
+(by room name), score, and 
+number of turns taken. You always 
+know where to look — either at the 
+very top or the very bottom of the 
+screen.
+
+There are a host of special one- 
+word commands to simplify and 
+facilitate your adventuring (would- 
+be adventure software designers 
+take note). For getting into and out 
+of the adventure there's QUIT, RE- 
+Contlnued on p.46
+
+Hours of boxing fun for participants and spectators alike!
+
+The Game of Boxing Strategy
+
+Create and manage your own fighter. Can you take him to the top?
+
+NAME: Monster Maze
+
+TYPE: Maze Arcade Game
+
+Not every Atari owner has a disk 
+drive. Not every Atari owner has a 
+tape drive. But we aii have cartridge 
+siots. This is one of the reasons that 
+software pubiishers are, and wiil be, 
+producing more games in cartridge 
+format. But there is another reason 
+that is more interesting for computer 
+gamers.
+
+Cartridges become the great 
+compromise. With up to 16K ROM
+
+added to the system with a 
+cartridge, the amount of pro- 
+grammer usable memory is more 
+than doubled. (Cartridge memory 
+overlays RAM if you have at least 
+40K. 8K cartridges only overlay the 
+last 8K of a 48K system.) That means 
+that games that require 32K for a 
+disk version, may require only 16K 
+for the cartridge version.
+
+The drawback is that cartridges 
+are more expensive to manufacture 
+than disks or cassettes, so the prices 
+will be generally higher. Even so, 
+1983 is likely to be "The Year of the 
+Cartridge". The larger market open 
+to cartridge games means that 
+there may soon be a glut of new 
+cartridge titles.
+
+Alien Garden is the first of three 
+new cartridges from EPYX. In this 
+game the player moves a "cosmic 
+critter" through a garden of 24 
+flowers. At first all of the flowers are 
+identical, but when the "critter's" 
+mouth, wings, or stinger touches a 
+flower, the flower will react in one of 
+three ways;
+
+2. The flower may "mutate" to 
+the next generation of flower.
+
+3. The flower may explode, elimin- 
+ating that part of the critter.
+
+The garden constantly scrolls 
+vertically, reversing direction at the 
+ends, or when any of the above 
+reactions take place. If the player 
+loses his mouth, the game ends. The 
+wings and stinger will regenerate 
+any time a new generation is 
+introduced. The critter's mouth can 
+eat the flower. If this happens the 
+player scores one point for each 
+part of the flower eaten, times the 
+number of different generations in 
+the garden.
+
+While the patterns caused by 
+"growth" are nicely done, the rest of 
+the graphics are poor. What is 
+particularly disappointing is the 
+lack of color. Graphics zero (0) is 
+used, with white on a black 
+background. Some of the flowers 
+are green or purple thru "arti- 
+facting". However, only four flowers 
+can be on the same horizonal line. 
+That means, if graphics one (1) or
+
+The elite corps known as the 
+Nightraiders are trying to bring 
+freedom to a conquered earth. 
+Since they are few in number, 
+compared to the enemy, they 
+must operate under the cloak of 
+darkness. As the group's leader, 
+your mission is to fly over enemy 
+strongholds . . . identify targets of 
+opportunity and destroy them 
+thoroughly.
+
+While the invaders cannot 
+mount an air attack after the sun 
+has set they do have weapons of 
+awesome power . . . weapons 
+which relentlesiy track your 
+flightpath and anticipate your 
+movements.
+
+Success does not come easy. 
+You must be able to maneuver 
+like the crack of a whip . . . 
+acceierate and decelerate in and 
+out of hyperdrive . . . while 
+carefully lining up the targets for 
+your twin ion bombs. And always 
+keep an eye on the special radar 
+screen which spots enemy action 
+for you.
+
+Become a Nightraider and 
+meet the most fascinating 
+challenge of your space careerl
+
+two (2) had been used instead, 
+each generation couid have been 
+dispiayed using a different coior. 
+The critter is dispiayed using 
+piayer/missiie graphics, and since 
+these have their own coior registers, 
+the critter didn't have to aiso be 
+white; but it is.
+
+Alien Garden seems to be best 
+catagorized as a combination of 
+arcade and memory games, al- 
+though there is no way to adjust 
+either the difficulty or the speed of 
+play,
+
+Plattermania is based on the 
+juggler's routine of balancing 
+spinning plates on top of poles. At 
+each level the players (up to four, 
+taking turns) must keep spinning an 
+increasing number of plates for at 
+least eight seconds. Bonus points 
+are awarded for more plates or 
+more time. The player controls a 
+clown that slides back and forth, 
+starting or spinning the plates with 
+a touch of the action button. Any
+
+plate that falls before the goal is 
+reached counts against a supply of 
+plates. When that supply is gone, 
+the game is over.
+
+During each round the number of 
+plates left is displayed, the goal 
+appearing during the interludes, 
+which are nearly as long as the 
+rounds of play. Since the same 
+circus tune plays during each 
+interlude, with no way to turn it off, 
+this game seems aimed at children, 
+but the children who played it for us 
+got bored nearly as fast as the 
+adults.
+
+Monster Maze uses a somewhat 
+familiar theme. The player (one 
+only) wanders through a maze 
+picking up gold bars that lie almost 
+everywhere. There are monsters 
+chasing you, but if you get one of 
+the vitamin pills that are laying 
+about, you can destroy them.
+
+There are three major differences 
+between Monster Maze and
+
+(surprisel) Pac-Man. First, the maze 
+has 1 6 levels. Holes in the floor of 
+one level, will drop the player, or 
+monsters, down to the next. Second, 
+the game is played from a point of 
+view inside the maze. It is not strictly 
+animated, as you jump to the next 
+space. You can get an overhead 
+view, but may not move while doing 
+so. Third, the graphics are terrible. 
+This game will also be available on 
+the TRS-80, with no changes 
+necessary in the maze graphics 
+except background color. (The 
+monsters in the Atari version use 
+player graphics, and there are some 
+sound effects.)
+
+The speed of play is slow, even at 
+the higher difficulty settings, and 
+the monsters move more quickly 
+while the player is moving than 
+they do while he is standing still.
+
+In all three of these games the 
+ideas seem undeveloped and the 
+implementation amateurish. Alien
+
+AND MUCH MORE
+
+NO, THESE ARE OUR 
+EVERYDAY LOW PRICES
+
+Cosmic Balance (d)
+
+AND MUCH MORE
+
+before Mondain was rubbed-out he 
+had been training an appren- 
+tice. The rumor continues by stating 
+that this apprentice has grown even 
+more powerful than Mondain and 
+that the new evii spreading through- 
+out the iand is the resuit of this force. 
+Your quest is to find and destroy 
+MiNAX, enchantress of evil, appren- 
+tice of Mondain.
+
+IN THE BEGINNING
+
+As in ULTIMA, you must create your 
+character and play the game on a 
+separate play disk; you only use the 
+master disks for booting and going in 
+to space. This does save wear and 
+tear on the original disks.
+
+To create your character you must 
+distribute 90 points between the five 
+attributes (strength, agility, charis- 
+ma, wisdom, and intelligence), 
+choose your sex, class, and pro- 
+fession.
+
+You can stop holding your breath, 
+ULTIMA II has finally arrived. Lord 
+British's sequel to ULTIMA continues 
+the saga with enhanced detail and 
+a larger universe.
+
+This is an adventure across time 
+and space that takes you from three- 
+dimensional dungeons deep in the 
+ground through time doors to the 
+future and interplanetary trips 
+throughout our solar system, plus 
+more!
+
+This colorful hi-res program has 
+you traveling across a scrolling 
+landscape of grasslands, mountains, 
+and oceans with constantly moving 
+waves.
+
+The game resides on two disks with 
+three sides of data. Alang with the 
+instruction book there is a cloth map 
+of the world showing the approxi- 
+mate locations of the time doors. It is 
+wise to read the instructions carefully.
+
+In Ultima I your quest was to 
+destroy the archevil Mondain. At 
+the time of his demise you might have 
+thought that the adventure was 
+finished. However, rumors have been 
+spreading, and it is believed that
+
+In distributing points for attributes I 
+concentrated on giving the most to 
+agility and intelligence, recognizing 
+that each attribute must have a 
+minimum of 10 points. Agility is your 
+skill at wielding a weapon and I 
+wanted to be able to use the 
+deadliest weapon as soon as I could. 
+Intelligence increases your skills in 
+bargaining and, more important, in 
+the casting of spells. You learn 
+quickly in the dungeons and towers 
+how important this ability can be.
+
+Strength determines the damage 
+you can inflict on a foe in a fight. 
+Stamina reflects your ability to 
+defend against attack. Charisma 
+governs your success in bargaining 
+with merchants and Wisdom is what 
+you need to cast spells successfully.
+
+Once you begin play yau will be 
+able ta increase your attributes as 
+high as ninety-nine. This is not as 
+easy as it sounds, nor is it inexpensive.
+
+In your choice of sex (sorry folks, 
+only male and female is available) 
+you can increase certain attributes. 
+A male character will increase your 
+strength by ten and a female will 
+increase your charisma by ten.
+
+You then pick between five races 
+and four professions: human, elven.
+
+dwarven, hobbit and fighter, cleric, 
+wizard, thief. Each of these adds 
+points to certain attributes.
+
+There are also magic spells 
+available to clerics and wizards. You 
+have nine spells in three categories:
+
+Spells both Clerics and Wizards 
+can use:
+
+1 . Light— creates magical illumination
+
+2. Ladderdown— teleports you down 
+one level in a tower or dungeon
+
+3. Ladder up— teleports you straight 
+up one level in a tower or 
+dungeon
+
+Cleric's Spells:
+
+4. Passwall — destroys the wall in 
+front of you
+
+5. Surface— teleports you immedi- 
+ately to the surface
+
+6. Prayer— calls for divine interven- 
+tion to destroy your foe
+
+8. Blink— randomly teleports you 
+anywhere on the same level
+
+9. Kill— attempts to obliterate your 
+foe by magic
+
+These spells are purchased in 
+stores and can only be used in 
+dungeons and towers. They are for 
+killing and teleporting.
+
+When your character is complete 
+you are ready to explore Ultima II.
+
+There are five time periods in 
+Ultima II connected by time doors 
+that appear off and on throughout 
+the game. In order to be confident 
+of your whereabouts these time 
+doors should be mapped, which you 
+can do with the aid of the cloth time 
+map provided.
+
+The time periods range from the 
+predawn legends era to the post- 
+apocalyptic A.D. 2112. Each period 
+has unique locations and inhabi- 
+tants to help or hinder you in your 
+quest. You must talk or as they call it 
+"transact" with everyone in the 
+game otherwise you will miss some 
+important clues, clues that are 
+required to finish your quest. You 
+may even meet someone you know.
+
+Over 300K of 
+machine language 
+programming.
+
+The “Bear” Facts About MILLIONAIRE!
+
+Ever notice how many books there 
+ore about How to get rich in the 
+stock market? Ever wonder why 
+someone who had really gotten 
+rich on the market needed to write 
+a book? I know I have. I'm also glad 
+that Jim Zuber didn't write a book. 
+He took his experience on the stock 
+market and used it to create a 
+useful instrument with which to 
+educate and entertain. MILLIONAIRE 
+doesn't pretend to offer an esoteric 
+system for making one's fortune, but 
+it does have a marvelous capacity 
+for introducing one to the basic 
+mechanisms of the stock market. It 
+doesn't offer the spurious potential 
+of making a killing on the market 
+that some fictionalized simulations 
+do, nor the exotic gimmicks like 
+selling short(see UNFAIR CRITICISM). 
+It does, however, offer the user a 
+chance to improve his/her invest- 
+ment sense through experience and 
+increased options at each level of 
+expertise. MILLIONAIRE is an exciting 
+game, but its availability for 
+business-oriented computers 
+suggests its potential as a teaching 
+tool, as well.
+
+Caterpillar
+
+MILLIONAIRE enables one player 
+to buy and sell fifteen different 
+recognizable stocks in five different 
+industry groups over the course of 
+seventy-seven weeks of transactions. 
+The computer creates ninety-one 
+weeks of stock market environment 
+and reveals thirteen weeks of history 
+before the player is allowed to 
+begin purchasing securities. Each 
+week (game turn), the player will 
+receive four basic tables of data 
+prior to the “command mode" 
+(where the player may research, 
+buy or sell). These are: 1) Stock 
+Market Graph (showing the overall 
+market trend); 2) Industry Group 
+Graph (one graph from one of the 
+five groups, each week); 3) News 
+(earnings reports, volume 
+indications, industry trends, 
+company announcements and 
+news which may affect business); 
+and 4) Market Report (changes in 
+prices, high and lows, and average 
+share changes on the market.
+
+After fhis sequence, the player is 
+free to do research (examine 
+graphs of individual stocks or in- 
+dustry groups, review news reports, 
+or peruse his portfolio); start a 
+transaction (buy, sell or borrow); 
+advance to the next week; or save 
+the game. IMPORTANT NOTE ON 
+SAVING THE GAME: though the 
+program is capable of refaining the
+
+net worth and status of up to 14 
+players, the prodigious amount of 
+data involved in each different 
+market environment means that 
+only one game can be saved at a 
+time. This is not clearlv stated in the 
+original manual, but will be cleared 
+up by a new manual which is now 
+in preparation.
+
+In creating the simulation, the 
+designer studied years of financial 
+journals in order to determine the 
+relationship of earnings, volume, 
+news announcements, general and 
+industry trends to specific stocks. 
+The fifteen stocks were selected on 
+the basis of their more or less typical 
+behavior. In general, the research 
+showed that there are three basic 
+variables which work together at an 
+approximately equivalent weight. 
+These are: 1) the overall stock 
+market picture (Bear -, Bull +, or 
+Mixed); 2) the industry group 
+(growth, glamor, stable or 
+depreciating); and 3) the stock 
+itself (sound corporafe manage- 
+ment and policy, growth potential, 
+solid marketing base and reason- 
+able research and development). 
+The documentation noted that 
+earnings reports are often dis- 
+counted (Wall Street-ese for 
+"ignored") and that volume can 
+indicate either big gains or big
+
+losses. Therefore, the change 
+probabilities are based on the three 
+major indicators noted above.
+
+There are, according to the 
+designer, approximately 1521 
+possible combinations of stock 
+prices alone and an equivalent 
+number of possibilities for the 
+general market and industry trends, 
+as well. The fact that these 
+probabilities influence each other 
+indicates a very satisfying "con- 
+tinuous" probability system as 
+opposed to the strict "discrete" 
+probability of boardgames and less 
+sophisticated programs (see CGW 
+2.6, p. 16 for further information). 
+This enables the player to use
+
+realistic strategies in playing the 
+game,
+
+Pay attention to news! Every news 
+event has effect on a given stock 
+and often on an entire industry 
+group, for example, a technology 
+innovation by IBM will usually 
+indicate a swift rise in IBM prices for 
+the next week or two and often has 
+a derivative effect on CONTROL 
+DATA and NCR, as well, In my 
+games, hard times for BENDIX (Auto 
+Industry Group) is a significant 
+signal for me to unload GENERAL 
+MOTORS or AMERICAN MOTORS, as 
+well.
+
+Pay attention to trends! Since the 
+trends of the market in general, 
+industry group and stock in par- 
+ticular are given equivalent weight 
+in the probability matrix, it is highly 
+unlikely that a stock will rise when its 
+own industry group and the market 
+in general are declining, I can testify 
+that this is a realistic feature, having 
+owned hotel stock during the 1974- 
+75 Bear Market due to the Arab Oil 
+Embargo, My company had in- 
+creased earnings and real growth 
+and expansion, but couldn't buck 
+the trends.
+
+Discount earnings! Very rarely 
+does an earnings report cause a 
+significant change in the real stock
+
+We Lowered Our Prices 
+& Expanded Our Product Line
+
+Your hand-picked crew explores a multi-level 
+labyrinth searching for treasures guarded by 
+monsters . . . and other adventurers!
+
+Each turn you receive by mall your current 
+situation. Your orders determine what your 
+characters do next! Every turn Is completely 
+computer moderated, with every player In 
+the same maze moving simultaneously, if 
+you're connected to The Source, you can send 
+and receive your turns by electronic mall!
+
+games 
+since 1970
+
+market. This is, perhaps, because 
+there are numerous ways to "hide" 
+actuai earnings in corporate ex- 
+pansion, depreciation, new acqui- 
+sitions and tax sheiters. Therefore, 
+very rareiy do they affect the stocks 
+within the parameters of the game.
+
+Dollar cost average! In spite of 
+the obvious educational opportun- 
+ities to be gleaned from this 
+program, it Is, after all, also a game. 
+Now, whereas I might want to sit out 
+of the real market for a time, I 
+usually want to get into a game as 
+fast as I can. That can be fatal in 
+MILLIONAIRE, because it faithfully 
+creates some realistic Bear markets. 
+What can be done?
+
+market without worrying about 
+whether it has actually hit bottom 
+or not. This enables me to "play" the 
+market on the downside while 
+continually minimizing my risk 
+(assuming the stock is sound 
+enough to ever actually recover). 
+The "dollar cost averager" won't 
+make phenomenal amounts of 
+money, but if he selecfs sound 
+investments, he should make 
+consistent profits.
+
+Since options are a time valued 
+mechanism, recognize that values 
+of options usually drop as they near 
+their expiration dates. This means, of 
+course, that one should only invest 
+in options on stocks where there is 
+an expectation of significant 
+fluctuation in the relatively near 
+future. For example, it would be 
+foolish to be hedging against a 
+Bear market using "dollar cost 
+averaging" and then invest in CALL 
+Options on the same or related 
+stock. As the manual notes, it is 
+possible to see the stock make a 
+moderate gain and still have the 
+player lose money on the option
+
+because the expiration date is so 
+near.
+
+It has been suggested by some 
+gamers experience with the other 
+"stock market games now on the 
+market, that the game suffers from 
+a missing mechanism. Many who 
+are new fo the strategies of 
+investments are disappointed be- 
+cause the possibility of "selling 
+short" is not available in the 
+simulation. This is undoubtably 
+because "selling short" (selling stock 
+on credit that you don't actually 
+have) is an exotic strategy which 
+depends on a very hefty line of 
+credif. It seems superfluous to a 
+market which has PUT options. If the 
+investor feels a stock is headed for a 
+certain decline, he stands to make 
+much more money by playing the 
+less expensive PUT options (which 
+enables him to option for more total 
+shares) than taking the riverboat 
+gamble of "selling short" on the 
+expensive market value of stock 
+itself.
+
+Because of the enormous amount 
+of data to be saved for each game 
+environment and the problem with 
+saving more than one game, I wish 
+that the program allowed for saving 
+onto a separate disk, similar to 
+several other programs. This would 
+make wonderful use of the potential 
+for 14 players to use the program 
+and compete against each other 
+on a continuous basis.
+
+I also wish that more than one 
+player could buy and sell in the 
+same market. My profits and high 
+score in a Bull market may be very 
+poor compared to a friend's 
+moderate gains and relatively low 
+score in a bear market. The only 
+way we can actually compete is to 
+work in the same "game time" 
+frame. I realize this would probably 
+entail using both a game disk and 
+data disk, but it would be worth it.
+
+THE GALAXY AWAITS YOUR COMMAND.
+
+When SSI introduced THE COSMIC BALANCE'" it was hailed as one of the finest tactical 
+space same ever made; It not only save you starship combat that was fun, fast and furious, it 
+also let you desisn-your ships. You became both starfleet commander and starship architect.
+
+Now we are proud to present its stratesic-level sequel THE COSMIC BALANCE IT It 
+allows all 'you aspirins Galactic Emperors out there to plot the srowth of your Space kinsdom 
+— from a few, paltry planets to the entire Galaxy! You discover and colonce planets, establish 
+commerce nets, orsanize production of necessities, and send starships out on missions. There 
+are .five scenar-ios prepared for you, but you are free to create your own.
+
+No matter how you play it, THE COSMIC BALANCE IT" is a same of interstellar conquest. 
+And the only way you're soins to enlarse your share of the cosmic pie is to win starship 
+battles asainst your opponent (which can be a human or the computer).
+
+When actual combat occurs, you can let the computer resolve it instantly. Or you can slus 
+it out in all its Tplazins story by usins THE COSMIC BALANCE’", .The battle outcome can then be 
+incorporated into the strategic game. _ ' '
+
+Space may be what these games are all about, but there isn't enough-of it here to 
+adequately describe them; But why read when the Universe beckons? .Plot a course to the 
+nearest computer/game store and get these games today! You' have a'destiny to fulfill — a 
+.destiny that lies out there among the stars. . .
+
+Anaheim (CGW) — The people 
+here at COMPUTER GAMING WORLD 
+are still buzzing over the recently held 
+CGW ROBOTWAR TOURNAMENTin 
+vwhich, as Howard Cosell would say, 
+"Armored automatons of Armaged- 
+don reduced each other to piles of 
+robotic refuse, fit only for recycling." 
+Twelve quarrelsome cybernetic 
+competitors were entered in the 
+competition (along with 3 fill-in 
+robots). In an exciting contest 
+DRAGON, by Doug Hogg of Los 
+Angeles, rolled away as the big 
+winner.
+
+The competition was fierce with the 
+pre-tournament favorite, NORDEN B, 
+finishing third. NORDEN B, an improved 
+version of NORDEN+ who won last 
+year's tournament was tied for the 
+lead after the round robin but was 
+held at bay in the finals by the likes of 
+DRAGON, CORNER, and HOT ROD.
+
+Three robots which came with 
+Robotwar, by Muse Software, were 
+used as fill-ins or "shills".
+
+Robotwar, by Muse Software, is a 
+game in which players design robots 
+using a special robotwar computer 
+language not unlike BASIC. Once the 
+robots are designed and tested they 
+are put up against one another in 
+battle. As many as five robots can be 
+on the battlefield at one time, moving, 
+searching for one another, and firing 
+their cannon when they see an enemy 
+robat (all other robots are enemies). 
+Once a robot is on the battlefield the 
+player/designer has no control over 
+the actions of his creation. He must 
+anticipate, in the design stage, the
+
+possible situations in which his robot 
+might find itselfand program accord- 
+ingly, making the game great for 
+learning computer logic. Most robot- 
+war designs are the end product of 
+months of refinements.
+
+ARC MAN — entered by Bill Logsdon 
+of Tulsa, OK. Arc Man travels in a wide 
+clockwise circle, varying his right hand 
+turns according to the distance from 
+the walls. Arc Man uses a vector 
+movement routine based on "a two 
+term Taylor's approximation of the 
+sine function".
+
+AROUND — another entry by Bill 
+Logsdon. Around goes around the 
+outer perimeter of the arena in a 
+counter-clockwise manner. In effect it 
+becomes a bottom robot, then a side, 
+then a top, etc.
+
+BOTTOM — A fill in robot from the 
+original game. Bottom goes to the 
+bottom of the playing field then travels 
+back and forth scanning upward and 
+firing at any robots he sees.
+
+CORNER — entered by David A. 
+Jones of Tulsa, OK. Corner heads fora 
+corner position (usually the upper 
+left) and, in that tuck position, can 
+maximize his scan and firepower by 
+reducing the area to be covered to a 
+90 degree arch. When damaged. 
+Corner steps out of the corner 
+momentarily to minimize damage 
+from repeat fire. Corner watches 
+closely for "edge" robots making their 
+way toward him (the bane of any 
+corner-type robot).
+
+DIAMOND — Another Bill Logsdon 
+entry. Diamond remains stationary 
+until damaged. When hit he high-tails 
+it to another wall at an angle with the 
+overall pattern looking like a diamond. 
+He has a high speed tracking routine 
+that can destroy center moving 
+robots.
+
+GRAVE — entered by Robert Hogg 
+(Doug Hogg's 8 year old son who 
+programmed it himself, although 
+Doug wrote down some code for 
+him). Grave goes back and forth 
+across the top firing downward. He 
+will stop when he sees a side robot 
+directly below him and fires con- 
+tinually until the other robot moves or 
+dies.
+
+DRAGON — the tournament winner 
+by Doug Hogg of Los Angeles, circles 
+the screen just off the edge efficiently 
+strafing robots along the side. He will 
+also, in some situations scan into the 
+middle and attack center-type robots. 
+The secret in Robotwar is to survive. 
+Points are awarded for surviving rather 
+than for killing. If a robot can avoid 
+getting damaged he will win regard- 
+less of whether he inflicts a great deal 
+of damage ( let the other guys slug it 
+out, I'll just stay here out of the way 
+and win). This design philosophy has 
+a flow however. Obviously some fire- 
+power is needed, for eventuallyonly 
+two robots will be left in a battle. A 
+passive robot is then doomed. Dragon 
+is a robot that is designed to minimize 
+damage. And, even though his fire- 
+power is not as effective as NORDEN B, 
+or CORNER, he does pack enough 
+punch to take out an opponent. His 
+pattern, just off the edge makes him 
+less likely to be damaged. He won't 
+collide with the edge and corner 
+robots, and is far enough from the 
+center to avoid direct run-ins with 
+center robots.
+
+HOT ROD — A bottom robot that 
+travels left and right shooting upward 
+even if no target is detected. |t checks 
+both to the right and left for other 
+bottom robots and will fire at same 
+until death of one or the other. The 
+random shotsare more effective than 
+one might expect. When a robot is 
+spotted fire is very accurate.
+
+JAWS — Another entry by 8 year old 
+Robert Hogg. Jaws makes his way to 
+the bottom center of the field. Where 
+he is effective in hitting center robots 
+such as Norden.
+
+MOVER — A fill-in robot that moves 
+when he is hit. It search 360 degrees.
+
+NORDEN B — entered by Richard 
+Fowell of Palos Verdes Estates. A 
+refined version of last year's winner, 
+NORDEN+; Norden B has a very 
+effective tracking algorithm and is 
+impressive at hitting robots while 
+moving a high speeds. Norden B waits 
+a short time to allow side and corner 
+robots to c lear the center then beg i ns 
+an elliptical movement pattern that 
+changes when hit.
+
+THE FINALS (25 Battles)
+
+RANDOM — Another fill-in robot. 
+Random moves in a random fashion 
+firing if he sees another robot.
+
+THOR II — entered by David 
+Meredith of Merrimack, NH. Thor II is 
+corner robot who heads for the nearest 
+corner. He often lost on slug-outs with 
+"Corner".
+
+WILDMAN — entered by Neal Buck 
+of Tulsa, OK. The editor's favorite (for 
+it's colorful nature, certainly not for it's 
+ability to win). Wildman is a 100% 
+offensive robot (his victims certainly 
+thought he was offensive). When he 
+spots another robot he charges pell- 
+mell after it firing all the way. Robots 
+on the move could escape his 
+tracking about two thirds of the the 
+time, but the other one third of the 
+time they were in for real trouble. 
+Robots that did not move— died. 
+Unfortunately for Wildman, his of- 
+fensive nature was his own demise as 
+he had no damage checking routine 
+which caused him to walk into certain 
+death more often than not.
+
+ZIGZAG — entered by Algis Seskus 
+of Broken Arrow, OK, Zigzag moves in 
+a zig-zag fashion searching three 
+times on each leg of the zig-zag.
+
+THE CONTEST
+
+All robots competed in a round 
+robin in which each contestant robot 
+faced each other contestant an 
+equal number of times (24 battles for 
+each robot). The top 5 robots entered 
+the finals. There was a tie for the fifth 
+position between Corner and Arc 
+Man. Corner won the best of 7 playoff 
+to go to the finals. The finalists fought 
+25 battles against one another with 
+DRAGON coming out comfortably on 
+top. Congratulations to DRAGON and 
+it's designer Doug Hogg!
+
+GOSUB MOVE IT 
+SLOWDOWN
+
+GOSUB MOVE IT 
+SLOWLEFT
+
+IF R > 0 N - 2 TO AIM 
+IF R > 0 TO T TO SHOT 
+IF T = 1 DATA + 1 TO DATA 
+INDEX + 1 TO INDEX
+
+> 25 N - 1 TO AIM 
+IF R > 25 TO SHOT
+
+Can't find an opponent for your 
+ROBOTWAR creations? Want to find 
+out how to make better robot 
+designs? Looking for new blood? 
+Then you will want to get CGW's 
+Robotwar diskette.
+
+YOU CAN RUN BUT CANT HIDE. YOU CAN KILL BUT CAN'T ESCAPE,
+
+/ alone— and it's for from
+
+' easy because normal
+
+. . . you hove to fight by 
+their strange, geometric 
+• N rules!
+
+\ involving and exciting it's
+
+M the challenge of the
+
+You sit down before your compu- 
+ter and boot your new game disk, A 
+wizard materiaiizes on the screen, 
+accompanied by a clap of thunder 
+from your eighty watt stereo sound 
+system. The mage points a bony 
+finger at you and asks in a voice like 
+the rustle of dry leaves, "Do you dare 
+accompany me to the Lair of the 
+White Worm?" You answer in a 
+quavering voice, "Yes, my liege, 
+Lead on." And the adventure begins.
+
+What's this? Games that talk? And 
+respond to spoken English? Well, yes 
+and no. The above game is still a 
+dream, and it will not be a reality 
+until further hardware and software 
+advances are made.
+
+Speech recognition by computers 
+is still in its infancy. Some progress 
+has been made in speaker-depen- 
+dent voice recognition, but you 
+have to train the computer to 
+understand your voice, and massive 
+amounts of memory are required 
+just to recognize a few words. 
+Speaker-independent voice recog- 
+nition, which would be required for 
+the game described above, is still 
+at least ten years away from being 
+practicat
+
+But computer speech is here 
+today. Sparked by Texas Instruments 
+research into linear predictive cod- 
+ing (LPC), as used in Speak-and- 
+Spell, and Votrax research in phone- 
+me synthesis, there are now several 
+speech peripherals that can be 
+purchased for personal computers. 
+The Mockingboard is one of them.
+
+You may ask, "Why do we need 
+special sound effects hardware 
+when we can get all the sound 
+effects we need through the Apple's 
+built-in speaker?" The things that 
+have been done in sound genera- 
+tion within the Apple are truly 
+amazing. The typical Joe Computer- 
+freak doesn't realize the contortions 
+a programmer has to go through to 
+get a specific sound from Apple's 
+crummy little speaker. He must write 
+his code in machine language, and 
+he is limited to doing but two things: 
+pushing the speaker cone out and 
+pulling it back in; therefore he must 
+make each sound by "bit-banging" 
+— driving the speaker cone in or out 
+at precisely spaced times. And worst 
+of all, he must "integrate" the sound 
+effects with the rest of the program. 
+For example in an arcade game 
+program the programmer must 
+move an object on the screen, 
+bang the speaker, check to see if a 
+key has been pressed, bang the 
+speaker, check tor object coilisions 
+on the screen, bang the speaker, 
+etc. I have the greatest respect for 
+the Budge's and Gebeili's who can 
+make all this sound and motion 
+seem so smooth.
+
+Special sound etfects hardware, 
+such as is avaiiable in the Atari and 
+the Commodore 64, make this pro- 
+gramming task much easier. You 
+just set up the sound you want, start 
+it running, then go back to your 
+display and operations program. 
+This sort of thing is possible in the 
+Apple only by use of additional 
+hardware, such as the Mocking- 
+board, plugged into a peripheral 
+slot.
+
+The sound etfects channel in the 
+Mockingboard is based on the
+
+It contains three tone generators, a 
+noise generator, a mixer, and an 
+enveiope generator. The frequencies 
+of the three tones can be very finely 
+controlled so that, for example, a 
+three-note chord could be pro- 
+duced. The noise generator can be 
+used to produce sounds like gun- 
+shots and explosions. The envelope 
+generator provides various ampii- 
+tude modulation schemes for the 
+sounds; for exampie, a rising and 
+failing amplitude with noise as the 
+input wiii produce a sound like 
+waves on a beach.
+
+Sweet Micro Systems, the manu- 
+facturer of the Mockingboard, pro- 
+vides a demo diskette to show off 
+the sound eftects. They inciude 
+bomb, iaser, pump, helicopter, train, 
+and several others. They are all tairly 
+well done, but they aren't much bet- 
+ter than could be expected from 
+speaker bit-banging. The disk also 
+contains a music routine, which is a 
+bit better, it uses the Apple keyboard 
+as a piano.
+
+There was no software which 
+showed how to program the sound 
+generator chip, how to edit sound 
+effects, or how to use the capabiii- 
+ties of the board in your own pro- 
+grams. There weren't even any 
+useful comment statements in the 
+demo programs.
+
+To make matters worse, the accom- 
+panying documentation was ot little 
+help in this respect. The instructions 
+for developing custom sound effects 
+were sketchy, at best, and were 
+directed to the machine language 
+programmer. A BASIC programmer 
+would be S.O.L. if he tried to use this 
+manual. By fooling around in 
+machine lauguage I was able to 
+make a few rudimentary sound 
+effects, but I quickly determined 
+that a sound effects editor was a 
+minimum software requirement.
+
+The speech channel of the Mock- 
+ingboard is based on the Votrax SC- 
+01 Speech Synthesizer chip. It uses
+
+beep was all you heard
+
+Not a Princess cried. No thunder clapped. 
+Bombs didn’t explode and doors didn’t slam. 
+Villains were silent and aliens were too. The 
+Wizards were speechless and that wouldn’t do.
+
+Now there is 
+MOCKINGBOARD“
+
+You no longer have to imagine the roar of the 
+crowd or the magical voices of extra- 
+terrestrials or your favorite song. What you 
+once imagined can now be heard.
+
+Experience all the moans, the 
+music and the magic from
+
+This month we'll look at tour Apple games suitable tor 
+pre-schoolers. When reviewing software tor young 
+children, I pay particular attention to three factors. Let's 
+look at these first to set some guidelines.
+
+First is simplicity. It's confusing to have to press the 
+escape key in one place, the return key in another, 
+and the spacebar in a third. Better to have one key 
+serve the same function everywhere; this is an 
+important factor in what the ads call "user- 
+friendliness". I call it simple common sense. Adults 
+cope better with poor design since they can read 
+instructions on the screen. For non-readers, the 
+program must be kept simple enough that they can 
+remember what to do. This usually means a menu — to 
+remind you what is available and to simplify (one 
+keystroke) the process of getting there. Clever use of 
+pictures and graphics can help too.
+
+Another important aspect of software for kids is error- 
+trapping, This is the ability of the program to ignore or 
+recover when you do something wrong. Children often 
+like to try something just to see what happens; this is 
+the primary way they learn about the world. 
+Sometimes they experiment within the context of the 
+program (and any good game for kids should allow 
+this), sometimes they'll experiment outside — like 
+hitting the RESET key "just for fun". This curiosity is good; 
+if you discourage it in any way, you discourage 
+learning. And a program that has to be re-booted is 
+certainly discouraging. When testing these games I 
+tried as many "experiments" as I could. I also gave 
+them to the kids with encouragement to try anything 
+that wouldn't damage the disks.
+
+My children (one is six and one eleven) and their 
+friends also help me evaluate the third important 
+aspect of these games: longevity. By this, I simply mean 
+how long any one child will stay interested in it. That 
+natural curiosity mentioned above will cause them to 
+play ANY game once. There is a tendency, though, to 
+grow bored with a game before the skills involved are 
+truly mastered unless there is something that motivates 
+them to keep playing. It has to be enjoyable and stay 
+enjoyable. This means you shouldn't do or say anything 
+which suggests failure.
+
+Let's start with the game designed with the youngest 
+"users" in mind. This would be JUGGLES’ RAINBOW from 
+The Learning Company, It uses brightly-colored 
+rainbows, butterflies and windmills plus lots of music 
+and will even keep infants entertained. It requires no 
+reading skills, anyone who can recognize the numbers 
+from 1 to 3 can use it without help. Option four on the 
+menu, the question mark, is a configuration screen 
+that lets anyone who CAN read turn off the sound or 
+the picture clues (thus forcing the player to read the 
+wordclues). Once you select a number, you don't have 
+to hit any specific key. The keyboard is divided into 
+banks of keys to teach the concepts of left, right, 
+above, and below. You can divide the keys with a strip 
+of yarn or paper —blue is best since the program uses 
+a blue bar to divide the screen.
+
+When your child begins to learn the alphabet, 
+consider getting BOP-A-BET. This is a maze game where 
+you steer a boxing glove using four keys. You bop
+
+TYPE: Spatial concepts
+
+letters in alphabetical order by pushing the space bar 
+and if you bop them out of sequence nothing 
+happens. The object is to bop as many as you can 
+within a time limit. When you boot the disk, there are 
+some questions that let you change the time limit, the 
+speed of the bopper, the keys used, and choose upper 
+or lower case. This part requires an older person who 
+can read but once started, four and five year-olds will 
+have no trouble.
+
+MICRO MOTHER GOOSE will also entertain infants. It 
+allows you to select one of nine nursery rhymes; it plays 
+each tune while the words and some animated 
+graphics appear on the screen. The menu (only half is 
+shown) is well done — it has a distinctive symbol 
+alongside the words so that non-readers can use the 
+game once they get familiar with it. Many children will 
+know some of these rhymes, so seeing the words on the 
+screen may help in learning to read. However, only the 
+very young (with no concept of reading) want to see 
+the rhymes more than once, what older kids want to 
+do is play the three arcade games which are also part 
+of this package. These games are based on themes 
+from nursery rhymes and require paddles. The simplest 
+is Lamb Scram, where you help Mary get three lambs 
+through a hole in the hedge before the Big Bad Wolf 
+gets them. Then you have Splat!, wherein you catch 
+eggs as they fall off a wall. Finally you have London 
+Bridge-out, which is our old friend Breakout (or Brick- 
+out) in new clothes. Although much simplier than other 
+versions of this game, it is still the most difficult of the 
+three. These games are well done and should provide 
+kids in the three to six group with lots of fun — unless 
+older kids are playing something else, in which case 
+the younger crowd will want to play the same thing.
+
+The last game we'll look at this month is SPELLING BEE 
+GAMES from Edu-Ware. This is a set of four games which 
+share a common vocabulary and theme — each of 
+the words is represented graphically by a hi-res picture. 
+The games are Squadron, Skyhook, Puzzle, and 
+Convoy. Squadron requires two players and paddles; 
+each player flies an airplane to "shoot down" the word 
+that matches the picture at the bottom. The other 
+three games are all for one to four players. In Skyhook, 
+you see a picture and some scrambled letters; you use 
+the paddle to control a helicopter to piok up letters 
+and put them in the right place to spell the word. In 
+Puzzle, you get a few seconds to memorize six pictures 
+before they are concealed; players then take turns 
+guessing where the picture was that goes with the 
+word at the bottom. Convoy is a truck race in which a 
+picture appears at the top of the screen and players 
+take turns typing the next letter in the word; each 
+correct guess moves your truck forward a little. Note, 
+that Convoy is the only game that requires you to hit 
+the actual keys for each letter. There is a configuration 
+module which can be reached by pressing a "secret" 
+key from the menu. It allows parents or teachers to 
+select the vocabulary units used. There are 22 units on 
+the disk; they begin with simple two and three letter 
+words and get more complex, up to a third or fourth 
+grade level.
+
+All of these games seem immune to inaoourate key- 
+pressing, although three of fhem have done nothing 
+about the RESET key. in JUGGLES' RAINBOW, The RESET 
+key restarts the current module, in the other three it re- 
+boots the disk. This may not be much of a problem with 
+late-model Apples, since they can be set up so that 
+CTRL and RESET must be pushed at the same time, but 
+owners of earlier Apples will have to give special 
+training or physically protect the RESET key.
+
+Of this month's four games, SPELLING BEE GAMES is 
+the only one that the play-test group asks for now that 
+testing is finished. Of course, this is due in part to their 
+average age level, which is too old to be enthralled by 
+nursery rhymes, but it is also a credit to the graphics 
+since the kids ask for it (sometimes) instead of any of 
+the arcade games we have. It is an excellent example 
+of the motivational value of games because if is similar 
+to, but much more popular than, Edu-Ware's SPELLING 
+BEE AND READING PRIMER which doesn't use the game 
+format.
+
+I □ YES, I want to have more fun 
+. playing home computer games!
+
+YOU’LL HAVE 
+FUN WHEN 
+PLAY BY THE
+
+THE SURVIVAL KIT FOR APPLE 
+COMPUTER GAMES is the only 
+book that gives you the play-by- 
+play on two dozen of the most 
+exciting home computer games.
+
+Covering games in four categories 
+— Adventure, Arcade, Fantasy, and 
+Strategy — the book's not too sophis- 
+ticated for beginners, yet packed with 
+plenty of challenges for avowed computer 
+game freaks. For each game you'll find 
+detailed, fun-to-read descriptions, win- 
+ning strategies, tips from experts, and 
+a quality rating. All the games run on 
+an Apple and hardware specs tell you at a 
+glance what other machines can be used (many 
+games run on the Atari 400 or 800, the TRS-80, and the IBM
+
+Its time again for another issue of 
+Computer Gaming World and Micro- 
+computer Mathemagic. First of all, 
+did you find a winning strategy for 
+the game of FIFTY? For those of you 
+tuning in for the first time (where 
+have you been?), this game is 
+played by two players who alternate 
+turns in picking a number. In each 
+case, the players choose from 1, 2, 3, 
+4, 5, 6 and a running tally is kept. First 
+player to make the tally hit 50 wins.
+
+In the last issue of CGW I gave one 
+computer listing of a program which 
+allows one to play against either a 
+human or computer opponent. 
+Recall that the computer opponent 
+plays first and the program prompts 
+for whether you wish it to play 
+somewhat randomly or completely 
+logically. (In the latter case, the 
+computer is unbeatable, as you will 
+see momentarily from a discussion 
+of strategy).
+
+If you played enough, you should 
+have discovered that whoever goes 
+first has a natural advantage in the 
+game, but this is not obvious at first. 
+In fact, when people first play, they 
+usually pick numbers randomly for 
+the first few turns. When the tally hits 
+the thirties, the action slows down as 
+the players begin to think: "What 
+should I pick now?".
+
+This leads the player to examining 
+his optimum situations. When the 
+tally is getting close to around 40, 
+you would like to have the total be 
+43 (which is 7 less than 50, please 
+note) after your turn. Why 43, you 
+ask? Well, the opponent has to pick 
+at least 1 and at most 6. If he picks 1 
+the total becomes 44 and you can 
+pick 6 on your next turn to win. On 
+the other hand, the most he can 
+pick is 6, for a total of 49 after his 
+turn, so he can't win. You can prob- 
+ably see now that no matter what 
+he picks, you can then win.
+
+Okay, so what about the previous 
+turn? Well, by the same kind of rea- 
+soning, you would like the tally to be 
+36, which is 7 less than 43. Why? So 
+then no matter what your opponent 
+picks, you can make the total after 
+that turn become 43. Specifically, if 
+he picks X, then you pick 7-x. (If he 
+picks 1, you pick 6; if he picks 2, then 
+you pick 5, etc.)
+
+If you trace this argument back- 
+wards, subtracting more and more
+
+multiples of 7, you will find this to be 
+the unique winning strategy.
+
+Whoever goes first can always win 
+by first picking 1, and thereafter, 
+whenever your opponent picks x, 
+you pick 7-x on the immediately fol- 
+lowing turn. This insures that at the 
+end of your turns the running totals 
+are 1. then 8, then 15, then 22, then 
+29, 36, 43 and finally, 50.
+
+TYPICAL GAME IN WHICH COMPUTER (#1) 
+WINS BY THE STRATEGY (TRS-80 VERSION)
+
+I still invite readers to consider the 
+questions raised last issue. For 
+instance, what happens if you alter 
+the game to include fewer choices, 
+such as only being able to choose 
+2, 3, 4, 5 each time; or playing for 
+more points; or making the choice 
+of numbers vary each turn, (You 
+could let players choose f or 2 only 
+second turn; 1,2, 3. or 4 on their third 
+on their turn, and so on). The possibil- 
+ities are quite endless, and I would 
+be glad to hear from readers about 
+interesting variations.
+
+ported by other computers (although 
+Apples and some others have com- 
+parable commands, I have been 
+told), so I had to provide what I 
+could. Okay, enough about style for 
+now.. .Let's look at something newl
+
+My challenge to you is to write a 
+BASIC program to find all such pri- 
+ces. Send these to me and I will pub- 
+lish the best ones a few issues down 
+the road.
+
+Next issue I will have some new 
+goodies for you. In the meantime, 
+send all your comments, questions, 
+suggestions, and so on -to me 
+directly:
+
+EPIDEMIC: “An Apple (or PC) a day. .
+
+Meteorites Impacted last night In 
+the United States, Scandinavia, 
+and India, triggering raging 
+epidemics of a strange alien 
+disease In each region.
+
+Disease rate In the US Is the 
+lowest of the three, at 2.4 on the 
+1 to 5 scale, with 5 Indicating 
+Pneumonic Plague level. We've 
+hit Scandinavia and India with 
+Gamma Globulin treatments.
+
+Over 88 Million dead worldwide. 
+Epidemic In the US now 2.7 and 
+rising. Scandinavia Gamma Glob- 
+ulin effectiveness Is below 
+average, deathrate stable. Indian 
+epidemic Is at stasis, and so will 
+not spread or escalate— a good 
+buffer zone.
+
+Today we Insfitufed a 5 day 
+"Clean Sulf" policy In the US. 
+Effects should be felt Immediately 
+to some effect and strongly 
+within 2 to 3 days.
+
+US clean suits totally Ineffective!! 
+The virus is too small and goes 
+right thru the filter units. . .worst 
+of all, fhe US HAS Infected 
+Canadal
+
+In Scandinavia, the Gamma 
+Globulin treatments are having 
+only miniscule effect. . .and we 
+can't recall the mobile teams in 
+less than two more days!! They're 
+dying like files!! ETA of fhe 
+Pheumonio Level in THREE DAYSII 
+The only bright point Is that India 
+has been cured!
+
+This epidemic is getting out of 
+hand! US enfered Pneumonic 
+Phase, 145 million dead, and the 
+disease has spread to Central 
+America. Western Europe and 
+China both getting worse, and 
+the Soviet Delegate Is calling tor 
+Nuclear Sterilization of North 
+America.
+
+Greenland, Eastern Europe, and 
+the Soviet Union now infected!! 
+Mass panic spreading worldwide 
+as total deaths approaoh one 
+billon. Anti-Pneumonic Remedy 
+#4 failed In US, fatal destruction 
+of all senfienf life in fhat region 
+expected In three daysll
+
+We haven't got a chance. . .the 
+epidemic Is too widespread. . .we've 
+tried everything. . .too late. . .feel 
+feverish. . .can't think clearly 
+. . .why are there green and 
+purple spots on my hands?. . . . 
+can anyone out there hear 
+me???
+
+Thus ended my first attempt at 
+Level Four, the easiest ievei of SSi'S 
+New introductory strategy game 
+Epidemic. The worid is broken down 
+into fourteen geographicai regions 
+which are menaced by a swarm of 
+meteorites carrying the deadiy alien 
+microbes which, on its iast swing 
+thru this part of space, wipped out 
+the dinosaursi!
+
+status update, teliing you how many 
+have died in each area, how iong 
+before the regionai epidemic 
+reaches Pnemonic Phase (becomes 
+airborne and even more deadiy), 
+and whether the infection level is 
+rising or falling,
+
+This update heips you formulate 
+your overall strategy, after which 
+you'il get a radar update (showing 
+locations of approaching meteo- 
+rites) and finally a world map 
+update with a menu allowing you 
+to obtain detailed regional in- 
+formation, to initiate attempted 
+cures and/or fire missiles at in- 
+coming meteorites, and even to 
+nuke areas that are too far gone!
+
+Unfortunately, you have a very 
+limited number of actions per turn.
+
+At levels 4 and 3 (the two easiest) 
+you have only two options per turn, 
+while at level 2 and 1 (the hardest) 
+you have three options per turn. This 
+often leads to conflicts between 
+whether to treat an already infected 
+area or launch a missile at an 
+incoming 'target' to try and prevent 
+additional regional infections.
+
+Your primary strategy should be 
+to create stasis zones (infection 
+level between 1.0 and 2.0) which 
+will prevent the spread of the 
+epidemic to other regions. If a 
+region slips past stasis and is fully 
+cured, you may regret it very quickly 
+when that region becomes rein- 
+fected and you have to start all 
+over again.
+
+The best cure you have is Interfer- 
+on. Unfortunately, you only have 
+one day's supply of Interferon per 
+epidemic per region, and you just 
+can't be everywhere at once. All 
+remedies except Interferon last for 
+more than one day — two to five 
+days is the range — and each has 
+its own effectiveness curve.
+
+The catch is that any given 
+remedy can be more or less 
+effective than anticipated, and 
+once you start something, it has to 
+run its course before you can try 
+another remedy. For example, in 
+the game described above, when 
+the "clean suits'' in the US were
+
+For ship to ship combat between 
+dreadnoughts, the foiiowing gener- 
+aiities shouid be usefui in designing 
+new ships. A high technoiogy ship is 
+usuaiiy stronger than more numer- 
+ous iower technoiogy ships. Crew 
+effeciency of one is adequate for 
+high technology ships. For a dread- 
+nought with short range weapons, 
+about 15 to 20 percent of the totai 
+space shouid be armor, and don't 
+skimp on shieids. A ship with mostly 
+short range weapons needs lots of 
+protection in order to get in close, 
+hit hard, and get back out safely 
+again. Siege phasers are the most 
+economical short range weapon, 
+but you should also have about 
+one photon torpedo to drain shields, 
+and one plasma (if you can afford 
+it) to destroy armor. Give your ship 
+extra engines as you will need the 
+extra power to repair shields and to 
+change course when you take 
+damage. You should have about 
+five to ten marine detachments on 
+board as insurance against trans- 
+porter ships like Ship B. You don't 
+need many because one surviving 
+crew or marine detachment can 
+operate the ship. You should have 
+about 12 to 16 belts as insurance 
+against ships like Ship A. All ships 
+must have a range of at least one if 
+you plan to use them in the new 
+strategic game.
+
+A final word of caution: if the 
+situation looks desperate, don't be 
+ashamed to run away before the 
+dastardly Klingons breach the 
+shields. Discretion really is the better 
+part of valor. Even the immortal
+
+John Paul Jones once said, "Give 
+me a fast ship, for I intend to sail in 
+harm's wayl" Good luck and good 
+hunting!
+
+Other projects being worked on at SSI include 
+aWWII European Theatre game which will cover 
+the warfrom England toMoscow. Land, sea, and 
+air units will play a role in this "monster game". 
+Gary Grigsby is working on an Eastern Front WWII 
+game which will run on the Apple and Atari. 
+Using the Guadalcanal game system, the game 
+will involve strategic and tactical movement 
+modes in a week-per-turn format.
+
+Bruce Ketchledge(Dneiper River Line— Avalon 
+Hill) is working on a Geo-political game for SSI. It 
+will involve economic, political, and military 
+elements and will run on the Apple and perhaps 
+the Commodore 64. Look for it this summer.
+
+Several SSI games are being translated to the
+
+version of COMPUTER BASEBALL (problems with 
+getting the out-of-house programmer to deliver).
+
+MILLIONAIRE is a stimulating 
+experience for anyone who enjoys 
+the strategic decisions inherent in 
+high finance, its system definition, 
+based on carefui research and 
+continuous probabiiity, makes the 
+game both reaiistic and fascinating. 
+The ieveis of expertise and their 
+varied options, aiong with the 
+potentiai for different market 
+environments, give the game an 
+assured iongevity in the strategy 
+gamer's iibrary.
+
+Garden, for insfance, takes over a 
+minute to begin, and must be 
+rebooted to start with a new 
+garden. None of the games have a 
+pause command. None of them 
+record a high score.
+
+Have you heard? Atari is bringing 
+out an expanded Eastern Front on 
+a cartridge. The year is going to get 
+better.
+
+Blackjack lovers this Is iti With 
+Championship Blackjack from PC 
+Software'^ou can play under realist- 
+ic conditions using the rules from all 
+the gambling funspots. Before going 
+into the details, a rundown of the 
+features and playing options avail- 
+able with Championship Blackjack 
+should be enough to convince you, 
+as it did me, that it is an outstanding 
+blackjack software package which 
+is even better than the hard-wired 
+setups you put your quarters info at 
+the casino while you're waiting in 
+line to see a dinner show.
+
+The game options include:
+
+• All allowable plays are supported, 
+including stand, hit double, split 
+respllt insurance, and surrender;
+
+• Tournament and double expo- 
+sure play;
+
+• Ability to set your own rules;
+
+The game features include:
+
+• Monochrome and color displays, 
+with sound;
+
+The game is so complete that about 
+all you can't do is order cocktails 
+and look at the dealer's eyes when 
+he checks for blackjack.
+
+The game will accommodate up 
+to six players and any of these can 
+be played by the computer itself. 
+Players automatically have their 
+moves checked against the basic 
+strategy developed by Julian Braun
+
+and, additionally, player's moves 
+can also be checked against 
+Braun's Point-Count system. Poor 
+decisions based upon these sys- 
+tems, are then indioated by appro- 
+priate messages.
+
+The general flow of the game is as 
+expected. Cards are shuffled, bets 
+are placed, hands are dealt, and 
+players make their decisions. What 
+makes this game an excellent 
+instructional tool, is that at the 
+upper left of the screen, the pro- 
+gram displays the running count, 
+the true count (since you can't 
+actually see the shoe to see how 
+many decks are left), the recom- 
+mended move using basic strategy, 
+and the recommended move using 
+the Point-Count system. And, if you 
+still can't make up your mind, there 
+is a help screen available to show 
+you all the options.
+
+I played the game on an IBM 
+monochrome display and found the 
+graphics to be excellent. The screen 
+layout is similar to that green felt on 
+a blackjack table. Cards are dealt 
+face-up, down cards down, and hits 
+and splits are neatly overlapped. 
+Player's names, their current bank- 
+roll, and current bets are always dis- 
+played at their respective places on 
+the fable. The sfatisfics screen is very 
+helpful and lets you know at any 
+time how everyone is faring, this is 
+most important in tournament play 
+and when running simulations.
+
+The only recommendation I have 
+for the developers of the game is an 
+added feature that will allow prac- 
+tice drills on such things as soft- 
+standing rules, soft-hitting rules, pair 
+splitting decisions, double down 
+decisions, and surrender decisions.
+
+If you are a beginning blackjack 
+player, a hearty welcome to the 
+game. You won't find a more helpful 
+and enjoyable way of learning than 
+Championship Blackjack. If you're 
+an expert, counter, tournament 
+player, or professional, you will find 
+Championship Blackjack to be an 
+outstanding computer game.
+
+Good luck, and see you at the 
+tablesi
+
+NAME: Microbe
+
+TYPE: Action Adventure
+
+Robert Clardy and Synergistic Soft- 
+ware have done it againi As much 
+of a breakthrough as ODYSSEY was, 
+Clardy has outdone himself with 
+MICROBE. It's like nothing I've ever 
+played. Read on and find out why.
+
+Do you remember the movie 
+"Fantastic Voyage"? The one where 
+a submarine was shrunk down to 
+microscopic size and injected into 
+the vein of a critically III patient? The 
+tiny sub navigated the venous 
+system, fended off the attacking 
+antibodies and white cells, and 
+went on to clear the blood clot in 
+the brain.
+
+MICROBE is based on a similar 
+scenario. Any of a number of things 
+can be wrong with the patient (but 
+it's always something in the brain). 
+You and your crew, starting in a leg 
+vein, must make your way to the 
+brain by passing through various 
+organs of the body. At a minimum, 
+you must pass through the heart 
+(twice), the lungs, the brain, and all 
+the connecting veins and arteries. 
+On your journey you may hook up to 
+the kidney to coat your ship with 
+antibody repellant, the liver to take 
+on more fuel, and the lung to replen- 
+ish your air. You will be attacked by 
+germs, viruses, and the body's own 
+defense mechanisms.
+
+If you play alone, you must take 
+on the roles of all the sub's personnel: 
+captain, navigator, pilot, technician, 
+and physician. And that will keep 
+you VERY busy, I like playing with 
+three or four others, with everyone 
+faking an appropriate role. The 
+captain runs the keyboard and 
+gives the orders. The navigator 
+keeps track of where in the body the 
+sub is. The pilot uses a game paddle 
+to steer the sub while looking at a 
+display of the sub's position; he must
+
+avoid oncoming traffic (red and 
+v/hite ceiis), The technician takes 
+care ot repairs, keeps track of 
+inventory, and fires the iaser, when 
+appropriate, whiie viewing a 
+stunning dispiay out the front 
+window of the sub. The physician 
+monitors the patient and prescribes 
+drugs and other treatment.
+
+Aii of the above is accompiished 
+in reai time whiie franticaiiy con- 
+suiting manuais, reading the radar 
+scope, taking biood tests, etc. And 
+it's fun! But aiso, it's educationai. 
+Anyone who piays this game can't 
+but team, s,om,e an, atom, y, 
+physioiogy, and pharmacoiogy. ! 
+have been exposed to plenty of 
+programs that claimed to be ed- 
+ucational games, but this is the 
+ONLY one that succeeds.
+
+MICROBE is designed to work with 
+VOTRAX, ECHO, and MOCKINGBOARD 
+speech products. My version runs 
+with the Mockingboard, which adds 
+special sound effeots and a talking 
+computer. I like these features in 
+MICROBE, but I'd like the game 
+even without them.
+
+I thoroughly recommend MICROBE 
+to gamers of every stripe for the 
+enjoyment it provides, and I recom- 
+mend it to everyone else for its 
+educational content.
+
+2-4 computer and/or 
+human
+
+Risk fans rejoice! Your favorite 
+board game is now available for use 
+against one, two or even three
+
+computer opponents. You no longer 
+have to sorounge around at odd 
+hours of the night hoping someone 
+will take your challenge. With the 
+aid of your PC you can choose to 
+fight in Europe of 1942 or Scotland 
+1750,
+
+Like the popular board game, 
+CCNQUEST is a strategy war game. 
+The object is to conquer territories 
+adjacent to countries which you 
+hold. CCNQUEST has several en- 
+hanced features which are not in 
+Risk. Fast moving computer oppo- 
+nents provide only breathing time 
+beloje ill's turn once again. A 
+fine text window displays all the 
+necessary information as battles 
+ensue. The graphics employed out- 
+line and color-in conquered terri- 
+tories quickly.
+
+At the beginning of a turn, you are 
+allotted a certain number of armies. 
+You can deploy them wherever you 
+see fit. Troups not deployed are 
+stored for your next turn. Next, you 
+can either attack or finish your turn. 
+Each country is displayed with the 
+owner's color and the total amount 
+of occupying armies. After attacking 
+and defeating the enemy, you 
+decide how many troups to leave 
+and how many to move into your 
+new territory. After this decision, the 
+computer fills in the newly con- 
+quered land with your oolor. At- 
+tacking continues until you decide 
+to stop. For the last move of your 
+turn, you oan pull troups away from 
+the front lines to be stored along 
+with your allotted armies for the next 
+turn. In this way, you oan muster 
+strength for oounter attacking or even 
+defending your front lines.
+
+To start the game, you can 
+choose the number of armies to be 
+placed in each country. Three is 
+suggested, although the experi- 
+enced player can decide to start 
+with upta nine. If you like to show off 
+your computer, you oan have two, 
+three or four computer opponents 
+square off at each other. Any com- 
+bination of human and/or computer 
+opponents up to four can play. 
+Ownership of countries at the start 
+of each game can be the same, or 
+you can opt to have the oountries 
+randomly distributed. When time is 
+short and the war is still on, a "save" 
+feature permits you to continue at a 
+later time.
+
+One major problem occurred 
+when I was loading in the European 
+map. After being prompted by the 
+computer, the map of Europe was 
+drawn in. Just before the countries 
+were colored in, I received an errar
+
+message stating "out of memory 
+2080". From that point, it was impos- 
+sible to proceed. After contacting 
+Sirius I finally was lead to the easy 
+solution. It seems that because my 
+machine has an asynchronous com- 
+munications card, Basic will auto- 
+matically allocate a communica- 
+tions buffer when it boots up. So to 
+prevent this from happening, make 
+sure you type in Basica/ c:0 instead 
+of Basica (as the directions call for). 
+This will cause Basic to start up with 0 
+buffers. With this problem solved, I 
+had no trouble loading in the 
+European game.
+
+All in all, CONQUEST is an en- 
+hanced version of a popular board 
+game. The several options of game 
+set-up provides variety that makes 
+the game life last after countless 
+use. Graphios and text window 
+display are done well. The docu- 
+mentation is adequate, although 
+the directions should address errors 
+that could oocur with loading more 
+adequately. The gamer who enjoys 
+spending hours and hours on one 
+detailed battle may not appreciate 
+the ease and uncomplicated nature 
+af battle. However, most gamers will 
+enjoy the swiftness of execution and 
+the ebb and flow of battle. The 
+graphics used in drawing both 
+Europe and Scotland are clear and 
+well depicted, and the text display- 
+bax provides important information 
+such as players turn, countries doing 
+battle and odds and outoome of 
+each battle. With the addition of 
+some sound routines, this game 
+oould become a classic. As it stands, 
+CONQUEST is a very enjoyable game, 
+simple to learn and challenging 
+enough for the serious computer 
+gamer. Mark Lacine
+
+Taxman move over and make 
+way for the newest in eat-the-dots 
+games, Super Taxman 2.
+
+ST2 is described as a new improved 
+version of the original TAXMAN, 
+Actually It's a totally different version 
+of the classic maze games.
+
+In this one, you're a little pie- 
+shaped tax-collector who has the 
+undesIred job of collecting all the 
+money dots while trying to save his 
+hide from angry citizens. Sounds 
+pretty easy right? Well not so fast! 
+First there are four all-new mazes, 
+instead of the traditional one maze 
+game. And as if that wasn't enough, 
+in order to earn an extra man you 
+have to complete an ultra-fast chal- 
+lenge stage (every three mazes). 
+Gratuitously Brian Fitzgerald, the 
+program author, provided us with six 
+energy dots instead of the usual 
+four.
+
+Other features include a level- 
+select option, that allows the player 
+to choose any of the ninty-nine lev- 
+els at which to start, and a pause 
+function. For the young at heart, Mr, 
+Fritzgerald has given us five new 
+cartoons and some bouncy music. 
+The cartoons can be viewed before 
+the game and at various levels. The 
+music, on the other hand, pops up 
+throughout the game. Finally, as in 
+Taxman, Super Taxman gives the 
+black and white/color option.
+
+The graphics are very well done, 
+and the animation is virtually flicker- 
+free. Sound is an exact carbon of 
+Taxman.
+
+The challenge of Super Taxman is 
+to use the energy dots wisely. It's not 
+always easy to do when you have 
+pesty citizens on your tail. One stra- 
+tegy I found is to concentrate on fin- 
+ishing the maze rather than trying to 
+eat all the citizens when they turn 
+blue. Despite the fact that maze- 
+chase games have been overused, 
+ST2 is a nice little game.
+
+It's World War II and you are in 
+command of a diesel submarine 
+somewhere in the Mediterranean. 
+Your mission: to destroy all enemy 
+merchant shipping in these waters. 
+You've tracked this convoy for ten 
+minutes and you're ready to strike. 
+Up periscope. The convoy's lead 
+ship is a destroyer. Fire one! Fire two! 
+You watch as both torpedoes strike 
+the ship and it begins to sink. Turn- 
+ing your attention to the second 
+ship, a tanker, you fire two torpe- 
+does. Two hits! Suddenly your sub 
+shudders. You're under fire from the 
+second destroyer! Dive! Dive! Reduce 
+speed, stop all engines. You wait, 
+not daring to breathe. Finally, the 
+sound you dreaded most begins — 
+Depth Charges!!
+
+This is the action in the Thorn EMI 
+Video game cartridge. Submarine 
+Commander. As Commander of a 
+WWII Submarine, the player must 
+sink all convoys in the area. The 
+player has a limited supply of fuel, 
+torpedoes, air, and charge in the 
+batteries. To recharge batteries, and 
+replenish air supply, the sub must 
+surface. Surface speed is faster than 
+underwater speed, but uses more 
+fuel. Scoring is based on the amount 
+of fuel left, torpedoes remaining, 
+and game time.
+
+The game makes excellent use of 
+the Atari's graphic and sound 
+capabilities. It has three screens. The 
+first screen is a detailed map of the 
+Mediterranean, showing the subma- 
+rine's position, positions of all con- 
+voys and land masses in the area. 
+Each screen has indicators showing 
+compass heading of the sub, 
+amount of fuel and torpedoes left.
+
+the submarine's speed, damage 
+indicators, amount of air left, battery 
+charge, position of the submarine 
+relative to the sea bottom, and a 
+game clock.
+
+The second screen is the Sonar 
+Scope, It looks, sounds, and works 
+like a real sonar scope. Two indica- 
+tors are added to this screen; ton- 
+nage sunk and Flydrophone Chart. 
+The Flydrophone shows the player 
+which direction to steer to intercept 
+the convoy.
+
+The third screen is the most impor- 
+tant. This is the periscope view. This is 
+where all the action takes place. 
+This screen shows clouds, water, and 
+the ships. As the ships enter the view, 
+they're black shapes. The closer they 
+get the more detailed they become. 
+When torpedoes are fired they 
+appear on screen and move toward 
+the target. A 3D effect is achieved 
+with your torpedoes receding in the 
+distance. When a torpedo strikes 
+a ship, the water billows up in the 
+explosion with excellent sound 
+effects as the ship slowly begins to 
+sink. Ships can also fire back as evi- 
+denced by flashes and sounds of 
+their guns. If the sub takes a hit, the 
+whole screen shakes.
+
+There is one minor problem in the 
+game. Moving the submarine, 
+especially in the heat of battle is dif- 
+ficult to grasp. The sub doesn't turn 
+as fast as the player wants. This slows 
+down the action, but once the 
+player gets used to it, it isn't that 
+noticable.
+
+The game is in real time using the 
+joystick and keyboard. There are 
+nine levels of play with ships on lev- 
+els seven thru nine possibly requiring 
+two hits to sink. There are four types 
+of ships: destroyers, tankers, cargo, 
+and PT boats.
+
+The game ends when the sub runs 
+out of fuel, air, sinks, or the battery 
+charge is depleted; while scoring is 
+based on the length of the game 
+the tonnage sunk, and the amount 
+of fuel used. The user manual is very 
+good, covering all aspecfs of the 
+game. This game will appeal to 
+those who like arcade graphics 
+and sounds, but enjoy a sense of 
+wargaming.
+
+Flosea Baffles
+
+Silicon Cerebrum and 
+Route 80 are on vacation. 
+Look for them again next 
+issue.
+
+SSI's Battle for Normandy (BFN), 
+continues the design and develop- 
+ment tradition of Tigers In The Snow 
+with additional refinements. Cover- 
+ing the initial Normandy landing 
+through the build-up prior to 
+Operation Cobra, the game takes 
+14 turns (June 6 through June 30) in 
+two day increments. Included are 
+air and naval firepower capabilities, 
+weather and logistical consider- 
+ations. The game can be played 
+with two players or solitaire with the 
+computer acting as the “German" 
+player.
+
+The regimental and brigade-sized 
+units cannot stack together, and 
+once a move is made the player is 
+committed to that move. A cycle of 
+rotation through available units for 
+movement continues five times in 
+order to select the sequence of 
+what units will move first. Unit 
+capabilities are displayed during 
+movement and combat, showing 
+designation, combat strength, 
+leadership and fatigue ratings, 
+supply condition, rated effective- 
+ness, terrain stacked on, and 
+movement factors left during the 
+current turn. When units move into 
+an enemy unit's zone of control 
+they stop, but are not obliged to 
+attack (rigid zone-of-control). 
+Moving into an enemy unit's zone of 
+control consumes four movement 
+points unless moving directly from 
+one enemy zone of control to 
+another, which consumes eight 
+movement points.
+
+Units must remain within two 
+hexes of a depot unit or beachead 
+hex to remain supplied. Units that 
+are unsupplied receive deleterious
+
+effects to movement, combat, and 
+fatigue ratings. General allocation 
+of available Allied amphibious 
+transporf occurs once every turn 
+(two days), and such allocation 
+must choose between differing 
+percentages of amphibious (unif 
+transport), combat supply, general 
+supply, and fuel. Beachead units 
+are quite vulnerable to attack, and 
+their loss will result in a shut-down of 
+that beachead with a diminution of 
+general amphibious transport 
+capabilities.
+
+The amphibious assaults in the 
+first turn will require one or two 
+divisions to be landed for each 
+beach defense to be cleared. 
+Beachead units automatically land 
+first, followed by airborne landings 
+and ground units during the first 
+turn. As the invasion and build-up 
+continues, depot units can extend 
+the line of supply two hexes from 
+beacheads.
+
+The menu presents a one or two- 
+player option, along with options for 
+variable Allied and German 
+strengths in air and naval firepower, 
+transport capabilities, reinforcement 
+times, leadership and combat 
+ratings, and the ability of the 
+Germans to move the first day. An 
+average move takes about ten to 
+fifteen minutes, with about two to 
+three minutes used by the computer 
+in the solitaire version of play for 
+resolution of German movement 
+and combat. The sequence of play 
+is traditional — the Allies move and 
+then attack then Germans move 
+and attack, and finally the end of 
+turn results are displayed (with a 
+save game option).
+
+As a historical simulation, BFN is a 
+great improvement over Tigers In 
+the Snow. The Normandy campaign 
+is sufficiently well documented to 
+provide correct orders of battle for 
+the level of units presented (regi- 
+ments, brigades, and divisions). 
+Once again, as in Tigers, regiments 
+and brigades cannot stack together 
+or move through the same hex at 
+the same time. This last element, in 
+BFN is a contradiction of well- 
+established unit frontages for the 
+period. Nevertheless, this game is a 
+generally good representation of 
+the Normandy landings and build- 
+up.
+
+The time used in the computer's 
+moves is a dramatic improvement 
+upon earlier SSI titles, having a 
+minimum of "dead time" as the 
+computer moves units and deter- 
+mines combat. No option is pre- 
+sented, unfortunately, for checking
+
+at the end of a movement phase to 
+double-check with the player for 
+acceptance of that turn's move- 
+ment. Overall, Battle for Normandy 
+is an enjoyable game that will allow 
+multiple playings and repeated 
+playings with equal satisfaction.
+
+SPACE STRIKE is a Space Invaders 
+type game for the IBM-PC. As one 
+would expect, the object is to stop 
+the aliens who march across the 
+screen from reaching the bottom or 
+from destroying your space tank 
+(gun). Points are given for hitting the 
+alien saucers which travel quickly 
+across the screen from time to time. 
+High scores are saved to disk.
+
+The strong points of the game 
+include the option of using either 
+keyboard or joysticks. Using the 
+keyboard is quite cumbersome and 
+not suggested if you want to achieve 
+any reasonable score. This is not the 
+fault of the programmer, but is 
+generally the rule for any arcade 
+game where agility is needed. The 
+author, however, has made it pos- 
+sible for you to change the playing 
+keys so that you can select the ones 
+that are the most convenient. You 
+also have the option to turn the 
+sound off and to freeze the game in 
+progress.
+
+SPACE STRIKE is a simple but 
+effective game of Space Invaders. 
+Graphic quality for the aliens, space 
+creatures and missiles is fair. The 
+graphics displayed when an alien 
+ship is hit is first rate. The accom- 
+panying sounds add to the effect. 
+When hit, the alien spacecraft 
+fragments into many discernable 
+pieces which gently float down the 
+screen. The destruction of your 
+space tank is also finely illustrated. 
+Once hit, your craft fragments into a 
+mass of tiny pieces as it is strewn 
+about the screen.
+
+In conclusion, SPACE STRIKE is a 
+new name for an old game. This 
+doesn't change the fact that it is a 
+well programmed, error-free game. 
+It is recommended to those who are 
+looking for a good quality Invaders 
+program.
+
+As you travel through the time 
+periods you will visit villages, cities, 
+castles, dungeons, and towers where 
+you can purchase food, spells, 
+transportation, armour, and weap- 
+ons. You can even stop in at the 
+local tavern to have a drink and 
+hear the local gossip or bribe the 
+barkeepfora hint.
+
+You also have an entire solar 
+system to explore with each planet 
+having its own features and towns to 
+visit. You might even discover the 
+whereabouts of the mysterious 
+Planet X.
+
+Your first quest upon entering 
+ULTIMA II is to safely make your way 
+to the nearest settlement to arm 
+yourself against the nastier inhabi- 
+tants that roam the world. You also 
+must not forget to make sure you 
+have enough food to last for awhile. 
+Otherwise you can die if you're too 
+far from a village and can't get 
+back in time for food. I found this out 
+the hard way.
+
+I spent a lot of time the first few 
+tries making new player disks until I 
+was able to get close to the water 
+and board a frigate. (You need 
+"something" in your possession to 
+be able to board the frigate but it is 
+obtained by doing battle with the 
+inhabitants and should not take 
+long). It is difficult staying alive until 
+a frigate appears. However, once on 
+the frigate you patrol the shores of 
+the continents and attack the Ores, 
+Devils, and Balrons with the ships 
+guns. You will find that you lose little 
+or no hit points during the battle 
+and it doesn't take long to build up 
+your inventory of gold, possessions, 
+and experience points. The best 
+time period for this is the Pangea.
+
+When you initially travel through 
+the time doors you end up being 
+stranded on one continent until a 
+frigate ventures close. This sometimes 
+took a while and I was determined 
+to find a solution to this lack of 
+transportation. Once you are on a 
+frigate you can get other frigates. 
+Instead of firing on hostile frigates, 
+head for land and dock your frigate. 
+Then board the hostile frigate. It will 
+become friendly. You now have two 
+frigates. In this manner any number 
+of frigates can be docked by the 
+different time doors. This can be very 
+helpful to you as you travel about.
+
+When you press the "Z" key you 
+are shown the status of your char- 
+acters attributes, experience points, 
+and inventory. You have to keep a
+
+careful wafeh on five items, but four 
+of these items deserve special 
+attention. They are attributes, 
+torches, keys, and tools. You are 
+allowed to have 99 of each but go 
+just one point above and the total 
+resets to zero. It's not healthy to have 
+any one of your attributes go to zero, 
+let alone having to lose keys that are 
+very hard to come across. Experience 
+points were very important in ULTIMA 
+I and you strive to increase them but 
+in Ultima II they are not important 
+and if you get above 9999 the 
+counter will just reset to zero.
+
+There are dungeons and towers 
+which are similar in detail to other 
+popular games but are not really 
+necessary areas to explore to win 
+the game. However, I did enjoy 
+mapping the levels and there were 
+definitely new twists added that I 
+have not experienced in other 
+dungeon-type games. It is very 
+expensive to reach the highest floor 
+in a tower or the lowest level in a 
+dungeon.
+
+Remember to visit all time zones 
+and planets. Transact with everyone 
+you can, it is very easy to let the most 
+important contact slip through your 
+fingers if you are not careful.
+
+There is one weapon you need 
+before you can effectively attack 
+Minax and that is the magical 
+quicksword ENILNO. The instructions 
+say you cannot buy it, you must earn 
+it. I had to buy it.
+
+You use a lot of money in ULTIMA II 
+trying to get information so it is wise 
+to know where and how to get 
+restocked quickly.
+
+My copy of Ultima II was one of the 
+first off the production line. When 
+you first build your character you are 
+allowed to spread 90 points be- 
+tween the five attributes. If you didn't 
+give at least 30 points to strength it 
+turned out you were not able to 
+wear either the reflector or power 
+armor. Without the reflector suit on 
+you could not venture out into 
+space. I was lucky and gave my 
+character 30 points initially and 
+never saw that problem. Although I 
+never was able to wear the power 
+suit which would have made me 
+less vulnerable to hits. This has been 
+corrected by Sierra On-line.
+
+The game has a nice feature in 
+that it automatically saves your 
+character at certain points in the 
+game. Even this did not help me in 
+one instance. I had ventured out 
+into space with very little food and 
+was unable to get close to a village
+
+to buy food without dying. At this 
+point in the game my character 
+had been very strong and I was able 
+to travel throughout the time periods 
+without too much trouble because 
+of the possessions and vehicles I had 
+accumulated. I hated to even think 
+that I would have to start over. I 
+found a partial solution for anybody 
+who gets in this predicament. Start a 
+new character on a new disk and 
+build him up so he has about 5000 
+hit points and the same amount in 
+gold. Somewhere in this new game 
+remove your new disk and put your 
+old disk into the drive. Press Q to 
+save. The computerwill save your 
+new character on your old disk. You 
+will then still have use of whatever 
+frigates, planes, or shuttles that your 
+previous character used. I do not 
+know if this will work in all instances 
+and I recommend it only as a last 
+resort, it did save me a lot of time.
+
+One thing you learn quickly while, 
+piloting a shuttle is that you only 
+have one chance to land. If you do 
+not land on grass you die, no 
+exceptions. The shuttle will continue 
+to circle every planet until you press 
+a key so it is wise to allow it to initially 
+circle every new planet once before 
+you land so that you know what you 
+are getting into.
+
+When you first get into combat 
+you start acquiring items that you 
+have no idea what they are used for. 
+You usually end up finding out the 
+hard way so watch your cursor every 
+chance you have during battle for 
+hints.
+
+One of the most difficult item(s) to 
+find and obtain are the keys. Let me 
+just say that the initial few are costly 
+but there are ways to use these first 
+few to build up more than you will 
+need.
+
+The world of ULTIMA II is vastly 
+improved over ULTIMA I. The villages, 
+castles, and towns are all unique; 
+the oceans and lakes even have 
+animated water. My only thought 
+as I finished the game was that very 
+little of this enormous work was 
+really utilized as being required to 
+complete the game. It was almost 
+as if this was only a small intial 
+quest to give you the lay of the 
+land and that additional scenarios 
+would be released, each one using 
+more of the game until the 
+"Ultimate" quest was finished. 
+Therefore I was not surprised at the 
+little ad that appeared at the 
+bottom of my screen at the 
+completion of this quest. It said 
+that. . . IS]
+
+START, RESTORE, AND SAVE (with up 
+to five different saves). For controi- 
+ling the amount of detaii given in 
+room descriptions there's BRIEF, 
+SUPERBRiEF, AND VERBOSE. And, for 
+making a printed transcript of your 
+adventure there's SCRiPT and 
+UNSCRiPT to turn a printer controi on 
+and off.
+
+Even the running problem of every 
+adventurer — getting kiiied —is 
+bandied with finesse. Instead of 
+forcing you to start over at square 
+one (perhaps with a re-boot), Zork, 
+in most cases, scatters your posses- 
+sions and reincarnates you near 
+where you began the adventure.
+
+So that i don't iose my reviewer's 
+iicense, or my credibiiity, i guess i 
+shouid mention a few of Zork's 
+shortcomings. The troubie is that for 
+a game of its type Zork has no 
+serious fiaws. If Zork does have a 
+flaw, if is that the empire is, perhaps, 
+a bit too fanciful — if lacks an 
+internally consistent theme. For 
+example, Zork I contains, among 
+other things, an Egyptian Tomb 
+room, a troll room, a Flood Control 
+Dam with electrical power, and the 
+Gates of Hades, Don't get me 
+wrong, these places are exciting to 
+discover, explore, and relieve of 
+their treasures; but what are they 
+doing in the same world? Of course, 
+not all adventurers would agree 
+with me that "organic unity" is 
+important, or even relevant.
+
+There is one other feature of Zork 
+that I almost considered a flaw, but 
+am now not so sure. Unlike a well- 
+made play, or a well-written short 
+story, in which all pieces must move 
+the plot forward or contribute to the 
+whole, Zork has a few, but just a 
+few, puzzles that either don't have 
+solutions or that don't need to be 
+solved to reach the adventure's 
+conclusion successfully. I can't 
+decide whether these puzzles are 
+supposed to be red-herrings or cliff 
+hangers.
+
+to discover for himself. With that in 
+mind, !■ didn't look at my Zork I 
+guidemap until I was confident I 
+had fully mapped out everything. I 
+must admit I took special delight in 
+comparing the accuracy of my 
+map (consisting of several sheets of 
+yellowed paper, Scotch-taped 
+together) with the official one 
+(nicely drawn and printed, of 
+course).
+
+Zork is vast and intricate. I 
+counted over 100 interconnecting 
+rooms in Zork I alone. This means 
+that map making is imperative. 
+Examine everything. Remember 
+that, especially in mazes, there are 
+ten different directions (eight 
+compass directions, plus up and 
+down). Also, don't hesitate to re- 
+explore old paths. Occasionally, 
+new passages open up as you solve 
+mysteries, or as events outside your 
+control (like earthquakes) occur. 
+Finally, even though Zork is a single- 
+player adventure, don't go there 
+alone if you can help it. It is 
+definitely an adventure to be 
+shared and enjoyed. ■
+
+completely ineffective, I still had to 
+wait out the five full days of the 
+attempted cure. Which meant five 
+days of unhindered growthi
+
+Once a region hits P-Phase 
+(Pneumonic level) your options 
+change from the eight standard 
+cures to the four Anti-Pneumonic 
+Remedies (APR's). Each of these 
+has a different percent chance of 
+success, but the effectiveness of the 
+remedy is inversely related to its 
+chance of working successfully. For 
+example, APR 4 has only a 20% 
+chance of actually working, but if it 
+does, the disease level will be 
+reduced by 80%. Conversely, APR 1 
+has an 80% chance of working, and 
+if if does, the disease level will be 
+reduced by 60%.
+
+My feeling is that unless it is a last 
+ditch effort, APR 1 is the way to go. 
+Two successful applications of APR 
+1 will cure an area, while any non- 
+functional APR will only waste your 
+turn option and let the disease run 
+merrily along its course.
+
+The ultimate solution is to nuke a 
+region. As might be expected, this 
+will destroy all the microbes in the 
+region. It also has the rather 
+unpleasant side effect of destroying 
+all other life in the region as well, 
+but it will stop the spread of the 
+disease. Be careful about nuking
+
+the US, USSR, and Europe, though, 
+since these areas control the missiles 
+which are your only chance to stop 
+the incoming meteorites. If you lose 
+your high-tech areas, the effective- 
+ness of your missiles will plummet.
+
+The only negative I found was 
+that at level one, the tracking of 
+eight individual radar targets 
+(incoming meteorites) was slightly 
+tedious. I don't have any sugges- 
+tions as to how to streamline this, 
+and the additional meteorites do in- 
+crease difficulty, but I got tired of 
+waiting out this phase at this level. 
+Also, if we could somehow have 
+been presented with a parameter 
+variation option, that would have 
+been nice. Perhaps we could vary 
+the number of mefeorites, increase 
+or decrease the growth and spread 
+of disease, or move our command 
+posf from region to region where it 
+might be susceptible to the disease.
+
+In conclusion. Epidemic is a good 
+beginning level strategy game with 
+excellent graphics. The game pro- 
+vides a real challenge to constantly 
+better your score by curing the 
+world as fast as you can. It is easy to 
+learn and highly addictive. My 
+brother, a pure arcader came over 
+for Chrisfmas dinner and played 
+four full games of Epidemic before, 
+during, and after the holiday feast.H
+
+used almost four thousand variables 
+to simulate 36 offenses against 24 
+defenses. However, the original ver- 
+sion did not sell anywhere near my 
+expectations. The most reliable 
+advice I received admitted that the
+
+MOCKINGBOARD (Cont.) 
+phonemes, 64 of them, to create 
+continuous speech. Phonemes are 
+fundamental speech sounds which 
+can be strung together to form 
+words. A typical five- letter word may 
+contain ten phonemes.
+
+The demo diskette has a very 
+limited vocabulary. It speaks one 
+sentence and a few unconnected 
+words. The speech is easily under- 
+standable, but it sounds very 
+mechanical. The Cylons in Battlestar 
+Galactica were opera singers in 
+comparison. But it was speech. My 
+computer was talkingil
+
+There was no software to help the 
+programmer create his own words, 
+and an examination of the BASIC 
+code for the demos provided no 
+help. The documentation was good 
+enough so that a determined 
+machine language programmer, 
+such as myself, could use it to 
+produce spoken words, I had a fine 
+time making the computer insult 
+anyone who happened to be 
+around.
+
+model was the most complete ever 
+done but that the lack of graphics 
+and sound effects made the game 
+a poor seller. In 1981 I rewrote part of 
+the program to create a second 
+edition that had Hi-Res graphics 
+and sound effects. However, without 
+totally discarding the original
+
+puter will say them. It works very well, 
+however words have to be spelled 
+phonetically (spell chemistry with a 
+K).
+
+BUT WHAT ABOUT GAMES?
+
+If you are into games, but not into 
+programming, you may not care 
+about producing your own speech 
+or sound effects. You want to im- 
+prove your gaming experience by 
+adding speech and better sound 
+effects. But you don't spend a lot of 
+money on hardware that the game 
+companies aren't going to support 
+with software. It's too soon to tell yet 
+if the Mockingboard will be well 
+supported with game software, but 
+at this writing two games are already 
+out: MICROBE, by Synergistic Soft- 
+ware, which is reviewed elsewhere in 
+this issue, andTHUNDERBOMBS by 
+Penguin. Sweet Micro Systems re- 
+ports that the following games, soon 
+to be released, will use the Mocking- 
+board:
+
+BUT SHOULD I BUY IT?
+
+The Mockingboard is for you if.
+
+A) You are a gamer who can't 
+wait to have your computer start 
+talking.
+
+B) You are a machine language 
+pragrammer who wants to fool 
+around with voice synthesis and 
+sound effects.
+
+C) You are writing user-friendly 
+special purpose computer software 
+which would be significantly en- 
+hanced by providing user instruc- 
+tions in spoken English, e.g. an 
+automated bank teller.
+
+design, I couldn't do much to make 
+the game more attractive to the 
+mass market.
+
+Needless to say, a simulation 
+game that includes color graphics 
+and sound will do much better than 
+one without such features. These 
+things must be designed into the 
+program from the start because of 
+their sizable memory needs and 
+their overall importance to the pro- 
+duct's success. Since the realism of 
+a model is reduced as memory is 
+used for other things, there is a 
+trade-off involved here. If you con- 
+centrate on the model too com- 
+pletely you reduce your potential 
+audience. However, if you sacrifice 
+too much realism you end up with 
+an arcade game and those type 
+games have their own design con- 
+straints and problems. Thus, you 
+have to decide what the proper 
+balance of realism and playability is 
+to suit your subject, your audience 
+and your budget, I personally prefer 
+to write the kind of games I enjoy 
+playing and adjust my design as 
+needed to get the income I need.
+
+Although this phase of game 
+design was called "Programming", I 
+haven't written a word about pro- 
+gramming a computer. Computer 
+programming is to game design as 
+spelling and grammar are to writing. 
+They are tools to use in accomplish- 
+ing your design not ends in them- 
+selves, Also, there are many people 
+more qualified than I am to write 
+about programming.
+
+Next time we will cover the last 
+step in game design — PLAY- 
+TESTING. M
+
+There were 169 R I D.s turned in by press time tor this issue. The breakdown of users was: Apple (58%); Atari (33%); Others (9%). The mean score for 
+RID #6 was 6,83 (our highest average yet). The scores of games evaluated in RID #6 were reduced by ,46 to adjust them to the overall mean of 6,37 
+that has been adopted for RID score comparisons. The scores for RID #6 have been incorporated in the overall rating table below
+
+The following table includes all games evaluated by our readers since May 1982, For a game to be included in this listing it must first have been 
+offered for rating in our regular RID rating system. Games offered for evaluation are those covered in the magazine and/or have a good sales record 
+during the time of evaluation. Once offered for evaluafion fhe game must have been evaluated by a sufficient number of readers to be included in 
+the results Any game not evaluated by at least 20% of the respondents owning the machine that the game runs on were not included in the results.
+
+Games were rated on a scale of 1 (terrible) to 9 (outstanding). Respondents were asked to consider such things as PRESENTATION (graphics, sound, 
+packaging, documentation); GAME DESIGN (design, playability, interesting?); Life (does the game wear well?)
+
+On page 46 a number of games and articles are listed for evaluation. Please take time to evaluate these games and articles. Use the guidelines 
+above for game evaluation. Leave blank any game which you have not played enough to have formed an opinion.
+
+Pursuit of fhe Graf Spee
+
+Napoleon's Campaigns
+
+Escape from Rungistan
+
+Conglomerates Collide
+
+Escape from Vulcan's Isle
+
+Tigers in the Snow
+
+Crypt of the Undead
+
+THE ALIEN— Just you, your crew, and the stars . . , are trapped with 
+THE ALIEN, a creature of unknown powers loose on board a space 
+exploration laboratory. The Alien, besides the name of fhis game, is 
+a deadly foe and will mefamorphose to more and more deadly 
+forms as fime goes on, so if is imperafive fo subdue if as soon as 
+possible. Beaufiful high-resolufion graphics give you a floor plan of 
+fhe research vessel, the U.F.P, Thrasbulus, Victory depends on clever 
+planning and careful fhoughf.
+
+CLOSE ASSAULT— Advanced wargame of tactical infantry combat. 
+Russian, German, and American forces are represented in this WWII 
+simulation which blends the allure of computerization with tabletop 
+gaming, CLOSE ASSAULT permits original scenario development or 
+pre-programmed ones. Features include double hidden movement, 
+solitaire or two player option, morale factors, and most unique, a 
+game system that actually lets you control squad level units in life-
+
+VORRAK— The Vorrakian orbital fortress beckons YOUl 
+Flarsh sunlight glints off your datavisor as your delta-vee fighter 
+blasts off into heroic destiny or total destruction.
+
+VORRAK is a fast paced arcade game simulating a small Jet fighters 
+attempt to penetrate stalactite and stalagmite— like obstacles 
+enroute to a gigantic power emerald carved out from a massive 
+asteroid. You are of Chi Draconian heritage and your people have 
+selected you to pierce all deadly defenses to destroy the power 
+emerald. The last flicker of freedom around Chi Drdconis rests on 
+your shoulders.
+
+GYPSY-lt's a JUNGLE OUT THEREI
+
+Flere you are a happy-go-lucky bug in the garden of your dreams 
+perched high upon a luscious Qok tree sampling the nectar of your 
+delight.
+
+BEWARE!! you are not the only one who considers this paradise their 
+home. There's the infamous Flying Ant of Tasmania, the fierce 
+Fandango Bee and the Lochnest Spider all fueled with nasty stings 
+and bites that will drain your energy reserves. You have to 
+maneuver GYPSY through the leafy mazes of the Qok tree avoiding 
+these and other perils.
+
+FLYING ACE-ln FLYING ACE you play the part of a World War One 
+bi-plane pilot, your mission . . . attack and destroy the enemy trucks 
+carrying ammunition to the front lines. You control your plane much 
+like an actual aircraft. Loop to loops, climbs, and dives are all 
+essential maneuvers you must master as squadrons of enemy planes 
+will continually "dogtail" as you become airborne.
+
+COMPUTER FACTS IN FIVE— The computer game of knowledge with 
+educationdl merit for the entire family, 1, 2, or more players 
+participate selecting from more than 1,000 popular and dcademic 
+subjects. The object is to associate answers with the five classes and 
+categories selected. An entertaining sand clock timer adds 
+challenge to the game as you race to provide the correct answers.
+
+SPACE STATION ZULU— Humorous strategy game of space station 
+defense. You toke the role of the captaih of Space Station Zulu, 
+directing your crew of peace loving "Yargs" against an 
+endangering concentration of larva-stage lifeforms. To combat 
+these big, ugly, and slimy creatures the Yargs have a number of 
+weapons at hand: Idser guns, fire torches, ice bottles, and grenades 
+to name a few. Trying to stop the ever-growing alien population 
+makes for great fun on board Space Station Zulu,
+
+FREDERICKSBURG— Two player tactical level civil wargame 
+recreating the famous first battle of Fredericksburg, The game 
+allows the players to take the roles of General Ambrose Burnsides or 
+Robert E. Lee in leading the Union or Contederocy to victory. 
+A giant 21 " x 30" full color mapboard and over 230 illustrated 
+counters are included with an historical rules booklet and software. 
+The actual battle was a debacle for the Union army on that dark 
+Deoember day in 1 861 , can you uphold or alter the course
+
+of history?
+
+BREAKTHRU (in 3-D)— Fast-action, three-dimensional, high-resolution, 
+machine language, arcade game. But BREAKTHRU is more than a 
+mere game, it's like racquetball will be played someday in space! 
+Realistic graphics and sound provide an exciting simulation of 
+motion and perspective, BREAKTHRU is ds much fun to watch as it is 
+to play. The object is to knock out five consecutive walls at the 
+opposite end of the (racquetball) court using a joystick paddle to 
+strike or deflect the lively ball.
+
+STRATEGY, SCIENCE FICTION, 
+FANTASY, ADVENTURE, 
+EDUCATION, SPORTS 
+& ARCADE
+

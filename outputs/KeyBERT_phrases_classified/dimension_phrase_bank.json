@@ -1,0 +1,8086 @@
+{
+  "aesthetic_keywords": [
+    {
+      "phrase_lemma": "demos",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.472,
+      "score": 0.6057,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "theme",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.6318,
+      "score": 0.6905,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "multimedia",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5885,
+      "score": 0.7385,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "stereo",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.6096,
+      "score": 0.8581,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "green",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5551,
+      "score": 0.6912,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rendition",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.4767,
+      "score": 0.8598,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "speaker",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.6022,
+      "score": 0.7095,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "visual",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.7049,
+      "score": 0.8249,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "artist",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5725,
+      "score": 0.8648,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "purple",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5932,
+      "score": 0.7215,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "canvas",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5217,
+      "score": 0.7882,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "imagination",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5648,
+      "score": 0.5532,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "color",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.7461,
+      "score": 0.8671,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "presentation",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5239,
+      "score": 0.7691,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "blend",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5513,
+      "score": 0.8206,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "image",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.6679,
+      "score": 0.6864,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "lighting",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5819,
+      "score": 0.8081,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "sound ad",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5371,
+      "score": 0.5279,
+      "freq": 6,
+      "source": "keybert"
+    },
+    {
+      "phrase_lemma": "light",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.6011,
+      "score": 0.624,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "gold stereo",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.4746,
+      "score": 0.5286,
+      "freq": 5,
+      "source": "keybert"
+    },
+    {
+      "phrase_lemma": "experience",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5638,
+      "score": 0.5687,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "animation",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5152,
+      "score": 0.8197,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "architect",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.4617,
+      "score": 0.6115,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "intensity",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.4555,
+      "score": 0.7759,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "style",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.6972,
+      "score": 0.5298,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "studio",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5283,
+      "score": 0.8107,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "gaming experience",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5126,
+      "score": 0.5259,
+      "freq": 7,
+      "source": "keybert"
+    },
+    {
+      "phrase_lemma": "background",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5371,
+      "score": 0.7083,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "quality",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5907,
+      "score": 0.6875,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "transparency",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.4696,
+      "score": 0.7696,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "philosophy",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.4516,
+      "score": 0.5566,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "speech",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.4767,
+      "score": 0.7203,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "acclaim",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5097,
+      "score": 0.6754,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "sophistication",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.4542,
+      "score": 0.7457,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "immersive",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5333,
+      "score": 0.564,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "music",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.644,
+      "score": 0.8301,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "dialogue",
+      "dimension": "aesthetic_keywords",
+      "similarity": 0.5068,
+      "score": 0.6497,
+      "freq": 0,
+      "source": "word2vec"
+    }
+  ],
+  "narrative_keywords": [
+    {
+      "phrase_lemma": "artifact",
+      "dimension": "narrative_keywords",
+      "similarity": 0.454,
+      "score": 0.7416,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "palace",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4929,
+      "score": 0.8074,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "horror",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5998,
+      "score": 0.7165,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "environment",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5756,
+      "score": 0.6937,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pet",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5764,
+      "score": 0.7741,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "dictator",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5122,
+      "score": 0.8162,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ally",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5308,
+      "score": 0.8832,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "underwater",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5326,
+      "score": 0.7011,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "crown",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5004,
+      "score": 0.6791,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "galaxy",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5564,
+      "score": 0.7247,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "opportunity",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5808,
+      "score": 0.5788,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pig",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5039,
+      "score": 0.8954,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cone",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4917,
+      "score": 0.8958,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "estate",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4644,
+      "score": 0.5966,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "dragon",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5935,
+      "score": 0.6937,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "universe",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5676,
+      "score": 0.5906,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "child",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5671,
+      "score": 0.8236,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "scene",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6377,
+      "score": 0.7496,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "jersey",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5025,
+      "score": 0.454,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "profession",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5516,
+      "score": 0.6243,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ion",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5119,
+      "score": 0.691,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "kitty",
+      "dimension": "narrative_keywords",
+      "similarity": 0.541,
+      "score": 0.7967,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "russian",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5091,
+      "score": 0.9266,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "demon",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5397,
+      "score": 0.7313,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mike",
+      "dimension": "narrative_keywords",
+      "similarity": 0.472,
+      "score": 0.812,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "thief",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5375,
+      "score": 0.7702,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "horde",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5435,
+      "score": 0.7433,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "sci fi",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5286,
+      "score": 0.6909,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "identity",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5138,
+      "score": 0.7746,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "sinister",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4951,
+      "score": 0.6645,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pitcher",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4539,
+      "score": 0.8103,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "humanity",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5901,
+      "score": 0.7029,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "survivor",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4746,
+      "score": 0.7738,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "empire",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5391,
+      "score": 0.7422,
+      "freq": 4,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "enemy",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6476,
+      "score": 0.7827,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "nhl",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5329,
+      "score": 0.682,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "community",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6254,
+      "score": 0.6441,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ring",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5185,
+      "score": 0.7266,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "predator",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5587,
+      "score": 0.7453,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "flamer",
+      "dimension": "narrative_keywords",
+      "similarity": 0.501,
+      "score": 0.9284,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "film",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6551,
+      "score": 0.7973,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "economy",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5187,
+      "score": 0.7131,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mindscape",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4705,
+      "score": 0.7198,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "health",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4955,
+      "score": 0.7919,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "legend",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5304,
+      "score": 0.7436,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "completion",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4694,
+      "score": 0.7007,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "killer",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5601,
+      "score": 0.5685,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "plane",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5152,
+      "score": 0.8559,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "castle",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5442,
+      "score": 0.6744,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "daddy",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5454,
+      "score": 0.8419,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "trinity",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4543,
+      "score": 0.8135,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "house",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6063,
+      "score": 0.7077,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "wolf",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5317,
+      "score": 0.8092,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "colony",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5133,
+      "score": 0.7232,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "asylum",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4682,
+      "score": 0.8355,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "butterfly",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5482,
+      "score": 0.5391,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "world",
+      "dimension": "narrative_keywords",
+      "similarity": 0.626,
+      "score": 0.5273,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "spaceship",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5688,
+      "score": 0.7189,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "goldberg",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4507,
+      "score": 0.8538,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "revenge",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5262,
+      "score": 0.6914,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "faction",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5564,
+      "score": 0.7215,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "poland",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4639,
+      "score": 0.8839,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "industry",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5448,
+      "score": 0.6944,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "job",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6842,
+      "score": 0.6649,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cruiser",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5223,
+      "score": 0.8461,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "elephant",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5412,
+      "score": 0.8429,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "land",
+      "dimension": "narrative_keywords",
+      "similarity": 0.597,
+      "score": 0.7885,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "person",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5277,
+      "score": 0.7245,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "transplant",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4943,
+      "score": 0.6521,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "spring",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4771,
+      "score": 0.81,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "founder",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4863,
+      "score": 0.6846,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rooftop",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4634,
+      "score": 0.8106,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "character",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6863,
+      "score": 0.6773,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "bard",
+      "dimension": "narrative_keywords",
+      "similarity": 0.505,
+      "score": 0.8149,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "author",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5071,
+      "score": 0.7997,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "peter",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5312,
+      "score": 0.7962,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "queen",
+      "dimension": "narrative_keywords",
+      "similarity": 0.572,
+      "score": 0.7709,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "carman",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4602,
+      "score": 0.5866,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "theatre",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4787,
+      "score": 0.7679,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "management",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5348,
+      "score": 0.6098,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "puzzle",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6158,
+      "score": 0.6723,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "entertainment",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5674,
+      "score": 0.8102,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "door",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5705,
+      "score": 0.7313,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "tiger",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5183,
+      "score": 0.7441,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "christmas",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5393,
+      "score": 0.6897,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rick",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4708,
+      "score": 0.7735,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "scandal",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4881,
+      "score": 0.8721,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mystery",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5877,
+      "score": 0.6293,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "language",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5884,
+      "score": 0.5504,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "hollywood",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5019,
+      "score": 0.6289,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "god",
+      "dimension": "narrative_keywords",
+      "similarity": 0.515,
+      "score": 0.6467,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "life",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6033,
+      "score": 0.5256,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "scenario",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5771,
+      "score": 0.832,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "myth",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4702,
+      "score": 0.7484,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "team",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6429,
+      "score": 0.7556,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "wealth",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5536,
+      "score": 0.5509,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "german",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5265,
+      "score": 0.9165,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ewok",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4503,
+      "score": 0.8391,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cgiv",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4514,
+      "score": 0.7129,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "roman",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4764,
+      "score": 0.7167,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "corridor",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4684,
+      "score": 0.8066,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "republic",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5025,
+      "score": 0.7349,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "owner",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5652,
+      "score": 0.6766,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "car",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6117,
+      "score": 0.5786,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rogue",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5526,
+      "score": 0.7403,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "writer",
+      "dimension": "narrative_keywords",
+      "similarity": 0.497,
+      "score": 0.6738,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "wingman",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4578,
+      "score": 0.6714,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "civilization",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5583,
+      "score": 0.7041,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "hull",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5146,
+      "score": 0.8434,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "spirit",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5591,
+      "score": 0.7058,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "tornado",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4674,
+      "score": 0.8241,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "heroine",
+      "dimension": "narrative_keywords",
+      "similarity": 0.518,
+      "score": 0.8174,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "tower",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5277,
+      "score": 0.7887,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "moscow",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4664,
+      "score": 0.912,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "storytelle",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4691,
+      "score": 0.6353,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "orion",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4716,
+      "score": 0.7705,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "beast",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5647,
+      "score": 0.82,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "father",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6022,
+      "score": 0.6097,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "leader",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5808,
+      "score": 0.7263,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "planet",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5932,
+      "score": 0.7719,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "alexander",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4555,
+      "score": 0.8136,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "starship",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4858,
+      "score": 0.7678,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "monstrosity",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4564,
+      "score": 0.8971,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "atmosphere",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4534,
+      "score": 0.6638,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "plot",
+      "dimension": "narrative_keywords",
+      "similarity": 0.49,
+      "score": 0.8218,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "lord",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5214,
+      "score": 0.7144,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "trilogy",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4966,
+      "score": 0.747,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "fantasy",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5465,
+      "score": 0.6836,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "band",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5932,
+      "score": 0.6464,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "tool",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5795,
+      "score": 0.6422,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rebel",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5335,
+      "score": 0.7674,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "nba",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5135,
+      "score": 0.7597,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "wizard",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5459,
+      "score": 0.6891,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "paul",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4783,
+      "score": 0.8323,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "river",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5111,
+      "score": 0.785,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "woman",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4911,
+      "score": 0.8085,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "director",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5413,
+      "score": 0.8157,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "bean",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4802,
+      "score": 0.879,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "scientist",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5206,
+      "score": 0.858,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "soviet",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5187,
+      "score": 0.9165,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "creation",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5358,
+      "score": 0.639,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "lady",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5584,
+      "score": 0.802,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "journey",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5522,
+      "score": 0.6723,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "president",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5543,
+      "score": 0.8035,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "realm",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4945,
+      "score": 0.7601,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "wreck",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5606,
+      "score": 0.7814,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "legion",
+      "dimension": "narrative_keywords",
+      "similarity": 0.506,
+      "score": 0.7978,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "secretary",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4522,
+      "score": 0.785,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mile",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4911,
+      "score": 0.7805,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "dungeon",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5408,
+      "score": 0.5933,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "master",
+      "dimension": "narrative_keywords",
+      "similarity": 0.599,
+      "score": 0.6009,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mesa",
+      "dimension": "narrative_keywords",
+      "similarity": 0.48,
+      "score": 0.6669,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "throne",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5262,
+      "score": 0.7244,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "napoleon",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4781,
+      "score": 0.8283,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "room",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5927,
+      "score": 0.6928,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "producer",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5018,
+      "score": 0.8368,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "protagonist",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5551,
+      "score": 0.8234,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "galactic",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4936,
+      "score": 0.7884,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "franchise",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5372,
+      "score": 0.7724,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "quake",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5004,
+      "score": 0.8186,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "diablo",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5048,
+      "score": 0.7921,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "slat",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4519,
+      "score": 0.7894,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "scar",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5153,
+      "score": 0.9045,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "tribe",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5028,
+      "score": 0.6348,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "country",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5652,
+      "score": 0.6016,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "prince",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5315,
+      "score": 0.6903,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "overcame",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4971,
+      "score": 0.9259,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "government",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5793,
+      "score": 0.6108,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "takeoff",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5093,
+      "score": 0.7734,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "generation",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4902,
+      "score": 0.6464,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "flu",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4585,
+      "score": 0.8949,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "crew",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5455,
+      "score": 0.616,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "blazer",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4831,
+      "score": 0.5319,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "culture",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5355,
+      "score": 0.6285,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "sail",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5043,
+      "score": 0.5989,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "morpheus",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4532,
+      "score": 0.5734,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "corpse",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6154,
+      "score": 0.827,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "race",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5425,
+      "score": 0.7878,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "scorpion",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5264,
+      "score": 0.7701,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "dawn",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5167,
+      "score": 0.6025,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "robot",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5748,
+      "score": 0.6198,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "murder",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5757,
+      "score": 0.6184,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "trek",
+      "dimension": "narrative_keywords",
+      "similarity": 0.488,
+      "score": 0.7072,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cowboy",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5034,
+      "score": 0.78,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "hunter",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5799,
+      "score": 0.8292,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "theater",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4945,
+      "score": 0.7645,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "contestant",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4701,
+      "score": 0.7873,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "alien",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5416,
+      "score": 0.6399,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "revolution",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4552,
+      "score": 0.6623,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "fallout",
+      "dimension": "narrative_keywords",
+      "similarity": 0.529,
+      "score": 0.6546,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "category",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5765,
+      "score": 0.6625,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "crackdown",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4893,
+      "score": 0.4931,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "walter",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4809,
+      "score": 0.8499,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "book",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6172,
+      "score": 0.662,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "energy",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4857,
+      "score": 0.8338,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "moon",
+      "dimension": "narrative_keywords",
+      "similarity": 0.565,
+      "score": 0.7922,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "statue",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4692,
+      "score": 0.8154,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "adventure",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5986,
+      "score": 0.7082,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rome",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4856,
+      "score": 0.7633,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "frontier",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4657,
+      "score": 0.692,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "city",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5762,
+      "score": 0.7885,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "husband",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5748,
+      "score": 0.6644,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "dread",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4641,
+      "score": 0.8239,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "weaver",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4536,
+      "score": 0.7727,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "comet",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4867,
+      "score": 0.8519,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "career",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5983,
+      "score": 0.6087,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "doctor",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5537,
+      "score": 0.6548,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "delta",
+      "dimension": "narrative_keywords",
+      "similarity": 0.476,
+      "score": 0.6938,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "soul",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5655,
+      "score": 0.6535,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "jedi",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5237,
+      "score": 0.75,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "night",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5448,
+      "score": 0.6606,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "wife",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5694,
+      "score": 0.7788,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "homeworld",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5213,
+      "score": 0.6518,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "wall",
+      "dimension": "narrative_keywords",
+      "similarity": 0.607,
+      "score": 0.7927,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "company",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6201,
+      "score": 0.8387,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "joe",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4868,
+      "score": 0.869,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "glory",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5287,
+      "score": 0.5966,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "skull",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5489,
+      "score": 0.7992,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "destiny",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5739,
+      "score": 1.2242,
+      "freq": 9,
+      "source": "keybert+word2vec"
+    },
+    {
+      "phrase_lemma": "zoo",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4838,
+      "score": 0.765,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "baron",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5058,
+      "score": 0.7451,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "dealer",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5485,
+      "score": 0.5867,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mum",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5811,
+      "score": 0.7885,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "hobby",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5355,
+      "score": 0.7036,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "germany",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4935,
+      "score": 0.8023,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "venture",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4598,
+      "score": 0.6682,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "parent",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5802,
+      "score": 0.5805,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "sequel",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5456,
+      "score": 0.7056,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "egyptian",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4595,
+      "score": 0.7783,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "lizard",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5551,
+      "score": 0.8999,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cousin",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4664,
+      "score": 0.8461,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "breath",
+      "dimension": "narrative_keywords",
+      "similarity": 0.474,
+      "score": 0.7815,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "boat",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5545,
+      "score": 0.7875,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ranger",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4983,
+      "score": 0.8671,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "path",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4805,
+      "score": 0.7551,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "blizzard",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5339,
+      "score": 0.7292,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "spokesperson",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5163,
+      "score": 0.7747,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "david",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4702,
+      "score": 0.8024,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "chapter",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5784,
+      "score": 0.8151,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "hawkins",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4555,
+      "score": 0.8524,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "museum",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4818,
+      "score": 0.7751,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "shuttle",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4797,
+      "score": 0.7155,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "globe",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4896,
+      "score": 0.7218,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "racer",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5575,
+      "score": 0.5635,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cobra",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4972,
+      "score": 0.8038,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "reign",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5413,
+      "score": 0.7167,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "folk",
+      "dimension": "narrative_keywords",
+      "similarity": 0.464,
+      "score": 0.6024,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "creature",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6747,
+      "score": 0.637,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "wwii",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5433,
+      "score": 0.7219,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "chaos",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5367,
+      "score": 0.742,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "drama",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5211,
+      "score": 0.6512,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "creator",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5644,
+      "score": 0.7192,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "france",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4874,
+      "score": 0.5921,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "steve",
+      "dimension": "narrative_keywords",
+      "similarity": 0.508,
+      "score": 0.7987,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "nascar",
+      "dimension": "narrative_keywords",
+      "similarity": 0.494,
+      "score": 0.7506,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "bus",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4504,
+      "score": 0.8134,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "dinosaur",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5655,
+      "score": 0.8449,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "novel",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5358,
+      "score": 0.7407,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "coach",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5267,
+      "score": 0.7479,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "office",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5725,
+      "score": 0.6179,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "governor",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5143,
+      "score": 0.7941,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "family",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5572,
+      "score": 0.5375,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "destroyer",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5543,
+      "score": 0.7305,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pit",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4884,
+      "score": 0.6101,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "floor",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5694,
+      "score": 0.5734,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cityscape",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4747,
+      "score": 0.7615,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "treasure",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5445,
+      "score": 0.6614,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "lunch",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4594,
+      "score": 0.6628,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "society",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5394,
+      "score": 0.6318,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "human",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5946,
+      "score": 0.6174,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "travel",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4943,
+      "score": 0.5937,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "soundtrack",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4848,
+      "score": 0.6819,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "darkness",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5469,
+      "score": 0.747,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "truck",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5723,
+      "score": 0.6682,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mage",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4654,
+      "score": 0.6064,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "spielberg",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5135,
+      "score": 0.8313,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "spear of destiny",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4616,
+      "score": 0.5754,
+      "freq": 9,
+      "source": "keybert"
+    },
+    {
+      "phrase_lemma": "stomach",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4964,
+      "score": 0.8295,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "village",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4809,
+      "score": 0.8032,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "earth",
+      "dimension": "narrative_keywords",
+      "similarity": 0.586,
+      "score": 0.711,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "history",
+      "dimension": "narrative_keywords",
+      "similarity": 0.571,
+      "score": 0.5387,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "arctic",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4572,
+      "score": 0.775,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "prison",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5647,
+      "score": 0.7842,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "sam",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4808,
+      "score": 0.6564,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "season",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5601,
+      "score": 0.6837,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "james",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5167,
+      "score": 0.8026,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "place",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5929,
+      "score": 0.4681,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "vessel",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4761,
+      "score": 0.8149,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "modern day",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4961,
+      "score": 0.8137,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "william",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4611,
+      "score": 0.7816,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "shadow",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5757,
+      "score": 0.7304,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "avatar",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6248,
+      "score": 0.6825,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "survival",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5372,
+      "score": 0.5854,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "gorilla",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5099,
+      "score": 0.9223,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "submarine",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5039,
+      "score": 0.8141,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "temple",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4584,
+      "score": 0.7942,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "healing",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4937,
+      "score": 0.8143,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "king",
+      "dimension": "narrative_keywords",
+      "similarity": 0.6221,
+      "score": 0.6536,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "shaman",
+      "dimension": "narrative_keywords",
+      "similarity": 0.455,
+      "score": 0.8179,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "spy",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5432,
+      "score": 0.758,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "movie",
+      "dimension": "narrative_keywords",
+      "similarity": 0.7106,
+      "score": 0.7051,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "lightning",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5257,
+      "score": 0.8455,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "russians",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5058,
+      "score": 0.8654,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "hero",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5852,
+      "score": 0.6875,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "apartment",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4887,
+      "score": 0.8386,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "overlord",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4823,
+      "score": 0.8135,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "summer",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4627,
+      "score": 0.8412,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "role",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5896,
+      "score": 0.5696,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "town",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5773,
+      "score": 0.8032,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "occupation",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5499,
+      "score": 0.6189,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "kingdom",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5975,
+      "score": 0.7349,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "wheel",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5114,
+      "score": 0.78,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "nation",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5615,
+      "score": 0.6451,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rev",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4873,
+      "score": 0.5925,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "lawyer",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5374,
+      "score": 0.8932,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "colleague",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5061,
+      "score": 0.8701,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "detective",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5154,
+      "score": 0.4917,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pounce",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4948,
+      "score": 0.9242,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "agent",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5709,
+      "score": 0.6525,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "college",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4784,
+      "score": 0.662,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "kidnap",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5238,
+      "score": 0.796,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "acter",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4854,
+      "score": 0.6738,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "storyline",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5704,
+      "score": 0.765,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "freedom",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5049,
+      "score": 0.5781,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "forest",
+      "dimension": "narrative_keywords",
+      "similarity": 0.5386,
+      "score": 0.7758,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "jazz",
+      "dimension": "narrative_keywords",
+      "similarity": 0.4765,
+      "score": 0.8999,
+      "freq": 0,
+      "source": "word2vec"
+    }
+  ],
+  "unclassified_keywords": [
+    {
+      "phrase_lemma": "gate",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5167,
+      "score": 0.6872,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "reason",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5339,
+      "score": 0.6786,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "idea",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5413,
+      "score": 0.4981,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "valve",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.521,
+      "score": 0.8353,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rt",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5113,
+      "score": 0.7463,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "station",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5147,
+      "score": 0.6786,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "iii",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6065,
+      "score": 0.7037,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "word",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.605,
+      "score": 0.5812,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "day",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5178,
+      "score": 0.6315,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "explanation",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6112,
+      "score": 0.7054,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "fist",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5408,
+      "score": 0.7944,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "bit",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5991,
+      "score": 0.8801,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "accuracy",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4513,
+      "score": 0.7313,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "hotseat",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.495,
+      "score": 0.7101,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "birthday",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4988,
+      "score": 0.8261,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "center",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.529,
+      "score": 0.6521,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "hex",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5123,
+      "score": 0.7868,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "icon",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5039,
+      "score": 0.6884,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "model",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.563,
+      "score": 0.7058,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "clod",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4776,
+      "score": 0.873,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "view",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5095,
+      "score": 0.7054,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "store",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5299,
+      "score": 0.546,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "nod",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4967,
+      "score": 0.7637,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "popularity",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4886,
+      "score": 0.6602,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "hint",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5573,
+      "score": 0.5792,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "girl",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5724,
+      "score": 0.8231,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "service",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6082,
+      "score": 0.7044,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ttie",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4635,
+      "score": 0.6894,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "card",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5755,
+      "score": 0.7949,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "dot",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.569,
+      "score": 0.7807,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "baal",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5003,
+      "score": 0.7905,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "deal",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4892,
+      "score": 0.6575,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "location",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6351,
+      "score": 0.7299,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "memoty",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4533,
+      "score": 0.4932,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "load",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5475,
+      "score": 0.6905,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "bar",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5001,
+      "score": 0.6546,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "method",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4559,
+      "score": 0.7326,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "trouble",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6078,
+      "score": 0.561,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "package",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5843,
+      "score": 0.7202,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "stick",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5387,
+      "score": 0.5478,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "award win",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4906,
+      "score": 0.6773,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "piece",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.648,
+      "score": 0.5067,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "fluid",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5161,
+      "score": 0.7974,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "group",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6011,
+      "score": 0.5658,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "box",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5633,
+      "score": 0.6556,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "depth",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4929,
+      "score": 0.8014,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "line",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5977,
+      "score": 0.565,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "entry",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.587,
+      "score": 0.6805,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "channel",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5127,
+      "score": 0.7522,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ficulty",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4706,
+      "score": 0.6452,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "union",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4514,
+      "score": 0.9146,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "lot",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5592,
+      "score": 0.7124,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "item",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6427,
+      "score": 0.6322,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "video",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5588,
+      "score": 0.6592,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "picture",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6038,
+      "score": 0.6297,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "arm",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5481,
+      "score": 0.8164,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ware",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5064,
+      "score": 0.6827,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "class",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5942,
+      "score": 0.6482,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "field",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5343,
+      "score": 0.5188,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cgw",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4856,
+      "score": 0.7658,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "case",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5783,
+      "score": 0.6628,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "structure",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4637,
+      "score": 0.53,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "scope",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5141,
+      "score": 0.6893,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "official",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.53,
+      "score": 0.6456,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "capability",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4893,
+      "score": 0.6905,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "version",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5995,
+      "score": 0.7284,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "member",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.566,
+      "score": 0.6774,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "consideration",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4918,
+      "score": 0.759,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "production",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5586,
+      "score": 0.6793,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "sion",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4589,
+      "score": 0.6538,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "kit",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5199,
+      "score": 0.7,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "stuff",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5891,
+      "score": 0.644,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "achievement",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5157,
+      "score": 0.7503,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "coin op",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4835,
+      "score": 0.7819,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "tandy",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4778,
+      "score": 0.8819,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ultima",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4558,
+      "score": 0.5981,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "putt",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4596,
+      "score": 0.7028,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "title",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5903,
+      "score": 0.807,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "struggle",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5684,
+      "score": 0.7354,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "release",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5889,
+      "score": 0.7466,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "sible",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4967,
+      "score": 0.8539,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "slate",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4666,
+      "score": 0.6867,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "attempt",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6027,
+      "score": 0.6137,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "eagle",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5025,
+      "score": 0.6412,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "thing",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5579,
+      "score": 0.5975,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mod",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5813,
+      "score": 0.6299,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "tlie",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4632,
+      "score": 0.7571,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "smooth",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5278,
+      "score": 0.7095,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "target",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5587,
+      "score": 0.8747,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "surface",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4887,
+      "score": 0.7571,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "baby",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6089,
+      "score": 0.7741,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "list",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5179,
+      "score": 0.6584,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ability",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5658,
+      "score": 0.6898,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pacific",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.475,
+      "score": 0.8161,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "info",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5363,
+      "score": 0.6334,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "head",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5545,
+      "score": 0.6426,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "angle",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5068,
+      "score": 0.6608,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "use",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6103,
+      "score": 0.5344,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "bowl",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4556,
+      "score": 0.8682,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "hole",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5844,
+      "score": 0.7125,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "board",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6147,
+      "score": 0.6258,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "distance",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4695,
+      "score": 0.7708,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "eaw",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5019,
+      "score": 0.8231,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "direction",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5368,
+      "score": 0.6931,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ic",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5654,
+      "score": 0.8013,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "air-",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5605,
+      "score": 0.6844,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "press",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4955,
+      "score": 0.64,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "position",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5678,
+      "score": 0.7712,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "content",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5572,
+      "score": 0.701,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "november",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.473,
+      "score": 0.7888,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "sort",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4892,
+      "score": 0.5497,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "tion",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5058,
+      "score": 0.7625,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "situation",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6007,
+      "score": 0.6827,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "site",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5529,
+      "score": 0.6512,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "shirt",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5655,
+      "score": 0.896,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "poll",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5729,
+      "score": 0.6555,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "feature",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5795,
+      "score": 0.5841,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "thf",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.463,
+      "score": 0.8642,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "carrier",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4889,
+      "score": 0.8248,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "infocom",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4593,
+      "score": 0.7369,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "increase",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4956,
+      "score": 0.7044,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mech",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4624,
+      "score": 0.7492,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "zork",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4584,
+      "score": 0.6342,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "bonus",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4947,
+      "score": 0.7687,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "perk",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5059,
+      "score": 0.7693,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "statement",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5154,
+      "score": 0.6604,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "maxis",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4752,
+      "score": 0.7754,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ferent",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4982,
+      "score": 0.639,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rule",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.575,
+      "score": 0.6114,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ignite",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4821,
+      "score": 0.8979,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "region",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5235,
+      "score": 0.7926,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "difference",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5824,
+      "score": 0.6121,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "hardball",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5356,
+      "score": 0.7545,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "eyebrow",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4705,
+      "score": 0.8323,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "idiot",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4834,
+      "score": 0.8376,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "type",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5972,
+      "score": 0.513,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pleasure",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4687,
+      "score": 0.5358,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "dollar",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5214,
+      "score": 0.7915,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "option",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6027,
+      "score": 0.6728,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "event",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5645,
+      "score": 0.6355,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pad",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5038,
+      "score": 0.7236,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "border",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4652,
+      "score": 0.8332,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "edge",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.505,
+      "score": 0.5647,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "investigation",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5218,
+      "score": 0.6979,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "table",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4612,
+      "score": 0.5594,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "launch",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5434,
+      "score": 0.8137,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "athlon",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4734,
+      "score": 0.9368,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "trend",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5204,
+      "score": 0.6369,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "edition",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6101,
+      "score": 0.683,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "flavor",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5886,
+      "score": 0.6603,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "min",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5255,
+      "score": 0.8815,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "website",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5506,
+      "score": 0.6672,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "user",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6144,
+      "score": 0.6766,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mmx",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4855,
+      "score": 0.8828,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mail",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.52,
+      "score": 0.6601,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "candidate",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4941,
+      "score": 0.6207,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "success",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5097,
+      "score": 0.5477,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "requirement",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5675,
+      "score": 0.601,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "x com",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4633,
+      "score": 0.6602,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "brand",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5315,
+      "score": 0.6163,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "spot",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5699,
+      "score": 0.6969,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "bore",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5166,
+      "score": 0.6992,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "demo",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5257,
+      "score": 0.6625,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "plate",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5274,
+      "score": 0.7416,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "dbacw",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4644,
+      "score": 0.7371,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rynn",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.515,
+      "score": 0.7769,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "goal",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5957,
+      "score": 0.4963,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "wattson",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.476,
+      "score": 0.8264,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "datum",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4619,
+      "score": 0.6028,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "uwe",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4665,
+      "score": 0.7717,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "beam",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4878,
+      "score": 0.7518,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "task",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6143,
+      "score": 0.7718,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "atlantic",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4913,
+      "score": 0.7446,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "partner",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5731,
+      "score": 0.8696,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "number",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5963,
+      "score": 0.6584,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "supply",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6138,
+      "score": 0.7242,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "week",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4976,
+      "score": 0.7618,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "loss",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5793,
+      "score": 0.5746,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "npc",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4696,
+      "score": 0.7306,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "eye",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5656,
+      "score": 0.5284,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "license",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.462,
+      "score": 0.7745,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "variety",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5083,
+      "score": 0.6505,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "section",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.511,
+      "score": 0.7636,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "lime",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5207,
+      "score": 0.7454,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "debut",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4817,
+      "score": 0.6787,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "expansion",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4733,
+      "score": 0.8022,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "indication",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4809,
+      "score": 0.7245,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "august",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4754,
+      "score": 0.7781,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "multiple",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.577,
+      "score": 0.6012,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "dozen",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4578,
+      "score": 0.594,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "parker",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4835,
+      "score": 0.8111,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "solution",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5636,
+      "score": 0.6665,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "legacy",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4843,
+      "score": 0.6471,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "optional",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4971,
+      "score": 0.7753,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "award",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5925,
+      "score": 0.6814,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "month",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5238,
+      "score": 0.8262,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "reader",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5332,
+      "score": 0.6566,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "business",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6279,
+      "score": 0.6316,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "auto",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5579,
+      "score": 0.6334,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "editorial",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5107,
+      "score": 0.7216,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ponent",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5346,
+      "score": 0.5961,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "problem",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6084,
+      "score": 0.6628,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "lib",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4659,
+      "score": 0.6807,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "marketing",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5651,
+      "score": 0.7273,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ture",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4655,
+      "score": 0.7002,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "tive",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4707,
+      "score": 0.6495,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "capacity",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4762,
+      "score": 0.6601,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "guy",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5564,
+      "score": 0.6725,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "breast",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5069,
+      "score": 0.8251,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "preview",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4761,
+      "score": 0.7885,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "silver",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5373,
+      "score": 0.6645,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "comment",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5832,
+      "score": 0.6322,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "bunch",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5697,
+      "score": 0.6936,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "choice",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5666,
+      "score": 0.5981,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "moment",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5328,
+      "score": 0.6897,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mag",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5404,
+      "score": 0.6945,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "question",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6479,
+      "score": 0.6727,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "bag",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5754,
+      "score": 0.6652,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "loser",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5045,
+      "score": 0.9157,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "year",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5393,
+      "score": 0.7939,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "reporter",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4888,
+      "score": 0.7729,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "vii",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5807,
+      "score": 0.6883,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "connection",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5355,
+      "score": 0.7447,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "update",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5936,
+      "score": 0.6768,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "deus",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4757,
+      "score": 0.761,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ore",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4963,
+      "score": 0.6389,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "european",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4803,
+      "score": 0.7703,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "arsenal",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4665,
+      "score": 0.5933,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ati",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4786,
+      "score": 0.8969,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "fan",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5806,
+      "score": 0.6822,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "lemme",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5212,
+      "score": 0.8788,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "corner",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.501,
+      "score": 0.7932,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "classic",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5114,
+      "score": 0.6395,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cart",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5224,
+      "score": 0.4,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "bang",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5346,
+      "score": 0.7664,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "resource",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5347,
+      "score": 0.5748,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rubber",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4854,
+      "score": 0.7735,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "article",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4549,
+      "score": 0.8265,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "myst",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4725,
+      "score": 0.6906,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "date",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5386,
+      "score": 0.7466,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "june",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4693,
+      "score": 0.7869,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pokey",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4538,
+      "score": 0.802,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ship",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5462,
+      "score": 0.7939,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "magazine",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.489,
+      "score": 0.7658,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "time",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6041,
+      "score": 0.5712,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pocket",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5523,
+      "score": 0.6315,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "dilemma",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4856,
+      "score": 0.825,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "reviewer",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5152,
+      "score": 0.6182,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "budget",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4761,
+      "score": 0.6479,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "supreme",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5449,
+      "score": 0.6952,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "code",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5877,
+      "score": 0.6734,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "sierra",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4672,
+      "score": 0.8884,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "winner",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5639,
+      "score": 0.7047,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "beta",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5672,
+      "score": 0.6829,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "end",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5255,
+      "score": 0.5544,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mount",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5128,
+      "score": 0.7925,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "project",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.604,
+      "score": 0.6821,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "installment",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4948,
+      "score": 0.7206,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "tronic",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4545,
+      "score": 0.7391,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "forehead",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4869,
+      "score": 0.8912,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "gold",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6023,
+      "score": 0.4333,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "area",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5247,
+      "score": 0.7189,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "tie",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5562,
+      "score": 0.7673,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "chance",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5105,
+      "score": 0.5806,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "letter",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5869,
+      "score": 0.5838,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ijn",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4828,
+      "score": 0.8185,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "seat",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.543,
+      "score": 0.707,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "subscription",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5093,
+      "score": 0.6354,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cun",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5237,
+      "score": 0.8777,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rating",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4856,
+      "score": 0.5642,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "minute",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4898,
+      "score": 0.6567,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "verite",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4934,
+      "score": 0.8791,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "kid",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5637,
+      "score": 0.7432,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "accolade",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4579,
+      "score": 0.8585,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "plan",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5444,
+      "score": 0.5374,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "shir",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4751,
+      "score": 0.9059,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rear",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.549,
+      "score": 0.8065,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "maximum",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5285,
+      "score": 0.7198,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "max",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5414,
+      "score": 0.6733,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cash",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5322,
+      "score": 0.7941,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "freighter",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4839,
+      "score": 0.7926,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "issue",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5891,
+      "score": 0.8262,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "chat",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.57,
+      "score": 0.6511,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "clue",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5647,
+      "score": 0.6728,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "attribute",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4917,
+      "score": 0.7164,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "deluxe",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4634,
+      "score": 0.6844,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mistake",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5432,
+      "score": 0.5723,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "tem",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4701,
+      "score": 0.6021,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "unit",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5984,
+      "score": 0.7299,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "aureal",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4678,
+      "score": 0.86,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "neu",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4618,
+      "score": 0.4283,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "17a",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4691,
+      "score": 0.8891,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "customer",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6333,
+      "score": 0.6864,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "development",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.5175,
+      "score": 0.6877,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "glance",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4904,
+      "score": 0.566,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "teem",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4721,
+      "score": 0.4532,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "afternoon",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4893,
+      "score": 0.7694,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "priority",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4796,
+      "score": 0.663,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "roll",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4996,
+      "score": 0.6283,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "bie",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4634,
+      "score": 0.8723,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "range",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.4929,
+      "score": 0.848,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "product",
+      "dimension": "unclassified_keywords",
+      "similarity": 0.6764,
+      "score": 0.807,
+      "freq": 0,
+      "source": "word2vec"
+    }
+  ],
+  "playability_keywords": [
+    {
+      "phrase_lemma": "panzer",
+      "dimension": "playability_keywords",
+      "similarity": 0.5427,
+      "score": 0.6386,
+      "freq": 2,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "troop",
+      "dimension": "playability_keywords",
+      "similarity": 0.6397,
+      "score": 0.7817,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "gunship",
+      "dimension": "playability_keywords",
+      "similarity": 0.5045,
+      "score": 0.6746,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "arcade style",
+      "dimension": "playability_keywords",
+      "similarity": 0.5114,
+      "score": 0.6392,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "map",
+      "dimension": "playability_keywords",
+      "similarity": 0.5204,
+      "score": 0.7319,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "trick",
+      "dimension": "playability_keywords",
+      "similarity": 0.4899,
+      "score": 0.6671,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "strategy",
+      "dimension": "playability_keywords",
+      "similarity": 0.6118,
+      "score": 0.6548,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "campaign",
+      "dimension": "playability_keywords",
+      "similarity": 0.5926,
+      "score": 0.832,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "grid",
+      "dimension": "playability_keywords",
+      "similarity": 0.48,
+      "score": 0.7939,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "weapon",
+      "dimension": "playability_keywords",
+      "similarity": 0.6721,
+      "score": 0.8229,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "tank",
+      "dimension": "playability_keywords",
+      "similarity": 0.6165,
+      "score": 0.8698,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "squad",
+      "dimension": "playability_keywords",
+      "similarity": 0.6028,
+      "score": 0.8551,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ball",
+      "dimension": "playability_keywords",
+      "similarity": 0.5634,
+      "score": 0.7561,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "challenge",
+      "dimension": "playability_keywords",
+      "similarity": 0.6239,
+      "score": 0.6424,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "replay",
+      "dimension": "playability_keywords",
+      "similarity": 0.5283,
+      "score": 0.6036,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "operation",
+      "dimension": "playability_keywords",
+      "similarity": 0.5496,
+      "score": 0.606,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "opponent",
+      "dimension": "playability_keywords",
+      "similarity": 0.6812,
+      "score": 0.6722,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "chamber",
+      "dimension": "playability_keywords",
+      "similarity": 0.512,
+      "score": 0.7986,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "artillery",
+      "dimension": "playability_keywords",
+      "similarity": 0.5508,
+      "score": 0.9231,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "skirmish",
+      "dimension": "playability_keywords",
+      "similarity": 0.6085,
+      "score": 0.6907,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "hornet",
+      "dimension": "playability_keywords",
+      "similarity": 0.5349,
+      "score": 0.7935,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ole playing",
+      "dimension": "playability_keywords",
+      "similarity": 0.4507,
+      "score": 0.5104,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "game",
+      "dimension": "playability_keywords",
+      "similarity": 0.7554,
+      "score": 0.6716,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "terrain",
+      "dimension": "playability_keywords",
+      "similarity": 0.5299,
+      "score": 0.7098,
+      "freq": 3,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "football",
+      "dimension": "playability_keywords",
+      "similarity": 0.5778,
+      "score": 0.8765,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "gamer",
+      "dimension": "playability_keywords",
+      "similarity": 0.5635,
+      "score": 0.7017,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "division",
+      "dimension": "playability_keywords",
+      "similarity": 0.5272,
+      "score": 0.7211,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "squadron",
+      "dimension": "playability_keywords",
+      "similarity": 0.5648,
+      "score": 0.7486,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "helicopter",
+      "dimension": "playability_keywords",
+      "similarity": 0.5444,
+      "score": 0.855,
+      "freq": 2,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "retreat",
+      "dimension": "playability_keywords",
+      "similarity": 0.482,
+      "score": 0.8144,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "soldier",
+      "dimension": "playability_keywords",
+      "similarity": 0.594,
+      "score": 0.7492,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "invasion",
+      "dimension": "playability_keywords",
+      "similarity": 0.5159,
+      "score": 0.8051,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "thrill",
+      "dimension": "playability_keywords",
+      "similarity": 0.5711,
+      "score": 0.5324,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pinball",
+      "dimension": "playability_keywords",
+      "similarity": 0.5004,
+      "score": 0.7868,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "single player",
+      "dimension": "playability_keywords",
+      "similarity": 0.4762,
+      "score": 0.789,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "shift",
+      "dimension": "playability_keywords",
+      "similarity": 0.5135,
+      "score": 0.5814,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "battletech",
+      "dimension": "playability_keywords",
+      "similarity": 0.5466,
+      "score": 0.6445,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "captain",
+      "dimension": "playability_keywords",
+      "similarity": 0.5646,
+      "score": 0.6272,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mission",
+      "dimension": "playability_keywords",
+      "similarity": 0.5966,
+      "score": 0.7874,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "anti tank",
+      "dimension": "playability_keywords",
+      "similarity": 0.4914,
+      "score": 0.8443,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "jet",
+      "dimension": "playability_keywords",
+      "similarity": 0.5482,
+      "score": 0.8285,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "movement",
+      "dimension": "playability_keywords",
+      "similarity": 0.5134,
+      "score": 0.5611,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "battle",
+      "dimension": "playability_keywords",
+      "similarity": 0.7248,
+      "score": 0.6713,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "player",
+      "dimension": "playability_keywords",
+      "similarity": 0.6373,
+      "score": 0.6703,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "solitaire",
+      "dimension": "playability_keywords",
+      "similarity": 0.4934,
+      "score": 0.7268,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "physics",
+      "dimension": "playability_keywords",
+      "similarity": 0.4661,
+      "score": 0.807,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "grenade",
+      "dimension": "playability_keywords",
+      "similarity": 0.5605,
+      "score": 0.809,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "iteration",
+      "dimension": "playability_keywords",
+      "similarity": 0.4698,
+      "score": 0.6782,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "competitor",
+      "dimension": "playability_keywords",
+      "similarity": 0.5156,
+      "score": 0.7314,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "starcraft",
+      "dimension": "playability_keywords",
+      "similarity": 0.5999,
+      "score": 0.7508,
+      "freq": 3,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "federation",
+      "dimension": "playability_keywords",
+      "similarity": 0.4825,
+      "score": 0.8315,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "command",
+      "dimension": "playability_keywords",
+      "similarity": 0.4856,
+      "score": 0.7516,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "flight",
+      "dimension": "playability_keywords",
+      "similarity": 0.5696,
+      "score": 0.7449,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "maneuver",
+      "dimension": "playability_keywords",
+      "similarity": 0.6222,
+      "score": 0.7764,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cockpit",
+      "dimension": "playability_keywords",
+      "similarity": 0.4973,
+      "score": 0.7433,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "interplay",
+      "dimension": "playability_keywords",
+      "similarity": 0.5439,
+      "score": 0.9204,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "damage",
+      "dimension": "playability_keywords",
+      "similarity": 0.5886,
+      "score": 0.792,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "army",
+      "dimension": "playability_keywords",
+      "similarity": 0.6459,
+      "score": 0.8287,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "activision",
+      "dimension": "playability_keywords",
+      "similarity": 0.4809,
+      "score": 0.9204,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "difficulty",
+      "dimension": "playability_keywords",
+      "similarity": 0.5748,
+      "score": 0.7557,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rifle",
+      "dimension": "playability_keywords",
+      "similarity": 0.6225,
+      "score": 0.9113,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "arcade",
+      "dimension": "playability_keywords",
+      "similarity": 0.583,
+      "score": 0.7279,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "convoy",
+      "dimension": "playability_keywords",
+      "similarity": 0.5351,
+      "score": 0.8093,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "roster",
+      "dimension": "playability_keywords",
+      "similarity": 0.5308,
+      "score": 0.8059,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "world of warcraft",
+      "dimension": "playability_keywords",
+      "similarity": 0.5403,
+      "score": 0.5466,
+      "freq": 6,
+      "source": "keybert"
+    },
+    {
+      "phrase_lemma": "gun",
+      "dimension": "playability_keywords",
+      "similarity": 0.6443,
+      "score": 0.8288,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "baseball",
+      "dimension": "playability_keywords",
+      "similarity": 0.5601,
+      "score": 0.8706,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "maneuverability",
+      "dimension": "playability_keywords",
+      "similarity": 0.4743,
+      "score": 0.7311,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "sport",
+      "dimension": "playability_keywords",
+      "similarity": 0.6714,
+      "score": 0.8394,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "boardgame",
+      "dimension": "playability_keywords",
+      "similarity": 0.658,
+      "score": 0.6117,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "hockey",
+      "dimension": "playability_keywords",
+      "similarity": 0.5941,
+      "score": 0.8559,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "role playing",
+      "dimension": "playability_keywords",
+      "similarity": 0.5395,
+      "score": 0.7891,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mana",
+      "dimension": "playability_keywords",
+      "similarity": 0.4904,
+      "score": 0.6771,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "conquest",
+      "dimension": "playability_keywords",
+      "similarity": 0.6171,
+      "score": 0.719,
+      "freq": 3,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "infantry",
+      "dimension": "playability_keywords",
+      "similarity": 0.5631,
+      "score": 0.8223,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "wargamer",
+      "dimension": "playability_keywords",
+      "similarity": 0.5567,
+      "score": 0.5469,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mmorpg",
+      "dimension": "playability_keywords",
+      "similarity": 0.4971,
+      "score": 0.6984,
+      "freq": 2,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "level",
+      "dimension": "playability_keywords",
+      "similarity": 0.6015,
+      "score": 0.7221,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rank",
+      "dimension": "playability_keywords",
+      "similarity": 0.5537,
+      "score": 0.572,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "basketball",
+      "dimension": "playability_keywords",
+      "similarity": 0.5771,
+      "score": 0.8306,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "wing",
+      "dimension": "playability_keywords",
+      "similarity": 0.5631,
+      "score": 0.5619,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "simulator",
+      "dimension": "playability_keywords",
+      "similarity": 0.529,
+      "score": 0.847,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "firepower",
+      "dimension": "playability_keywords",
+      "similarity": 0.5085,
+      "score": 0.6297,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "party",
+      "dimension": "playability_keywords",
+      "similarity": 0.5681,
+      "score": 0.7253,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "officer",
+      "dimension": "playability_keywords",
+      "similarity": 0.5695,
+      "score": 0.6541,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mmo",
+      "dimension": "playability_keywords",
+      "similarity": 0.5398,
+      "score": 0.7493,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "missile",
+      "dimension": "playability_keywords",
+      "similarity": 0.5876,
+      "score": 0.8609,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cavalry",
+      "dimension": "playability_keywords",
+      "similarity": 0.513,
+      "score": 0.9208,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "commando",
+      "dimension": "playability_keywords",
+      "similarity": 0.4642,
+      "score": 0.7963,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "fighter",
+      "dimension": "playability_keywords",
+      "similarity": 0.6169,
+      "score": 0.8055,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "gamepiay",
+      "dimension": "playability_keywords",
+      "similarity": 0.528,
+      "score": 0.7966,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "conquer",
+      "dimension": "playability_keywords",
+      "similarity": 0.6099,
+      "score": 0.6286,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mode",
+      "dimension": "playability_keywords",
+      "similarity": 0.5765,
+      "score": 0.693,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "solo",
+      "dimension": "playability_keywords",
+      "similarity": 0.5614,
+      "score": 0.7868,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "deck",
+      "dimension": "playability_keywords",
+      "similarity": 0.5539,
+      "score": 0.7478,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "warfare",
+      "dimension": "playability_keywords",
+      "similarity": 0.6755,
+      "score": 0.7428,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "infiltrate",
+      "dimension": "playability_keywords",
+      "similarity": 0.5345,
+      "score": 0.8084,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "war tear",
+      "dimension": "playability_keywords",
+      "similarity": 0.4567,
+      "score": 0.8049,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "conflict",
+      "dimension": "playability_keywords",
+      "similarity": 0.5574,
+      "score": 0.6859,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "nfl",
+      "dimension": "playability_keywords",
+      "similarity": 0.4715,
+      "score": 0.8353,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "gunner",
+      "dimension": "playability_keywords",
+      "similarity": 0.5843,
+      "score": 0.8702,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "fleet",
+      "dimension": "playability_keywords",
+      "similarity": 0.5344,
+      "score": 0.7343,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "attack",
+      "dimension": "playability_keywords",
+      "similarity": 0.7003,
+      "score": 0.7827,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "control",
+      "dimension": "playability_keywords",
+      "similarity": 0.5692,
+      "score": 0.7045,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "tournament",
+      "dimension": "playability_keywords",
+      "similarity": 0.6044,
+      "score": 0.6718,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "defense",
+      "dimension": "playability_keywords",
+      "similarity": 0.6178,
+      "score": 0.7634,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "sword",
+      "dimension": "playability_keywords",
+      "similarity": 0.5981,
+      "score": 0.6725,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "madden",
+      "dimension": "playability_keywords",
+      "similarity": 0.4968,
+      "score": 0.7868,
+      "freq": 2,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "golf",
+      "dimension": "playability_keywords",
+      "similarity": 0.5905,
+      "score": 0.8765,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "skill",
+      "dimension": "playability_keywords",
+      "similarity": 0.6313,
+      "score": 0.7557,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "shield",
+      "dimension": "playability_keywords",
+      "similarity": 0.589,
+      "score": 0.8325,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "formation",
+      "dimension": "playability_keywords",
+      "similarity": 0.5746,
+      "score": 0.7618,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "bomber",
+      "dimension": "playability_keywords",
+      "similarity": 0.5489,
+      "score": 0.848,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "crossbow",
+      "dimension": "playability_keywords",
+      "similarity": 0.4894,
+      "score": 0.78,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "tactic",
+      "dimension": "playability_keywords",
+      "similarity": 0.5777,
+      "score": 0.7332,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cop",
+      "dimension": "playability_keywords",
+      "similarity": 0.5099,
+      "score": 0.7975,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "adventure game",
+      "dimension": "playability_keywords",
+      "similarity": 0.5324,
+      "score": 0.4976,
+      "freq": 8,
+      "source": "keybert"
+    },
+    {
+      "phrase_lemma": "descent",
+      "dimension": "playability_keywords",
+      "similarity": 0.476,
+      "score": 0.6856,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "safety",
+      "dimension": "playability_keywords",
+      "similarity": 0.4745,
+      "score": 0.8142,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "championship",
+      "dimension": "playability_keywords",
+      "similarity": 0.6315,
+      "score": 0.7487,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "elite",
+      "dimension": "playability_keywords",
+      "similarity": 0.5153,
+      "score": 0.654,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "swing",
+      "dimension": "playability_keywords",
+      "similarity": 0.4597,
+      "score": 0.6898,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "multi player",
+      "dimension": "playability_keywords",
+      "similarity": 0.49,
+      "score": 0.7723,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "wargame",
+      "dimension": "playability_keywords",
+      "similarity": 0.6313,
+      "score": 0.7539,
+      "freq": 4,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "batter",
+      "dimension": "playability_keywords",
+      "similarity": 0.4817,
+      "score": 0.7091,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "computer game",
+      "dimension": "playability_keywords",
+      "similarity": 0.6345,
+      "score": 0.5338,
+      "freq": 14,
+      "source": "keybert"
+    },
+    {
+      "phrase_lemma": "teammate",
+      "dimension": "playability_keywords",
+      "similarity": 0.6064,
+      "score": 0.6189,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "valkyrie",
+      "dimension": "playability_keywords",
+      "similarity": 0.5172,
+      "score": 0.8821,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "marine",
+      "dimension": "playability_keywords",
+      "similarity": 0.5624,
+      "score": 0.7896,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "belt",
+      "dimension": "playability_keywords",
+      "similarity": 0.5558,
+      "score": 0.8017,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "flank",
+      "dimension": "playability_keywords",
+      "similarity": 0.5637,
+      "score": 0.8512,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "objective",
+      "dimension": "playability_keywords",
+      "similarity": 0.5425,
+      "score": 0.7305,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "blast",
+      "dimension": "playability_keywords",
+      "similarity": 0.5643,
+      "score": 0.6297,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "g force",
+      "dimension": "playability_keywords",
+      "similarity": 0.4662,
+      "score": 0.8039,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "force",
+      "dimension": "playability_keywords",
+      "similarity": 0.5848,
+      "score": 0.6742,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "corps",
+      "dimension": "playability_keywords",
+      "similarity": 0.5577,
+      "score": 0.846,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "warcraft",
+      "dimension": "playability_keywords",
+      "similarity": 0.558,
+      "score": 0.649,
+      "freq": 2,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "commander",
+      "dimension": "playability_keywords",
+      "similarity": 0.5839,
+      "score": 0.7132,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "tension",
+      "dimension": "playability_keywords",
+      "similarity": 0.4968,
+      "score": 0.5592,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "hitter",
+      "dimension": "playability_keywords",
+      "similarity": 0.5066,
+      "score": 0.793,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "games",
+      "dimension": "playability_keywords",
+      "similarity": 0.6883,
+      "score": 0.617,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mechanic",
+      "dimension": "playability_keywords",
+      "similarity": 0.6341,
+      "score": 0.6032,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "competition",
+      "dimension": "playability_keywords",
+      "similarity": 0.6344,
+      "score": 0.5602,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "league",
+      "dimension": "playability_keywords",
+      "similarity": 0.6111,
+      "score": 0.7372,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "reconnaissance",
+      "dimension": "playability_keywords",
+      "similarity": 0.52,
+      "score": 0.8633,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "weaponry",
+      "dimension": "playability_keywords",
+      "similarity": 0.6176,
+      "score": 0.5896,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "action",
+      "dimension": "playability_keywords",
+      "similarity": 0.6384,
+      "score": 0.7279,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "zerg",
+      "dimension": "playability_keywords",
+      "similarity": 0.4627,
+      "score": 0.7567,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pilot",
+      "dimension": "playability_keywords",
+      "similarity": 0.568,
+      "score": 0.7597,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "warlord",
+      "dimension": "playability_keywords",
+      "similarity": 0.5371,
+      "score": 0.8267,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "f-14",
+      "dimension": "playability_keywords",
+      "similarity": 0.4554,
+      "score": 0.7987,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "computer wargame",
+      "dimension": "playability_keywords",
+      "similarity": 0.5529,
+      "score": 0.5136,
+      "freq": 5,
+      "source": "keybert"
+    },
+    {
+      "phrase_lemma": "armor",
+      "dimension": "playability_keywords",
+      "similarity": 0.5887,
+      "score": 0.9234,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "crpg",
+      "dimension": "playability_keywords",
+      "similarity": 0.5197,
+      "score": 0.7027,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "blaster",
+      "dimension": "playability_keywords",
+      "similarity": 0.495,
+      "score": 0.824,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "exploration",
+      "dimension": "playability_keywords",
+      "similarity": 0.503,
+      "score": 0.5079,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "vietnam",
+      "dimension": "playability_keywords",
+      "similarity": 0.4873,
+      "score": 0.5888,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "war game",
+      "dimension": "playability_keywords",
+      "similarity": 0.6389,
+      "score": 0.4891,
+      "freq": 7,
+      "source": "keybert"
+    },
+    {
+      "phrase_lemma": "war",
+      "dimension": "playability_keywords",
+      "similarity": 0.6653,
+      "score": 0.7124,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "adversitie",
+      "dimension": "playability_keywords",
+      "similarity": 0.4913,
+      "score": 0.5934,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "martial",
+      "dimension": "playability_keywords",
+      "similarity": 0.563,
+      "score": 0.7403,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cannon",
+      "dimension": "playability_keywords",
+      "similarity": 0.5558,
+      "score": 0.8879,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "melee",
+      "dimension": "playability_keywords",
+      "similarity": 0.6103,
+      "score": 0.8365,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "strength",
+      "dimension": "playability_keywords",
+      "similarity": 0.5147,
+      "score": 0.7313,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "aerial",
+      "dimension": "playability_keywords",
+      "similarity": 0.4793,
+      "score": 0.7142,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "doom",
+      "dimension": "playability_keywords",
+      "similarity": 0.5565,
+      "score": 0.8186,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "multiplayer",
+      "dimension": "playability_keywords",
+      "similarity": 0.6417,
+      "score": 0.6135,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "groundwork",
+      "dimension": "playability_keywords",
+      "similarity": 0.4629,
+      "score": 0.7902,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ammo",
+      "dimension": "playability_keywords",
+      "similarity": 0.4573,
+      "score": 0.8364,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "gambit",
+      "dimension": "playability_keywords",
+      "similarity": 0.4896,
+      "score": 0.8206,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "urgency",
+      "dimension": "playability_keywords",
+      "similarity": 0.4871,
+      "score": 0.6635,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pistol",
+      "dimension": "playability_keywords",
+      "similarity": 0.6185,
+      "score": 0.8307,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "blade",
+      "dimension": "playability_keywords",
+      "similarity": 0.5932,
+      "score": 0.7693,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "platoon",
+      "dimension": "playability_keywords",
+      "similarity": 0.5786,
+      "score": 0.872,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "arrow",
+      "dimension": "playability_keywords",
+      "similarity": 0.5397,
+      "score": 0.6391,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "scout",
+      "dimension": "playability_keywords",
+      "similarity": 0.5132,
+      "score": 0.8285,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rocket",
+      "dimension": "playability_keywords",
+      "similarity": 0.586,
+      "score": 0.8043,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "daggerfall",
+      "dimension": "playability_keywords",
+      "similarity": 0.4879,
+      "score": 0.7227,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "assault",
+      "dimension": "playability_keywords",
+      "similarity": 0.578,
+      "score": 0.7643,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "outwar",
+      "dimension": "playability_keywords",
+      "similarity": 0.4609,
+      "score": 0.9284,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rig",
+      "dimension": "playability_keywords",
+      "similarity": 0.5444,
+      "score": 0.6273,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "gameplay",
+      "dimension": "playability_keywords",
+      "similarity": 0.722,
+      "score": 0.596,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "battlecry",
+      "dimension": "playability_keywords",
+      "similarity": 0.5432,
+      "score": 0.6976,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "summon",
+      "dimension": "playability_keywords",
+      "similarity": 0.5185,
+      "score": 0.7465,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "controller",
+      "dimension": "playability_keywords",
+      "similarity": 0.4646,
+      "score": 0.7949,
+      "freq": 0,
+      "source": "word2vec"
+    }
+  ],
+  "technical_keywords": [
+    {
+      "phrase_lemma": "7800gtx",
+      "dimension": "technical_keywords",
+      "similarity": 0.4648,
+      "score": 0.8875,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "macintosh",
+      "dimension": "technical_keywords",
+      "similarity": 0.6493,
+      "score": 0.8907,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "speed",
+      "dimension": "technical_keywords",
+      "similarity": 0.6161,
+      "score": 0.7006,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "computer gaming",
+      "dimension": "technical_keywords",
+      "similarity": 0.627,
+      "score": 0.5383,
+      "freq": 9,
+      "source": "keybert"
+    },
+    {
+      "phrase_lemma": "inspiron",
+      "dimension": "technical_keywords",
+      "similarity": 0.51,
+      "score": 0.865,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "high performance",
+      "dimension": "technical_keywords",
+      "similarity": 0.5733,
+      "score": 0.8876,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "programming",
+      "dimension": "technical_keywords",
+      "similarity": 0.5407,
+      "score": 0.6594,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "serial",
+      "dimension": "technical_keywords",
+      "similarity": 0.5721,
+      "score": 0.7844,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "telephone",
+      "dimension": "technical_keywords",
+      "similarity": 0.5401,
+      "score": 0.868,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "compaq",
+      "dimension": "technical_keywords",
+      "similarity": 0.4688,
+      "score": 0.8809,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "download",
+      "dimension": "technical_keywords",
+      "similarity": 0.5672,
+      "score": 0.4887,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cd rom",
+      "dimension": "technical_keywords",
+      "similarity": 0.5452,
+      "score": 0.8023,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "geforce",
+      "dimension": "technical_keywords",
+      "similarity": 0.5284,
+      "score": 0.8169,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "window",
+      "dimension": "technical_keywords",
+      "similarity": 0.5755,
+      "score": 0.7567,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ebs",
+      "dimension": "technical_keywords",
+      "similarity": 0.4712,
+      "score": 0.6794,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "device",
+      "dimension": "technical_keywords",
+      "similarity": 0.7106,
+      "score": 0.6775,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cartridge",
+      "dimension": "technical_keywords",
+      "similarity": 0.5248,
+      "score": 0.8052,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "xbox",
+      "dimension": "technical_keywords",
+      "similarity": 0.6033,
+      "score": 0.852,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "platform",
+      "dimension": "technical_keywords",
+      "similarity": 0.6617,
+      "score": 0.7624,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "component",
+      "dimension": "technical_keywords",
+      "similarity": 0.5167,
+      "score": 0.6713,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "console",
+      "dimension": "technical_keywords",
+      "similarity": 0.6385,
+      "score": 0.7256,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "setup",
+      "dimension": "technical_keywords",
+      "similarity": 0.5578,
+      "score": 0.6717,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "bioware",
+      "dimension": "technical_keywords",
+      "similarity": 0.5045,
+      "score": 0.8561,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "disc",
+      "dimension": "technical_keywords",
+      "similarity": 0.5842,
+      "score": 0.6568,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "web",
+      "dimension": "technical_keywords",
+      "similarity": 0.6148,
+      "score": 0.5677,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "text",
+      "dimension": "technical_keywords",
+      "similarity": 0.5206,
+      "score": 0.7415,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "microsoft",
+      "dimension": "technical_keywords",
+      "similarity": 0.6605,
+      "score": 0.8457,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "bike",
+      "dimension": "technical_keywords",
+      "similarity": 0.5163,
+      "score": 0.7551,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "vehicle",
+      "dimension": "technical_keywords",
+      "similarity": 0.5576,
+      "score": 0.8078,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cable",
+      "dimension": "technical_keywords",
+      "similarity": 0.6152,
+      "score": 0.7404,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "vga",
+      "dimension": "technical_keywords",
+      "similarity": 0.4828,
+      "score": 0.8671,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "resolution",
+      "dimension": "technical_keywords",
+      "similarity": 0.4773,
+      "score": 0.7928,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "chip",
+      "dimension": "technical_keywords",
+      "similarity": 0.5253,
+      "score": 0.8471,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cpu",
+      "dimension": "technical_keywords",
+      "similarity": 0.6413,
+      "score": 0.8649,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "server",
+      "dimension": "technical_keywords",
+      "similarity": 0.5635,
+      "score": 0.6784,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "engineer",
+      "dimension": "technical_keywords",
+      "similarity": 0.5097,
+      "score": 0.7703,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "module",
+      "dimension": "technical_keywords",
+      "similarity": 0.4521,
+      "score": 0.6528,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "switch",
+      "dimension": "technical_keywords",
+      "similarity": 0.5226,
+      "score": 0.6333,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "powervr",
+      "dimension": "technical_keywords",
+      "similarity": 0.4648,
+      "score": 0.8768,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "process",
+      "dimension": "technical_keywords",
+      "similarity": 0.4928,
+      "score": 0.6277,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "hyperx",
+      "dimension": "technical_keywords",
+      "similarity": 0.5113,
+      "score": 0.6282,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "intel",
+      "dimension": "technical_keywords",
+      "similarity": 0.6497,
+      "score": 0.9081,
+      "freq": 2,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "gamepad",
+      "dimension": "technical_keywords",
+      "similarity": 0.5002,
+      "score": 0.7034,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ps2",
+      "dimension": "technical_keywords",
+      "similarity": 0.511,
+      "score": 0.8182,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "panel",
+      "dimension": "technical_keywords",
+      "similarity": 0.4952,
+      "score": 0.6818,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "nvidia",
+      "dimension": "technical_keywords",
+      "similarity": 0.5502,
+      "score": 0.8769,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "computer",
+      "dimension": "technical_keywords",
+      "similarity": 0.847,
+      "score": 0.6894,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "gamevideo",
+      "dimension": "technical_keywords",
+      "similarity": 0.499,
+      "score": 0.6615,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "adapter",
+      "dimension": "technical_keywords",
+      "similarity": 0.4539,
+      "score": 0.8606,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "nintendo",
+      "dimension": "technical_keywords",
+      "similarity": 0.6497,
+      "score": 0.8096,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "equipment",
+      "dimension": "technical_keywords",
+      "similarity": 0.5792,
+      "score": 0.6569,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "memory",
+      "dimension": "technical_keywords",
+      "similarity": 0.6017,
+      "score": 0.7327,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "hi tech",
+      "dimension": "technical_keywords",
+      "similarity": 0.5856,
+      "score": 0.7624,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "utility",
+      "dimension": "technical_keywords",
+      "similarity": 0.4767,
+      "score": 0.6643,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "commodore",
+      "dimension": "technical_keywords",
+      "similarity": 0.5583,
+      "score": 0.8799,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "hardware",
+      "dimension": "technical_keywords",
+      "similarity": 0.7196,
+      "score": 0.7515,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "xps",
+      "dimension": "technical_keywords",
+      "similarity": 0.5185,
+      "score": 0.7535,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "dvd",
+      "dimension": "technical_keywords",
+      "similarity": 0.6145,
+      "score": 0.7718,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mac",
+      "dimension": "technical_keywords",
+      "similarity": 0.629,
+      "score": 0.8346,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pentium",
+      "dimension": "technical_keywords",
+      "similarity": 0.6179,
+      "score": 0.8948,
+      "freq": 1,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "television",
+      "dimension": "technical_keywords",
+      "similarity": 0.6359,
+      "score": 0.625,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "net",
+      "dimension": "technical_keywords",
+      "similarity": 0.6011,
+      "score": 0.6945,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "fps",
+      "dimension": "technical_keywords",
+      "similarity": 0.5471,
+      "score": 0.7806,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "computing",
+      "dimension": "technical_keywords",
+      "similarity": 0.6198,
+      "score": 0.9014,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "sega",
+      "dimension": "technical_keywords",
+      "similarity": 0.5686,
+      "score": 0.8711,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "motherboard",
+      "dimension": "technical_keywords",
+      "similarity": 0.5582,
+      "score": 0.7178,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "interface",
+      "dimension": "technical_keywords",
+      "similarity": 0.4859,
+      "score": 0.7237,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "gig",
+      "dimension": "technical_keywords",
+      "similarity": 0.5552,
+      "score": 0.8658,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "avid",
+      "dimension": "technical_keywords",
+      "similarity": 0.5094,
+      "score": 0.5069,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "performance",
+      "dimension": "technical_keywords",
+      "similarity": 0.5724,
+      "score": 0.7327,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "inventory",
+      "dimension": "technical_keywords",
+      "similarity": 0.4588,
+      "score": 0.6764,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "engine",
+      "dimension": "technical_keywords",
+      "similarity": 0.6626,
+      "score": 0.7416,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "developer",
+      "dimension": "technical_keywords",
+      "similarity": 0.5177,
+      "score": 0.8687,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "camera",
+      "dimension": "technical_keywords",
+      "similarity": 0.6217,
+      "score": 0.7369,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "disk",
+      "dimension": "technical_keywords",
+      "similarity": 0.606,
+      "score": 0.7343,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "digital",
+      "dimension": "technical_keywords",
+      "similarity": 0.6015,
+      "score": 0.797,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "analog",
+      "dimension": "technical_keywords",
+      "similarity": 0.5126,
+      "score": 0.7603,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ipx",
+      "dimension": "technical_keywords",
+      "similarity": 0.4557,
+      "score": 0.7741,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "high speed",
+      "dimension": "technical_keywords",
+      "similarity": 0.5522,
+      "score": 0.8608,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ibm",
+      "dimension": "technical_keywords",
+      "similarity": 0.5521,
+      "score": 0.9338,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "accelerator",
+      "dimension": "technical_keywords",
+      "similarity": 0.4991,
+      "score": 0.872,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "architecture",
+      "dimension": "technical_keywords",
+      "similarity": 0.4912,
+      "score": 0.7089,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "monitor",
+      "dimension": "technical_keywords",
+      "similarity": 0.5888,
+      "score": 0.7334,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "storage",
+      "dimension": "technical_keywords",
+      "similarity": 0.5157,
+      "score": 0.6185,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "real time",
+      "dimension": "technical_keywords",
+      "similarity": 0.5053,
+      "score": 0.6943,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mitsubishi",
+      "dimension": "technical_keywords",
+      "similarity": 0.467,
+      "score": 0.9287,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "modem",
+      "dimension": "technical_keywords",
+      "similarity": 0.4921,
+      "score": 0.8787,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "screen",
+      "dimension": "technical_keywords",
+      "similarity": 0.6014,
+      "score": 0.7567,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "matrox",
+      "dimension": "technical_keywords",
+      "similarity": 0.4537,
+      "score": 0.895,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cursor",
+      "dimension": "technical_keywords",
+      "similarity": 0.4552,
+      "score": 0.7225,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "driver",
+      "dimension": "technical_keywords",
+      "similarity": 0.6186,
+      "score": 0.6564,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "apple",
+      "dimension": "technical_keywords",
+      "similarity": 0.6107,
+      "score": 0.8244,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "scan",
+      "dimension": "technical_keywords",
+      "similarity": 0.4883,
+      "score": 0.8983,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "laser",
+      "dimension": "technical_keywords",
+      "similarity": 0.497,
+      "score": 0.8873,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "compiler",
+      "dimension": "technical_keywords",
+      "similarity": 0.4505,
+      "score": 0.8013,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "overdrive",
+      "dimension": "technical_keywords",
+      "similarity": 0.4813,
+      "score": 0.885,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ea",
+      "dimension": "technical_keywords",
+      "similarity": 0.4618,
+      "score": 0.6939,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "computer game world",
+      "dimension": "technical_keywords",
+      "similarity": 0.5442,
+      "score": 0.5468,
+      "freq": 8,
+      "source": "keybert"
+    },
+    {
+      "phrase_lemma": "editor",
+      "dimension": "technical_keywords",
+      "similarity": 0.4782,
+      "score": 0.5509,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "440bx",
+      "dimension": "technical_keywords",
+      "similarity": 0.5027,
+      "score": 0.3471,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "program",
+      "dimension": "technical_keywords",
+      "similarity": 0.6319,
+      "score": 0.6704,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "cg rom",
+      "dimension": "technical_keywords",
+      "similarity": 0.4971,
+      "score": 0.6041,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "technology",
+      "dimension": "technical_keywords",
+      "similarity": 0.6268,
+      "score": 0.7416,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "file",
+      "dimension": "technical_keywords",
+      "similarity": 0.5193,
+      "score": 0.7343,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "lan",
+      "dimension": "technical_keywords",
+      "similarity": 0.556,
+      "score": 0.8851,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pc gaming",
+      "dimension": "technical_keywords",
+      "similarity": 0.5712,
+      "score": 0.5336,
+      "freq": 5,
+      "source": "keybert"
+    },
+    {
+      "phrase_lemma": "mhz",
+      "dimension": "technical_keywords",
+      "similarity": 0.5223,
+      "score": 0.817,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "rom",
+      "dimension": "technical_keywords",
+      "similarity": 0.587,
+      "score": 0.5637,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "asus",
+      "dimension": "technical_keywords",
+      "similarity": 0.5173,
+      "score": 0.8737,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "keyboard",
+      "dimension": "technical_keywords",
+      "similarity": 0.6005,
+      "score": 0.843,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "internet",
+      "dimension": "technical_keywords",
+      "similarity": 0.6611,
+      "score": 0.8704,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "amiga",
+      "dimension": "technical_keywords",
+      "similarity": 0.6228,
+      "score": 0.898,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "software",
+      "dimension": "technical_keywords",
+      "similarity": 0.6839,
+      "score": 0.7515,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "processor",
+      "dimension": "technical_keywords",
+      "similarity": 0.6822,
+      "score": 0.8869,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "clock",
+      "dimension": "technical_keywords",
+      "similarity": 0.509,
+      "score": 0.5772,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "frame",
+      "dimension": "technical_keywords",
+      "similarity": 0.5572,
+      "score": 0.5711,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "desk",
+      "dimension": "technical_keywords",
+      "similarity": 0.5631,
+      "score": 0.55,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "sim",
+      "dimension": "technical_keywords",
+      "similarity": 0.5273,
+      "score": 0.847,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "port",
+      "dimension": "technical_keywords",
+      "similarity": 0.5312,
+      "score": 0.6482,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "manual",
+      "dimension": "technical_keywords",
+      "similarity": 0.5126,
+      "score": 0.664,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "playstation",
+      "dimension": "technical_keywords",
+      "similarity": 0.567,
+      "score": 0.744,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "computergame",
+      "dimension": "technical_keywords",
+      "similarity": 0.6091,
+      "score": 0.6372,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "network",
+      "dimension": "technical_keywords",
+      "similarity": 0.6169,
+      "score": 0.8787,
+      "freq": 0,
+      "source": "word2vec"
+    }
+  ],
+  "affective_keywords": [
+    {
+      "phrase_lemma": "boom",
+      "dimension": "affective_keywords",
+      "similarity": 0.4938,
+      "score": 0.8868,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "frustration",
+      "dimension": "affective_keywords",
+      "similarity": 0.5053,
+      "score": 0.6688,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "attitude",
+      "dimension": "affective_keywords",
+      "similarity": 0.6688,
+      "score": 0.7226,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "mood",
+      "dimension": "affective_keywords",
+      "similarity": 0.6434,
+      "score": 0.5852,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "excitement",
+      "dimension": "affective_keywords",
+      "similarity": 0.5629,
+      "score": 0.6134,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "woo",
+      "dimension": "affective_keywords",
+      "similarity": 0.4912,
+      "score": 0.8726,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "fondness",
+      "dimension": "affective_keywords",
+      "similarity": 0.5513,
+      "score": 0.8204,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pleasant",
+      "dimension": "affective_keywords",
+      "similarity": 0.5851,
+      "score": 0.5608,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "friend",
+      "dimension": "affective_keywords",
+      "similarity": 0.5036,
+      "score": 0.6535,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "morale",
+      "dimension": "affective_keywords",
+      "similarity": 0.5144,
+      "score": 0.8484,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "advantage",
+      "dimension": "affective_keywords",
+      "similarity": 0.4765,
+      "score": 0.5703,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "appreciation",
+      "dimension": "affective_keywords",
+      "similarity": 0.576,
+      "score": 0.66,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "tingle",
+      "dimension": "affective_keywords",
+      "similarity": 0.476,
+      "score": 0.8298,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "response",
+      "dimension": "affective_keywords",
+      "similarity": 0.6046,
+      "score": 0.5928,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "criticism",
+      "dimension": "affective_keywords",
+      "similarity": 0.5094,
+      "score": 0.6734,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "point",
+      "dimension": "affective_keywords",
+      "similarity": 0.5241,
+      "score": 0.536,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "eerie",
+      "dimension": "affective_keywords",
+      "similarity": 0.4689,
+      "score": 0.6454,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "value",
+      "dimension": "affective_keywords",
+      "similarity": 0.5654,
+      "score": 0.5948,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "annoyance",
+      "dimension": "affective_keywords",
+      "similarity": 0.4734,
+      "score": 0.8151,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pride",
+      "dimension": "affective_keywords",
+      "similarity": 0.5093,
+      "score": 0.7813,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "ego",
+      "dimension": "affective_keywords",
+      "similarity": 0.5213,
+      "score": 0.7273,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "charm",
+      "dimension": "affective_keywords",
+      "similarity": 0.5189,
+      "score": 0.7707,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "personality",
+      "dimension": "affective_keywords",
+      "similarity": 0.492,
+      "score": 0.6639,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "brilliant",
+      "dimension": "affective_keywords",
+      "similarity": 0.4957,
+      "score": 0.6341,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "boy",
+      "dimension": "affective_keywords",
+      "similarity": 0.574,
+      "score": 0.8127,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "pain",
+      "dimension": "affective_keywords",
+      "similarity": 0.5844,
+      "score": 0.5068,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "delight",
+      "dimension": "affective_keywords",
+      "similarity": 0.4588,
+      "score": 0.699,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "potential",
+      "dimension": "affective_keywords",
+      "similarity": 0.4936,
+      "score": 0.647,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "taste",
+      "dimension": "affective_keywords",
+      "similarity": 0.6272,
+      "score": 0.7224,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "perspective",
+      "dimension": "affective_keywords",
+      "similarity": 0.5425,
+      "score": 0.7576,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "brother",
+      "dimension": "affective_keywords",
+      "similarity": 0.5305,
+      "score": 0.7543,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "addictive",
+      "dimension": "affective_keywords",
+      "similarity": 0.479,
+      "score": 0.6447,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "son",
+      "dimension": "affective_keywords",
+      "similarity": 0.5415,
+      "score": 0.6456,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "reality",
+      "dimension": "affective_keywords",
+      "similarity": 0.515,
+      "score": 0.5705,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "man",
+      "dimension": "affective_keywords",
+      "similarity": 0.4948,
+      "score": 0.6725,
+      "freq": 0,
+      "source": "word2vec"
+    },
+    {
+      "phrase_lemma": "opinion",
+      "dimension": "affective_keywords",
+      "similarity": 0.5387,
+      "score": 0.6658,
+      "freq": 0,
+      "source": "word2vec"
+    }
+  ]
+}
